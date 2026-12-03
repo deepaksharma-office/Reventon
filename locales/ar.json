@@ -242,19 +242,19 @@
     "recipient_form_characters_used": "تم استخدام {{ used_chars }}/{{ max_chars }} حرفًا",
     "product_custom_property_character_count": "تم استخدام {{ used_chars }}/{{ max_chars }} حرفًا",
     "terms_and_policies": "الشروط والسياسات",
-    "shipping_discount_error": "تظهر خصومات الشحن عند إتمام الطلب بعد إضافة عنوان.",
+    "shipping_discount_error": "تظهر خصومات الشحن عند إتمام الدفع بعد إضافة عنوان",
     "remove_all": "إزالة الكل",
-    "remove_all_items_confirmation": "هل تريد إزالة جميع العناصر البالغ عددها {{ count }} من سلة التسوق؟",
+    "remove_all_items_confirmation": "هل تريد إزالة جميع العناصر {{ count }} من سلة التسوق؟",
     "remove_one_item_confirmation": "هل تريد إزالة عنصر واحد من سلة التسوق؟",
-    "reviews": "المراجعات",
-    "search_input_label": "بحث",
-    "search_input_placeholder": "بحث",
-    "search": "بحث",
+    "reviews": "التقييمات",
+    "search_input_label": "ابحث",
+    "search_input_placeholder": "ابحث",
+    "search": "ابحث",
     "search_results": "نتائج البحث",
     "search_results_label": "نتائج البحث",
     "search_results_no_results": "لم يتم العثور على نتائج لـ \"{{ terms }}\". جرّب البحث عن شيء آخر.",
-    "search_results_no_results_check_spelling": "لم يتم العثور على نتائج لـ \"{{ terms }}\". تحقّق من التهجئة أو استخدم كلمة أو عبارة مختلفة.",
-    "search_results_resource_articles": "مقالات المدونة",
+    "search_results_no_results_check_spelling": "لم يتم العثور على نتائج لـ \"{{ terms }}\". تحقق من الإملاء أو استخدم كلمة أو عبارة مختلفة.",
+    "search_results_resource_articles": "منشورات المدونة",
     "search_results_resource_collections": "المجموعات",
     "search_results_resource_pages": "الصفحات",
     "search_results_resource_products": "المنتجات",
@@ -264,40 +264,40 @@
     },
     "search_results_resource_queries": "اقتراحات البحث",
     "total_items": "إجمالي العناصر",
-    "variant": "النوع البديل",
-    "variant_total": "إجمالي المتغيّر",
+    "variant": "النوع",
+    "variant_total": "إجمالي الأنواع",
     "view_cart": "عرض السلة",
     "search_results_view_all": "عرض الكل",
     "search_results_view_all_button": "عرض الكل",
     "seller_note": "تعليمات خاصة",
-    "shipping_policy": "تُحتسب تكلفة الشحن عند إتمام الطلب.",
-    "shipping_policy_html": "<a href=\"{{ link }}\">تُحتسب تكلفة الشحن</a> عند الدفع.",
+    "shipping_policy": "تُحسب تكلفة الشحن عند إتمام الشراء.",
+    "shipping_policy_html": "تُحتسب <a href=\"{{ link }}\">تكلفة الشحن</a> عند إتمام الدفع.",
     "store_owner_link_html": "هل أنت مالك المتجر؟ <a href=\"{{ link }}\">سجّل الدخول هنا</a>",
-    "taxes_at_checkout_shipping_at_checkout_with_policy_html": "تُحتسب الضرائب والخصومات و<a href=\"{{ link }}\">تكاليف الشحن</a> عند الدفع.",
-    "taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_html": "الضرائب و<a href=\"{{ link }}\">تكاليف الشحن</a> تُحتسب عند الدفع.",
-    "taxes_at_checkout_shipping_at_checkout_without_policy": "تُحتسب الضرائب والخصومات وتكاليف الشحن عند إتمام الطلب.",
-    "taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts": "تُحتسب الضرائب وتكاليف الشحن عند إتمام عملية الدفع.",
+    "taxes_at_checkout_shipping_at_checkout_with_policy_html": "تُحسب الضرائب والخصومات و<a href=\"{{ link }}\">تكاليف الشحن</a> عند إتمام الشراء.",
+    "taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_html": "تُحتسب الضرائب و<a href=\"{{ link }}\">تكاليف الشحن</a> عند إتمام الدفع.",
+    "taxes_at_checkout_shipping_at_checkout_without_policy": "تُحسب الضرائب والخصومات والشحن عند إتمام الدفع.",
+    "taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts": "تُحتسب الضرائب وتكاليف الشحن عند إتمام الشراء.",
     "taxes_included": "الضرائب مشمولة.",
-    "taxes_included_shipping_at_checkout_with_policy_html": "الضرائب مشمولة. تُحتسب الخصومات و<a href=\"{{ link }}\">تكاليف الشحن</a> عند الدفع.",
-    "taxes_included_shipping_at_checkout_with_policy_without_discounts_html": "الضرائب مشمولة. تُحتسب تكلفة الشحن عند الدفع.",
-    "taxes_included_shipping_at_checkout_without_policy": "الضرائب مشمولة. تُحتسب الخصومات وتكاليف الشحن عند الدفع.",
-    "taxes_included_shipping_at_checkout_without_policy_without_discounts": "الضرائب مشمولة. تُحتسب تكلفة الشحن عند الدفع.",
+    "taxes_included_shipping_at_checkout_with_policy_html": "الضرائب مشمولة. تُحتسب الخصومات و<a href=\"{{ link }}\">تكاليف الشحن</a> عند إتمام الدفع.",
+    "taxes_included_shipping_at_checkout_with_policy_without_discounts_html": "الضرائب مشمولة. تُحتسب تكاليف الشحن عند إتمام عملية الدفع.",
+    "taxes_included_shipping_at_checkout_without_policy": "الضرائب مشمولة. تُحتسب الخصومات والشحن عند الدفع.",
+    "taxes_included_shipping_at_checkout_without_policy_without_discounts": "الضرائب مشمولة. تُحتسب تكاليف الشحن عند إتمام عملية الدفع.",
     "unavailable": "غير متاح",
-    "use_fewer_filters_html": "جرّب استخدام عدد أقل من عوامل التصفية، أو <a class=\"{{ class }}\" href=\"{{ link }}\">امسح جميع عوامل التصفية</a>.",
-    "recipient_form_send_to": "إرسال إلى",
+    "use_fewer_filters_html": "جرّب استخدام عدد أقل من عوامل التصفية، أو <a class=\"{{ class }}\" href=\"{{ link }}\">أزل جميع عوامل التصفية</a>.",
+    "recipient_form_send_to": "أرسل إلى",
     "recipient_form_email_label_my_email": "بريدي الإلكتروني",
     "recipient_form_name_label": "اسم المستلِم (اختياري)",
-    "recipient_form_message": "الرسالة (اختياري)",
+    "recipient_form_message": "رسالة (اختياري)",
     "recipient_form_send_on": "YYYY-MM-DD",
-    "recipient_form_send_on_label": "إرسال في (اختياري)",
-    "recipient_form_fields_visible": "أصبحت حقول نموذج المستلم مرئية الآن",
-    "recipient_form_fields_hidden": "أصبحت حقول نموذج المستلم مخفية الآن",
+    "recipient_form_send_on_label": "أرسل في (اختياري)",
+    "recipient_form_fields_visible": "أصبحت حقول نموذج المستلِم ظاهرة الآن",
+    "recipient_form_fields_hidden": "حقول نموذج المستلِم مخفية الآن",
     "recipient_form_error": "حدث خطأ أثناء إرسال النموذج",
-    "your_cart": "سلة مشترياتك",
+    "your_cart": "سلة التسوق الخاصة بك",
     "view_more_details": "عرض مزيد من التفاصيل",
-    "volume_pricing_available": "تتوفر أسعار للكميات الكبيرة",
+    "volume_pricing_available": "تتوفر أسعار خاصة للكميات",
     "volume_pricing": "تسعير الكميات",
-    "your_cart_is_empty": "سلة التسوق فارغة",
+    "your_cart_is_empty": "سلة التسوق فارغة لديك",
     "wrong_password": "كلمة المرور غير صحيحة"
   },
   "fields": {
@@ -306,23 +306,23 @@
   "gift_cards": {
     "issued": {
       "how_to_use_gift_card": "استخدم رمز بطاقة الهدايا عبر الإنترنت أو رمز QR في المتجر",
-      "title": "إليك رصيد بطاقة الهدايا الخاصة بك بقيمة {{ value }} من {{ shop }}!",
+      "title": "إليك رصيد بطاقة الهدايا بقيمة {{ value }} من {{ shop }}!",
       "subtext": "بطاقة الهدايا الخاصة بك",
-      "shop_link": "تصفّح المتجر الإلكتروني",
-      "add_to_apple_wallet": "أضف إلى Apple Wallet",
-      "qr_image_alt": "رمز QR — امسحه لاسترداد بطاقة الهدايا",
+      "shop_link": "زُر المتجر الإلكتروني",
+      "add_to_apple_wallet": "أضف إلى محفظة Apple",
+      "qr_image_alt": "رمز QR - امسحه لاسترداد بطاقة الهدية",
       "copy_code": "انسخ رمز بطاقة الهدايا",
-      "expiration_date": "ينتهي في {{ expires_on }}",
+      "expiration_date": "تنتهي الصلاحية في {{ expires_on }}",
       "copy_code_success": "تم نسخ الرمز بنجاح",
       "expired": "منتهي الصلاحية"
     }
   },
   "placeholders": {
     "password": "كلمة المرور",
-    "search": "بحث",
+    "search": "ابحث",
     "product_title": "عنوان المنتج",
     "collection_title": "عنوان المجموعة",
-    "blog_posts": "مقالات المدونة",
+    "blog_posts": "منشورات المدونة",
     "blog_post_title": "العنوان",
     "blog_post_author": "المؤلف",
     "blog_post_date": "التاريخ",
@@ -330,17 +330,17 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "أضف إلى سلة التسوق",
+      "add_to_cart": "أضف إلى السلة",
       "adding_to_cart": "جارٍ الإضافة...",
-      "added_to_cart": "تمت الإضافة إلى سلة التسوق",
-      "add_to_cart_error": "خطأ في الإضافة إلى سلة التسوق",
+      "added_to_cart": "أُضيف إلى سلة التسوق",
+      "add_to_cart_error": "حدث خطأ أثناء الإضافة إلى سلة التسوق",
       "in_cart": "في سلة التسوق",
       "default_title": "العنوان الافتراضي",
-      "quantity_error_max": "هذا العنصر له حد أقصى قدره {{ maximum }}",
-      "sold_out": "نفد من المخزون",
+      "quantity_error_max": "يحتوي هذا المنتج على حد أقصى قدره {{ maximum }}",
+      "sold_out": "نفدت الكمية",
       "unavailable": "غير متاح",
       "quantity": "الكمية",
-      "quantity_increments": "بزيادات قدرها {{ increment }}",
+      "quantity_increments": "زيادات بمقدار {{ increment }}",
       "quantity_minimum": "الحد الأدنى {{ minimum }}",
       "quantity_maximum": "الحد الأقصى هو {{ maximum }}",
       "sticky_add_to_cart": "شريط الإضافة السريعة إلى سلة التسوق"
@@ -354,8 +354,8 @@
       "no_slider": "لا يوجد شريط تمرير"
     },
     "Newsletter": {
-      "err_msg_default": "تعذّر إرسال البريد الإلكتروني. يُرجى المحاولة مرة أخرى لاحقًا.",
-      "success_msg_default": "شكرًا لاشتراكك"
+      "err_msg_default": "يتعذّر إرسال البريد الإلكتروني. يُرجى المحاولة مرة أخرى لاحقًا.",
+      "success_msg_default": "شكرًا على الاشتراك"
     },
     "IconListV2": {
       "icons_not_found": "لم يتم العثور على الأيقونات"
@@ -380,16 +380,16 @@
       "no_related_products": "لا توجد منتجات ذات صلة!"
     },
     "ProductTitle": {
-      "product_not_found": "المنتج غير موجود"
+      "product_not_found": "لم يتم العثور على المنتج"
     },
     "ProductVariants": {
-      "please_select": "يرجى اختيار خيار"
+      "please_select": "يُرجى اختيار أحد الخيارات"
     },
     "StockCounter": {
-      "let_buy_now": "<mark>أسرع!</mark> لنشترِ الآن."
+      "let_buy_now": "<mark>أسرع!</mark> دعنا نشتري الآن"
     },
     "Breadcrumb": {
-      "home": "الرئيسية"
+      "home": "المنزل"
     }
   },
   "shopify": {
@@ -397,16 +397,16 @@
       "billing": {
         "add_address": "استخدم عنوانًا مختلفًا",
         "address_edit": "تعديل العنوان",
-        "address_delete": "حذف العنوان",
+        "address_delete": "احذف العنوان",
         "address_confirm": "هل أنت متأكد من رغبتك في حذف هذا العنوان من حسابك؟",
         "address_form": {
-          "add_address": "إضافة عنوان",
-          "save": "حفظ",
+          "add_address": "أضف عنوانًا",
+          "save": "احفظ",
           "cancel": "إلغاء"
         },
-        "billing_address_title": "الفوترة إلى",
-        "billing_address_rollup_accessibility_label": "خيارات إرسال الفاتورة إلى",
-        "same_as_shipping": "مطابق لعنوان الشحن",
+        "billing_address_title": "الفاتورة إلى",
+        "billing_address_rollup_accessibility_label": "خيارات الفوترة",
+        "same_as_shipping": "مثل عنوان الشحن نفسه",
         "edit": "تحرير",
         "delete": "حذف",
         "address_more": "مزيد من الإجراءات لهذا العنوان"
@@ -415,50 +415,53 @@
         "express_checkout": "الدفع السريع",
         "or": "أو",
         "or_pay_another_way": "أو ادفع بطريقة أخرى",
-        "or_check_out_another_way": "أو اطّلع على طريقة أخرى",
-        "or_pay_with_credit_card": "أو ادفع باستخدام بطاقة ائتمان",
-        "show_more_options": "عرض المزيد من الخيارات",
-        "hide_more_options": "إخفاء المزيد من الخيارات"
+        "or_check_out_another_way": "أو جرّب طريقة أخرى",
+        "or_pay_with_credit_card": "أو ادفع ببطاقة ائتمان",
+        "show_more_options": "اعرض المزيد من الخيارات",
+        "hide_more_options": "إخفاء مزيد من الخيارات"
       },
       "artifact_errors": {
         "artifact_dissatisfaction_without_violation": "حدثت مشكلة أثناء معالجة طلبك. حاول مرة أخرى بعد بضع دقائق."
       },
       "b2b_errors": {
-        "lost_b2b_purchasing_permissions": "لم تعد لديك صلاحية لتقديم طلبات B2B. %{logout_url} لتقديم طلب شخصي بدلًا من ذلك.",
+        "lost_b2b_purchasing_permissions": "لم يعد لديك الإذن لإجراء طلبات بين الشركات. %{logout_url} لإجراء طلب شخصي بدلاً من ذلك.",
         "log_out_link_text": "تسجيل الخروج",
-        "lost_permissions_subtitle": "لم يعد لديك إذن لإجراء طلبات B2B. سجّل الخروج لإجراء طلب شخصي.",
-        "lost_permissions_title": "لا توجد أذونات للموقع"
+        "lost_permissions_subtitle": "لم يعد لديك إذن لإجراء طلبات الشركات. سجّل الخروج لإجراء طلب شخصي.",
+        "lost_permissions_title": "لا توجد أذونات للموقع",
+        "company_location_required": {
+          "description": "سجّل الدخول واختر موقعًا للشركة لتقديم طلب تجاري، أو أتمم الشراء كضيف."
+        }
       },
       "address_management": {
-        "saved_with_store": "تم الحفظ مع هذا المتجر"
+        "saved_with_store": "تم الحفظ باستخدام هذا المتجر"
       },
       "contact": {
         "address_title": "العنوان",
-        "delivery_option_title": "طريقة التوصيل",
+        "delivery_option_title": "التوصيل",
         "contact_method_title": "تواصل",
         "email_label": "البريد الإلكتروني",
         "email_or_phone_label": "البريد الإلكتروني أو رقم الهاتف المحمول",
         "available_addresses_label": "العناوين المتاحة",
-        "company_label": "الشركة",
-        "company_attention_label": "الشركة/عناية:VEVENT",
+        "company_label": "شركة",
+        "company_attention_label": "الشركة/عناية",
         "address1_label": "العنوان",
-        "address2_label": "الشقة، الجناح، إلخ.",
-        "barangay_label": "بارانغاي",
+        "address2_label": "شقة، جناح، إلخ.",
+        "barangay_label": "حيّ",
         "colony_label": "مستعمرة",
         "commune_label": "بلدية",
         "district_label": "المنطقة район",
-        "block_label": "حظر",
+        "block_label": "حاجز",
         "area_label": "المنطقة",
         "city_label": "المدينة",
         "country_label": "البلد/المنطقة",
-        "country_code": "رمز الدولة/المنطقة",
+        "country_code": "رمز البلد/المنطقة",
         "county_label": "مقاطعة",
         "county_placeholder": "مقاطعة",
-        "civic_number_warning": "أضف رقم المنزل إذا كان لديك واحدٌ منه",
+        "civic_number_warning": "أضف رقم المنزل إذا كان لديك واحدٌ.",
         "different_shipping_address_label": "الشحن إلى عنوان مختلف",
         "different_shipping_address_text": "استخدم عنوانًا لمرة واحدة لهذا الطلب",
         "change_company_location_link_label": "تغيير موقع الشركة",
-        "change_location_link_label": "تغيير الموقع",
+        "change_location_link_label": "غيّر الموقع",
         "email_rollup_accessibility_label": "خيارات البريد الإلكتروني",
         "email_placeholder": "البريد الإلكتروني",
         "email_or_phone_placeholder": "البريد الإلكتروني أو رقم الهاتف المحمول",
@@ -535,31 +538,33 @@
       },
       "change_currency": {
         "credit_card_will_be_charged_html": "سيتم خصم %{amount} من بطاقتك الائتمانية",
-        "payment_total_label": "إجمالي الدفع",
-        "change_currency_link": "التغيير إلى %{currency_name}",
-        "card_provider_fx_charges_warning": "قد يفرض مزود بطاقتك رسومًا على المعاملات بعملة %{currency_code}.",
+        "payment_total_label": "إجمالي المبلغ المدفوع",
+        "change_currency_link": "غيّر إلى %{currency_name}",
+        "card_provider_fx_charges_warning": "قد تفرض الجهة المُصدرة لبطاقتك رسومًا على المعاملات بعملة %{currency_code}.",
         "currency_not_supported_by_shop": "العملة التي اخترتها لم تعد متاحة. جميع الأسعار الآن بـ %{currency_code}."
       },
       "change_country": {
-        "cart_updated_based_on_country": "تم تحديث سلة التسوق بناءً على بلد الشحن المحدد.",
-        "cart_and_currency_updated_based_on_country": "تم تحديث سلة التسوق والعملة بناءً على بلد الشحن لديك.",
+        "cart_updated_based_on_country": "تم تحديث سلة التسوق بناءً على بلد الشحن لديك.",
+        "cart_and_currency_updated_based_on_country": "تم تحديث سلتك وعملتك بناءً على بلد الشحن.",
         "currency_updated_for_country": "تم تحديث العملة لـ %{country}"
       },
       "change_cart_localization": {
-        "verify_shipping_address": "تم تحديث بلدك/منطقتك. أدخل عنوان الشحن الخاص بك لمتابعة إتمام عملية الشراء."
+        "verify_shipping_address": "تم تحديث بلدك/منطقتك. أدخل عنوان الشحن لمتابعة إتمام عملية الشراء."
       },
       "cart_checkout_validation": {
-        "runtime_error": "حدثت مشكلة أثناء معالجة طلبك. يُرجى التواصل مع مالك المتجر."
+        "runtime_error": "حدثت مشكلة أثناء معالجة طلبك. تواصل مع مالك المتجر."
       },
       "captcha": {
         "title": "أكمل اختبار CAPTCHA للمتابعة",
         "errors": {
-          "not_solved": "أكمل اختبار CAPTCHA للمتابعة"
-        }
+          "not_solved": "أكمل اختبار CAPTCHA للمتابعة",
+          "load_failed": "تعذّر تحميل اختبار CAPTCHA. حاول مرة أخرى."
+        },
+        "retry": "أعد محاولة اختبار CAPTCHA"
       },
       "clipboard": {
-        "copied": "تم النسخ",
-        "failed_to_copy": "فشل النسخ"
+        "copied": "نُسخ",
+        "failed_to_copy": "تعذّر النسخ"
       },
       "customer_account": {
         "not_user_label": "ألست %{first_name}؟",
@@ -3437,12 +3442,12 @@
       }
     },
     "attributes": {
-      "email": "بريد إلكتروني",
+      "email": "البريد الإلكتروني",
       "password": "كلمة المرور",
       "password_confirmation": "تأكيد كلمة المرور",
       "first_name": "الاسم الأول",
       "last_name": "اسم العائلة",
-      "body": "الجسم",
+      "body": "جسم",
       "signature": "العنوان"
     },
     "addresses": {
@@ -3450,23 +3455,23 @@
       "postal_code": "الرمز البريدي",
       "postcode": "الرمز البريدي",
       "pincode": "الرمز البريدي",
-      "region": "المنطقة",
-      "prefecture": "المحافظة",
+      "region": "منطقة",
+      "prefecture": "محافظة",
       "province": "مقاطعة",
-      "state": "الحالة",
+      "state": "ولاية",
       "state_and_territory": "الولاية/الإقليم",
       "county": "مقاطعة",
       "emirate": "إمارة",
-      "governorate": "المحافظة",
+      "governorate": "محافظة",
       "confirm": "هل أنت متأكد من رغبتك في حذف هذا العنوان؟"
     },
     "cart": {
-      "discounts_with_count": "تم تطبيق خصومات بعدد %{count}"
+      "discounts_with_count": "تم تطبيق %{count} خصمًا"
     },
     "challenge": {
-      "message": "للمتابعة، أخبرنا بأنك لست روبوتًا.",
-      "error": "إجابتك لم تكن صحيحة، يُرجى المحاولة مرة أخرى.",
-      "submit_button_text": "إرسال"
+      "message": "للمتابعة، أخبرنا أنك لست روبوتًا.",
+      "error": "لم تكن إجابتك صحيحة، يُرجى المحاولة مجددًا.",
+      "submit_button_text": "أرسل"
     },
     "collections": {
       "sorting": {
