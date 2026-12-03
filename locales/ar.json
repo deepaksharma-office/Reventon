@@ -2143,24 +2143,24 @@
         "payment_flexibility_terms_id_mismatch": "عدم تطابق معرّف شروط مرونة الدفع",
         "paypal_disconnect": "قطع الاتصال",
         "saved_by_payment_method": "تم الحفظ بواسطة %{payment_method}",
-        "same_billing_address_label": "مطابق لعنوان الشحن",
-        "receiver_payment_experience_hint": "بعد إتمام طلبك، ستتلقى تفاصيل الدفع. أجرِ الدفع عبر Multibanco أو عبر الإنترنت خلال %{due_days} يومًا.",
+        "same_billing_address_label": "مثل عنوان الشحن نفسه",
+        "receiver_payment_experience_hint": "بعد تقديم طلبك، ستتلقى تفاصيل الدفع. ادفع عبر Multibanco أو عبر الإنترنت خلال %{due_days} يومًا.",
         "shop_pay_ideal_unavailable_error": "iDEAL | Wero غير متاح لهذا الطلب. اختر طريقة دفع أخرى.",
         "paypal_label": "باي بال",
         "paypal_wallet_label": "محفظة باي بال",
-        "shop_pay_installments_label": "أقساط Shop Pay",
+        "shop_pay_installments_label": "اشترِ بالتقسيط عبر Shop Pay",
         "paypal_modal": {
           "order_contains_subscriptions": "اشتراك",
           "order_contains_fixed_selling_plans": "قد لا يشمل الإجمالي الضرائب والشحن والرسوم المؤجلة وبعض الخصومات. تابع إلى إتمام الشراء لمعرفة المبلغ المستحق اليوم."
         },
         "przelewy24_label": "Przelewy24",
-        "satispay_label": "Satispay",
-        "purchase_options_card_update_agreement_label_html": "بتحديث طريقة الدفع، فإنك تفوّض بإجراء الدفعات لأي عملية شراء متكررة أو مؤجلة وفقًا لـ <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{cancellation_policy}\" href=\"%{policy_href}\">سياسة الإلغاء</a> الخاصة بهذا المتجر.",
-        "purchase_options_agreement_label": "عنصر واحد أو أكثر في سلة مشترياتك هو عملية شراء مؤجّلة أو متكرّرة. بمتابعة الدفع، فإنك توافق على تحصيل المبلغ تلقائيًا من طريقة الدفع الخاصة بك بالسعر والتكرار الموضحين في هذه الصفحة حتى انتهاء العملية أو إلغائها. تخضع جميع عمليات الإلغاء لـ %{cancellation_policy_label}.",
-        "purchase_options_agreement_label_html": "أفهم أن منتجًا واحدًا أو أكثر في سلّة التسوق الخاصة بي هو عملية شراء مؤجلة أو متكررة. بمتابعتي، أوافق على\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">سياسة الإلغاء</a>\nوأفوّضك بخصم المبالغ من طريقة الدفع الخاصة بي بالأسعار والتكرار والتواريخ الموضّحة في هذه الصفحة حتى يتم تنفيذ طلبي أو ألغيه، إذا كان ذلك مسموحًا.",
-        "purchase_options_agreement_label_wallets": "بمتابعة الدفع، فإنك توافق على الرسوم المستقبلية المذكورة في هذه الصفحة وعلى سياسة الإلغاء.",
-        "purchase_options_subscription_agreement_label": "تحتوي سلة التسوق على اشتراك يتجدد تلقائيًا. بالنقر على «%{button_label}»، %{consent_text} %{cancellation_instructions}",
-        "purchase_options_subscription_consent_text": "أنت توافق صراحةً وبشكلٍ واضح على أنه سيتم تلقائيًا تحصيل المبلغ أو المبالغ المتكررة الظاهرة في سلة التسوق الخاصة بك (بالإضافة إلى تكاليف الشحن والضرائب) حتى تنتهي الاشتراك أو تقوم بإلغائه.",
+        "satispay_label": "ساتيسباي",
+        "purchase_options_card_update_agreement_label_html": "من خلال تحديث طريقة الدفع، فإنك تفوّض بإجراء المدفوعات لأي عملية شراء متكررة أو مؤجلة وفقًا لـ<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{cancellation_policy}\" href=\"%{policy_href}\">سياسة الإلغاء</a> لهذا المتجر.",
+        "purchase_options_agreement_label": "يوجد عنصر واحد أو أكثر في سلة التسوق لديك ضمن عملية شراء مؤجلة أو متكررة. بمتابعة الدفع، فإنك توافق على خصم المبلغ تلقائيًا من وسيلة الدفع الخاصة بك بالسعر والتواتر الموضحين في هذه الصفحة حتى انتهاء العملية أو إلغائها. تخضع جميع عمليات الإلغاء لـ %{cancellation_policy_label}.",
+        "purchase_options_agreement_label_html": "أفهم أن عنصرًا واحدًا أو أكثر في سلة التسوق هو عملية شراء مؤجلة أو متكررة. بمتابعتي، أوافق على\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">سياسة الإلغاء</a>\nوأفوّضك بخصم المبالغ من طريقة الدفع الخاصة بي وفق الأسعار والتكرار والتواريخ المذكورة في هذه الصفحة إلى أن\nيتم تنفيذ طلبي أو ألغيه، إذا كان ذلك مسموحًا.\n",
+        "purchase_options_agreement_label_wallets": "بمتابعة الدفع، فإنك توافق على الرسوم المستقبلية المدرجة في هذه الصفحة وعلى %{cancellation_policy_label}.",
+        "purchase_options_subscription_agreement_label": "تحتوي سلة التسوق على اشتراك يتجدد تلقائيًا. بالنقر على \"%{button_label}\"، %{consent_text} %{cancellation_instructions}",
+        "purchase_options_subscription_consent_text": "توافق صراحةً وبشكل واضح على تحصيل المبلغ أو المبالغ المتكررة الموضحة في سلة التسوق تلقائيًا (بالإضافة إلى تكاليف الشحن والضرائب) حتى انتهاء الاشتراك أو إلغائه.",
         "purchase_options_subscription_cancellation_instructions": "%{cancel_text} يُرجى الاطّلاع على %{cancellation_policy_label}.",
         "purchase_options_subscription_cancel_text": "يمكنك الإلغاء في أي وقت من خلال الانتقال إلى حسابك أو التواصل مع المتجر.",
         "paypal": {
@@ -2169,12 +2169,15 @@
         "pending_payment": {
           "due_notice": "يستحق سداد مبلغ %{amount_due} في %{due_date}.",
           "multibanco": {
-            "buyer_action_info": "يستحق سداد مبلغ %{amount_due} الخاص بك.",
-            "instruction_html": "أجرِ دفعتك عبر Multibanco أو عبر الإنترنت باستخدام التفاصيل أدناه. للاستفسارات أو لتحديث تفاصيل الدفع، %{contact_us}.",
+            "buyer_action_info": "يستحق سداد %{amount_due}.",
+            "instruction_html": "أتمم الدفع عبر Multibanco أو عبر الإنترنت باستخدام التفاصيل أدناه. للاستفسار أو لتحديث تفاصيل الدفع، %{contact_us}.",
             "entity": "كيان",
             "reference": "مرجع",
             "amount": "المبلغ",
-            "find_nearest_atm": "اعثر على أقرب جهاز صراف آلي"
+            "find_nearest_atm": "اعثر على أقرب جهاز صراف آلي",
+            "label": "مالتـي بانكو",
+            "expires_at": "ينتهي في %{date}",
+            "expired": "انتهت صلاحيتها في %{date}"
           },
           "apple_wallet": {
             "badge_alt": "أضف إلى محفظة Apple",
@@ -2185,27 +2188,48 @@
               "reference_number_label": "رقم المرجع",
               "ordered_on_label": "تم الطلب في"
             }
+          },
+          "oxxo": {
+            "number": "رقم المرجع",
+            "steps": {
+              "1": "امسح الباركود في أقرب متجر OXXO إليك.",
+              "2": "ادفع المبلغ المحدد نقدًا عند صندوق الدفع."
+            },
+            "pay": "ادفع %{amount}",
+            "expires_at": "ينتهي في %{date}",
+            "expires_when_unknown": "استخدمه قبل انتهاء صلاحية القسيمة",
+            "days_left": {
+              "other": "%{count} يومًا"
+            },
+            "print_voucher": "اطبع القسيمة",
+            "print": {
+              "instructions_title": "تعليمات دفع فاتورة OXXO:"
+            },
+            "important_details": {
+              "canceled_when_expired": "سيتم إلغاء طلبك إذا لم يتم استلام الدفع قبل انتهاء صلاحية القسيمة.",
+              "tracking_after_payment": "ستتلقى معلومات تتبّع الشحنة خلال يوم عمل واحد بعد إتمام الدفع."
+            }
           }
         },
-        "same_billing_address_checkbox_label": "استخدم عنوان الشحن كعنوان للفوترة",
-        "shipping_rate_updated": "تم تحديث طرق الشحن المتاحة. أكّد اختيارك قبل إتمام عملية الدفع.",
+        "same_billing_address_checkbox_label": "استخدم عنوان الشحن كعنوان الفوترة",
+        "shipping_rate_updated": "تم تحديث طرق الشحن المتاحة. أكّد اختيارك قبل إتمام عملية الشراء.",
         "preview_not_available": {
           "title": "المعاينة غير متاحة",
-          "content": "لا تقلق، تعمل خدمة الدفع السريع هذه لصالح عملائك.",
+          "content": "لا تقلق، تعمل عملية الدفع السريع هذه مع عملائك.",
           "button": "حسنًا"
         },
-        "purchase_options_and_vaulting_agreement_label": "يوجد عنصر واحد أو أكثر في سلة التسوق الخاصة بك ضمن عملية شراء مؤجلة أو اشتراك. بمتابعة الدفع، فإنك توافق على خصم المبلغ تلقائيًا من طريقة الدفع الخاصة بك بالسعر والتكرار الموضحين في هذه الصفحة حتى انتهاء العملية أو إلغائها. تخضع جميع عمليات الإلغاء لـ %{cancellation_policy_label}.",
+        "purchase_options_and_vaulting_agreement_label": "يوجد عنصر واحد أو أكثر في سلة التسوق لديك ضمن عملية شراء مؤجلة أو اشتراك. بمتابعة الدفع، فإنك توافق على خصم المبلغ تلقائيًا من وسيلة الدفع الخاصة بك بالسعر ووفق التكرار الموضحين في هذه الصفحة إلى أن تنتهي العملية أو تلغيها. تخضع جميع عمليات الإلغاء لـ %{cancellation_policy_label}.",
         "purchase_options_cancellation_policy_label": "سياسة الإلغاء",
-        "saved_credit_card": "بطاقة الائتمان المحفوظة لديك",
-        "saved_credit_card_info": "الأرقام الأربعة الأخيرة",
+        "saved_credit_card": "بطاقتك الائتمانية المحفوظة",
+        "saved_credit_card_info": "آخر أربعة أرقام",
         "saved_credit_card_cvv_verification": "لأغراض التحقق، أدخل رمز أمان بطاقتك.",
         "saved_credit_card_actions": {
           "edit": "تحرير",
           "delete": "حذف"
         },
         "saved_credit_cards_modal": {
-          "view_all_label": "عرض جميع البطاقات المحفوظة",
-          "done": "تم الإنجاز",
+          "view_all_label": "اعرض جميع البطاقات المحفوظة",
+          "done": "تم",
           "cancel": "إلغاء"
         },
         "purchase_order_number": {
@@ -2216,13 +2240,13 @@
         "payment_option": {
           "accessibility_label": "اختر طريقة دفع"
         },
-        "separate_payments_label": "منتجاتك من أكثر من متجر. سيتم تحصيل المبلغ منك عبر %{separate_payments_link}.",
+        "separate_payments_label": "أغراضك من أكثر من متجر. سيتم تحصيل الرسوم منك في %{separate_payments_link}.",
         "separate_payments_text": "دفعات منفصلة",
         "payments": "المدفوعات",
         "title": "الدفع",
         "supported_card_brands_more_label": "والمزيد…",
         "technical_error": "لا يمكن معالجة المدفوعات الآن بسبب مشكلة تقنية. يُرجى المحاولة مرة أخرى بعد بضع دقائق.",
-        "sofort_label": "تحويل مصرفي فوري",
+        "sofort_label": "تحويل بنكي فوري",
         "twint_label": "TWINT",
         "swish_label": "سويش",
         "vipps_label": "Vipps",
@@ -2232,26 +2256,26 @@
         "usdc_cashback_additional_info": "ادفع باستخدام USDC على Base واسترد %{incentive_percentage}% في محفظتك خلال 30 يومًا.",
         "usdc_cashback_terms": "تسري الشروط والحدود",
         "subscription_card_update_agreement_label": "سيؤدي تغيير طريقة الدفع إلى تحديث اشتراكك والدفعات المتكررة المستقبلية.",
-        "subscription_agreement_label": "عنصر واحد أو أكثر في سلة التسوق الخاصة بك هو عملية شراء مؤجلة أو اشتراك. بمتابعة الدفع، فإنك توافق على أن يتم تلقائيًا تحصيل المبلغ من طريقة الدفع الخاصة بك بالسعر والتكرار الموضحين في هذه الصفحة حتى انتهاء الاشتراك أو إلغائه. تخضع جميع عمليات الإلغاء لـ %{cancelled}.",
+        "subscription_agreement_label": "هناك عنصر واحد أو أكثر في سلة التسوق عبارة عن عملية شراء مؤجلة أو اشتراك. بمتابعة الدفع، فإنك توافق على تحصيل المبلغ تلقائيًا من وسيلة الدفع الخاصة بك بالسعر وبالتكرار الموضحين في هذه الصفحة، إلى أن تنتهي العملية أو تلغيها. تخضع جميع عمليات الإلغاء لـ %{cancelled}.",
         "subscription_agreement_cancelled": "سياسة الإلغاء",
         "subscription_heading": "اتفاقية الاشتراك",
-        "subscription_agreement_label_html": "أفهم أنني أوافق على اشتراك. سيتجدد بالسعر والتكرار المُدرجين حتى ينتهي أو يتم\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">إلغاؤه</a>.",
+        "subscription_agreement_label_html": "أفهم أنني أوافق على اشتراك. سيُجدَّد بالسعر والتكرار المذكورين حتى ينتهي أو يتم\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">إلغاؤه</a>.\n",
         "waiting_on_payment_methods": "جارٍ جلب طرق الدفع المتاحة...",
         "taxes_not_included": "الضرائب غير مشمولة",
         "update_payment_method": "تحديث طريقة الدفع",
         "store_credit": {
           "label": "رصيد المتجر",
-          "apply_label": "استخدم رصيد المتجر",
-          "add_label": "إضافة رصيد المتجر",
+          "apply_label": "تطبيق رصيد المتجر",
+          "add_label": "أضف رصيدًا للمتجر",
           "manage_label": "إدارة رصيد المتجر",
           "buying_gift_card": "لا يمكنك استخدام رصيد المتجر لشراء بطاقة هدايا",
-          "no_fixed_selling_plans": "لا يمكنك استخدام رصيد المتجر مع خيارات الشراء المؤجّل"
+          "no_fixed_selling_plans": "لا يمكنك استخدام رصيد المتجر مع خيارات الشراء المؤجل"
         },
         "use_order_billing_address_label": "استخدم عنوان فوترة الطلب",
         "use_location_billing_address_label": "استخدم عنوان الفوترة للموقع",
         "use_location_shipping_address_label": "استخدم عنوان الشحن الخاص بالموقع",
         "simulated_checkout": "ستتوفر المعاينة قريبًا",
-        "simulated_express_checkout": "المحافظ غير متاحة في المعاينة داخل المحرّر بسبب منطقتك أو متصفحك",
+        "simulated_express_checkout": "المحافظ الرقمية غير متاحة في معاينة المحرر بسبب منطقتك أو متصفحك",
         "vaulting_agreement_label": "احفظ معلومات الدفع الخاصة بي مع %{company} لإتمام عملية الدفع بشكل أسرع.",
         "use_different_credit_card_label": "استخدم بطاقة مختلفة",
         "waiting_on_taxes_message": "إذا لم تُحتسب ضرائبك خلال الثواني القليلة القادمة، فأعِد تحميل الصفحة.",
@@ -2341,7 +2365,26 @@
         },
         "pay_with_credit_or_debit_card": "ادفع باستخدام بطاقة ائتمان أو بطاقة خصم",
         "paynow_label": "ادفع الآن",
-        "order_edit_banner_line_discount_added": "تمت إضافة الخصم"
+        "order_edit_banner_line_discount_added": "تمت إضافة الخصم",
+        "shop_pay_hsa": {
+          "eligible_product": "مؤهل لحسابات HSA/FSA",
+          "partially_eligible_product": "مؤهل جزئيًا لحسابات HSA/FSA",
+          "mixed_cart_description": "لا يمكن أن تحتوي سلتك إلا على المنتجات المؤهلة لحساب HSA/FSA.",
+          "mixed_cart_lmn_description": "استخدم بطاقة شخصية واطلب استرداد المبلغ المؤهل. سيتم رفض بطاقات المزايا لأن عملية الشراء غير مؤهلة بالكامل لحساب HSA/FSA.",
+          "label": "أريد استخدام أموال حساب HSA/FSA لهذا الشراء.",
+          "description": "ادفع مباشرةً ببطاقة المزايا الخاصة بك، أو استخدم بطاقة شخصية واطلب تعويضك عن المبلغ المؤهل.",
+          "powered_by_truemed": "مدفوعات HSA/FSA مدعومة من Truemed",
+          "truemed_terms_disclaimer_html": "بإتمام عملية الشراء، فإنك توافق على %{terms_link} الخاص بـ Truemed وتقرّ بـ %{privacy_link} الخاص بـ Truemed",
+          "eligibility_disclaimer_html": "تحدد Truemed أهلية HSA/FSA. %{terms_link}"
+        },
+        "purchase_options_subscription_confirmation_title": "أكّد اشتراكك",
+        "redeemable_row": {
+          "gift_card_label": "استخدم بطاقة الهدايا %{identifier}",
+          "gift_card_spoken_label": "استخدم بطاقة الهدايا المنتهية بـ %{last_characters}",
+          "gift_card_switch_label": "استخدم بطاقة الهدية التي تنتهي بـ %{last_characters}، والمتاح فيها %{amount}",
+          "store_credit_switch_label": "استخدم رصيد المتجر، يتوفر %{amount}",
+          "remaining_balance": "متبقٍ %{amount}"
+        }
       },
       "payment_collection": {
         "cancelled": "لم يعد هذا الدفع مطلوبًا. يُرجى زيارة صفحة الطلب لمعرفة التفاصيل.",
