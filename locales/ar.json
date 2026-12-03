@@ -2245,24 +2245,24 @@
         "payments": "المدفوعات",
         "title": "الدفع",
         "supported_card_brands_more_label": "والمزيد…",
-        "technical_error": "لا يمكن معالجة المدفوعات الآن بسبب مشكلة تقنية. يُرجى المحاولة مرة أخرى بعد بضع دقائق.",
+        "technical_error": "يتعذّر معالجة المدفوعات الآن بسبب مشكلة تقنية. يُرجى المحاولة مجددًا بعد بضع دقائق.",
         "sofort_label": "تحويل بنكي فوري",
         "twint_label": "TWINT",
-        "swish_label": "سويش",
+        "swish_label": "وشّ",
         "vipps_label": "Vipps",
-        "wechat_pay_label": "WeChat Pay",
+        "wechat_pay_label": "الدفع عبر WeChat",
         "usdc_label": "USDC",
-        "usdc_cashback_title": "%{incentive_percentage}% استرداد نقدي",
-        "usdc_cashback_additional_info": "ادفع باستخدام USDC على Base واسترد %{incentive_percentage}% في محفظتك خلال 30 يومًا.",
-        "usdc_cashback_terms": "تسري الشروط والحدود",
-        "subscription_card_update_agreement_label": "سيؤدي تغيير طريقة الدفع إلى تحديث اشتراكك والدفعات المتكررة المستقبلية.",
+        "usdc_cashback_title": "استرداد نقدي بنسبة %{incentive_percentage}%",
+        "usdc_cashback_additional_info": "ادفع باستخدام USDC على Base واحصل على %{incentive_percentage}% في محفظتك خلال 30 يومًا.",
+        "usdc_cashback_terms": "تسري الشروط والقيود",
+        "subscription_card_update_agreement_label": "سيؤدي تغيير طريقة الدفع إلى تحديث اشتراكك والدفعات الدورية المستقبلية.",
         "subscription_agreement_label": "هناك عنصر واحد أو أكثر في سلة التسوق عبارة عن عملية شراء مؤجلة أو اشتراك. بمتابعة الدفع، فإنك توافق على تحصيل المبلغ تلقائيًا من وسيلة الدفع الخاصة بك بالسعر وبالتكرار الموضحين في هذه الصفحة، إلى أن تنتهي العملية أو تلغيها. تخضع جميع عمليات الإلغاء لـ %{cancelled}.",
         "subscription_agreement_cancelled": "سياسة الإلغاء",
         "subscription_heading": "اتفاقية الاشتراك",
         "subscription_agreement_label_html": "أفهم أنني أوافق على اشتراك. سيُجدَّد بالسعر والتكرار المذكورين حتى ينتهي أو يتم\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">إلغاؤه</a>.\n",
-        "waiting_on_payment_methods": "جارٍ جلب طرق الدفع المتاحة...",
+        "waiting_on_payment_methods": "جارٍ تحميل طرق الدفع المتاحة...",
         "taxes_not_included": "الضرائب غير مشمولة",
-        "update_payment_method": "تحديث طريقة الدفع",
+        "update_payment_method": "حدّث طريقة الدفع",
         "store_credit": {
           "label": "رصيد المتجر",
           "apply_label": "تطبيق رصيد المتجر",
@@ -2271,18 +2271,18 @@
           "buying_gift_card": "لا يمكنك استخدام رصيد المتجر لشراء بطاقة هدايا",
           "no_fixed_selling_plans": "لا يمكنك استخدام رصيد المتجر مع خيارات الشراء المؤجل"
         },
-        "use_order_billing_address_label": "استخدم عنوان فوترة الطلب",
-        "use_location_billing_address_label": "استخدم عنوان الفوترة للموقع",
+        "use_order_billing_address_label": "استخدم عنوان الفوترة للطلب",
+        "use_location_billing_address_label": "استخدم عنوان الفوترة الخاص بالموقع",
         "use_location_shipping_address_label": "استخدم عنوان الشحن الخاص بالموقع",
         "simulated_checkout": "ستتوفر المعاينة قريبًا",
         "simulated_express_checkout": "المحافظ الرقمية غير متاحة في معاينة المحرر بسبب منطقتك أو متصفحك",
-        "vaulting_agreement_label": "احفظ معلومات الدفع الخاصة بي مع %{company} لإتمام عملية الدفع بشكل أسرع.",
+        "vaulting_agreement_label": "احفظ معلومات الدفع الخاصة بي لدى %{company} لإتمام عملية الدفع بشكل أسرع",
         "use_different_credit_card_label": "استخدم بطاقة مختلفة",
-        "waiting_on_taxes_message": "إذا لم تُحتسب ضرائبك خلال الثواني القليلة القادمة، فأعِد تحميل الصفحة.",
-        "waiting_on_taxes_notice": "حساب الضرائب",
+        "waiting_on_taxes_message": "إذا لم تُحتسب الضرائب خلال الثواني القليلة القادمة، حدّث الصفحة.",
+        "waiting_on_taxes_notice": "احتساب الضرائب",
         "vault_for_payment_later": {
-          "pay_button_label": "إتمام الطلب",
-          "notice": "لن يتم تحصيل أي رسوم منك الآن. بمتابعة الدفع، فإنك توافق على تحصيل المبلغ من طريقة الدفع الخاصة بك عند معالجة طلبك."
+          "pay_button_label": "أجرِ الطلب",
+          "notice": "لن يتم تحصيل أي مبلغ منك الآن. بمتابعة عملية الدفع، فإنك توافق على تحصيل المبلغ من وسيلة الدفع الخاصة بك عند معالجة طلبك."
         },
         "ach_label": "الخصم المباشر من الحساب المصرفي ACH",
         "card_fields_unavailable_single_html": "مدفوعات بطاقات الائتمان والخصم غير متاحة الآن.<br><a href=\"%{current_url}\">حدّث هذه الصفحة</a> أو حاول مرة أخرى لاحقًا.",
@@ -2384,14 +2384,15 @@
           "gift_card_switch_label": "استخدم بطاقة الهدية التي تنتهي بـ %{last_characters}، والمتاح فيها %{amount}",
           "store_credit_switch_label": "استخدم رصيد المتجر، يتوفر %{amount}",
           "remaining_balance": "متبقٍ %{amount}"
-        }
+        },
+        "subscription_charges_payment_method_notice": "سيُستخدم %{payment_method} لرسوم الاشتراك"
       },
       "payment_collection": {
-        "cancelled": "لم يعد هذا الدفع مطلوبًا. يُرجى زيارة صفحة الطلب لمعرفة التفاصيل.",
-        "paid": "تم إرسال هذه الدفعة بالفعل. يُرجى زيارة صفحة الطلب للاطلاع على التفاصيل."
+        "cancelled": "لم يعد هذا الدفع مطلوبًا. زر صفحة الطلب للاطلاع على التفاصيل.",
+        "paid": "تم إرسال هذه الدفعة بالفعل. تفضّل بزيارة صفحة الطلب للاطّلاع على التفاصيل."
       },
       "payment_errors": {
-        "amount_too_small": "يجب أن يكون الحد الأدنى لمبلغ الدفع أكبر من 0.50 دولار أمريكي. حاول مرة أخرى باستخدام مبلغ أعلى.",
+        "amount_too_small": "يجب أن يكون الحد الأدنى لمبلغ الدفع أكثر من 0.50 دولار أمريكي. حاول مرة أخرى بمبلغ أكبر.",
         "currency": {
           "no_longer_supported": "لم تعد عملة المتجر مدعومة."
         },
@@ -2399,27 +2400,27 @@
         "available_methods_updated": "تم تحديث طرق الدفع المتاحة.",
         "generic_error": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "rejected_transaction": "تم رفض دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-        "credit_card_processing": "يتعذر معالجة دفعتك لأسباب تقنية. حاول مرة أخرى بعد بضع دقائق أو استخدم طريقة دفع مختلفة.",
-        "checkout_amount_changed": "تعذّرت معالجة دفعتك لأن المبلغ المستحق عند الدفع قد تغيّر. تحقّق من طلبك وحاول مرة أخرى.",
+        "credit_card_processing": "تعذّر معالجة دفعتك لأسباب تقنية. حاول مرة أخرى بعد بضع دقائق أو استخدم طريقة دفع أخرى.",
+        "checkout_amount_changed": "تعذّر إتمام عملية الدفع لأن المبلغ المستحق عند إتمام الشراء قد تغيّر. راجع طلبك وحاول مرة أخرى.",
         "deferred_payment_not_allowed": "لا يُسمح بالدفع المؤجل. تحقّق من طلبك وحاول مرة أخرى.",
-        "deferred_payment_required": "يتطلب هذا الطلب دفعًا مؤجلًا. تحقّق من طلبك وحاول مرة أخرى.",
-        "deferred_amount_changed": "تعذّر إتمام دفعتك لأن مبلغ الدفع المؤجل قد تغيّر. تحقّق من طلبك وحاول مرة أخرى.",
-        "deferred_date_changed": "تعذّر معالجة دفعتك لأن تاريخ الدفع المؤجل قد تغيّر. تحقّق من طلبك وحاول مرة أخرى.",
-        "order_total_changed": "لقد تغيّر إجمالي طلبك. راجعه وحاول مرة أخرى.",
-        "payment_processing": "لا يمكن معالجة دفعتك لأسباب تقنية. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "deferred_payment_required": "يتطلب هذا الطلب دفعًا مؤجلًا. راجع طلبك وحاول مرة أخرى.",
+        "deferred_amount_changed": "تعذّر إتمام عملية الدفع لأن مبلغ الدفع المؤجّل قد تغيّر. تحقّق من طلبك وحاول مرة أخرى.",
+        "deferred_date_changed": "تعذّرت معالجة دفعتك لأن تاريخ الدفع المؤجل قد تغيّر. تحقّق من طلبك وحاول مرة أخرى.",
+        "order_total_changed": "تغيّر إجمالي طلبك. راجعه وحاول مرة أخرى.",
+        "payment_processing": "تعذّرت معالجة دفعتك لأسباب تقنية. حاول مجددًا أو استخدم طريقة دفع أخرى.",
         "payment_processing_no_retry": "تعذّرت معالجة دفعتك لأسباب تقنية. جرّب طريقة دفع أخرى.",
-        "paypal_zero_amount": "لا يمكنك استخدام PayPal للطلبات التي تبلغ قيمتها %{amount}. تأكد من صحة طلبك وأتمم عملية الدفع من دون PayPal.",
-        "paypal_invalid_token": "لم يكن PayPal متاحًا. حاول مرة أخرى أو استخدم خيار دفع مختلفًا.",
-        "pay_later_failed": "حدث خطأ أثناء معالجة دفعتك باستخدام خدمة «الدفع لاحقًا». اختر طريقة دفع أخرى وحاول مجددًا.",
+        "paypal_zero_amount": "لا يمكنك استخدام PayPal للطلبات التي تبلغ قيمتها %{amount}. تأكد من صحة طلبك وأكمل عملية الشراء بدون PayPal.",
+        "paypal_invalid_token": "لم تكن PayPal متاحة. حاول مرة أخرى أو استخدم خيار دفع آخر.",
+        "pay_later_failed": "حدث خطأ أثناء معالجة دفعتك باستخدام الدفع لاحقًا. اختر طريقة دفع أخرى وحاول مرة أخرى.",
         "installments_payment_method_incompatible": "لا يمكن استخدام طريقة الدفع المحددة مع التقسيط. اختر طريقة دفع أخرى.",
         "insufficient_funds": "تم رفض دفعتك لعدم كفاية الرصيد. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-        "multiple_deferred_payment_not_allowed": "يُسمح بدفعة مؤجلة واحدة فقط لكل طلب. تحقّق من طلبك وحاول مرة أخرى.",
+        "multiple_deferred_payment_not_allowed": "يُسمح بدفعة مؤجلة واحدة فقط لكل طلب. تحقّق من طلبك وحاول مجددًا.",
         "decision_rule_block": "حدثت مشكلة أثناء معالجة دفعتك. يُرجى التواصل مع مالك المتجر.",
-        "cancelled_payment": "تم إلغاء دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
+        "cancelled_payment": "تم إلغاء عملية الدفع. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "pick_up_card": "تم رفض بطاقتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "cannot_verify": "تعذّر التحقق من تفاصيل الدفع. تحقّق من تفاصيل بطاقتك وحاول مرة أخرى.",
         "invalid_number": "أدخل رقم بطاقة صالحًا",
-        "invalid_expiry_date": "أدخل تاريخ انتهاء صلاحية صالحًا",
+        "invalid_expiry_date": "أدخل تاريخ انتهاء صلاحية صحيحًا",
         "invalid_cvc": "أدخل رمز أمان صالحًا",
         "missing_cvc": "أدخل رمز الأمان",
         "expired_card": "انتهت صلاحية بطاقتك. استخدم طريقة دفع أخرى.",
@@ -2427,112 +2428,150 @@
         "card_declined": "تم رفض بطاقتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "processing_error": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "processing_error_checkout_as_guest": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى باستخدام طريقة دفع مختلفة أو {{checkout_as_guest_link}}.",
-        "selected_payment_method": "حدثت مشكلة في طريقة الدفع التي اخترتها، ولم يتم خصم أي مبلغ منك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-        "payment_method_billing_address": "حدثت مشكلة في عنوان إرسال الفواتير الخاص بطريقة الدفع التي اخترتها. تحقّق من العنوان وحاول مرة أخرى، أو استخدم طريقة دفع مختلفة.",
+        "selected_payment_method": "حدثت مشكلة في طريقة الدفع التي اخترتها، ولم يتم تحصيل أي مبلغ منك. حاول مرة أخرى أو استخدم طريقة دفع أخرى.",
+        "payment_method_billing_address": "حدثت مشكلة في عنوان الفوترة المرتبط بطريقة الدفع التي اخترتها. تحقّق من العنوان وحاول مرة أخرى أو استخدم طريقة دفع أخرى.",
         "call_issuer": "تم رفض بطاقتك. استخدم طريقة دفع أخرى أو تواصل مع مصرفك لمزيد من المعلومات.",
-        "missing_shipping_address": "تعذّرت معالجة دفعتك لأن عنوان الشحن غير مُضاف. أضف عنوان شحن وحاول مرة أخرى.",
-        "invalid_shipping_address": "تعذّرت معالجة دفعتك لأننا لم نتمكّن من العثور على عنوان الشحن الخاص بك. تحقّق من عنوان الشحن وحاول مرة أخرى.",
-        "development_store_order_limit_reached": "لقد وصلت إلى الحد الأقصى لطلبات المتجر التجريبي باستخدام معالج الدفع هذا. لطلب آخر، ستحتاج إلى استخدام بوابة دفع للاختبار. تعرّف على المزيد حول %{development_store_order_testing_docs_link}.",
+        "missing_shipping_address": "تعذّرت معالجة دفعتك لعدم إدخال عنوان الشحن. أضف عنوان الشحن وحاول مرة أخرى.",
+        "invalid_shipping_address": "تعذّر إتمام الدفع لأننا لم نتمكن من العثور على عنوان الشحن الخاص بك. تحقّق من عنوان الشحن وحاول مرة أخرى.",
+        "development_store_order_limit_reached": "لقد وصلت إلى الحد الأقصى لطلبات المتجر التطويري باستخدام معالج الدفع هذا. لطلب آخر، ستحتاج إلى استخدام بوابة دفع تجريبية. تعرّف على المزيد عبر %{development_store_order_testing_docs_link}.",
         "development_store_with_order_limit": "لإجراء طلب تجريبي، ستحتاج إلى استخدام بوابة دفع تجريبية. تعرّف على المزيد حول %{development_store_order_testing_docs_link}.",
         "development_store_order_testing_docs_link": "اختبار الطلبات في متاجر التطوير",
         "payment_above_threshold": "مبلغ الدفع يتجاوز الحد المالي لهذه المنطقة. خفّض الإجمالي وحاول مرة أخرى.",
         "risky": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
         "expired_buyer_action": "انتهت مهلة طريقة الدفع. حاول مرة أخرى.",
-        "name_mismatch": "تحقّق من بيانات بطاقتك. الاسم على بطاقتك وعنوان الفوترة غير متطابقين.",
+        "name_mismatch": "تحقّق من تفاصيل بطاقتك. الاسم على بطاقتك لا يتطابق مع عنوان الفوترة.",
         "market_manager_blocks_wallet_payments": "طريقة الدفع غير مدعومة في بلدك.",
         "paypal_over_capture": "تم تحديث إجمالي طلبك. ادفع باستخدام {{walletName}} لإكمال طلبك.",
         "captcha_required": "أدخل معلومات الدفع وحل اختبار CAPTCHA لإتمام عملية الشراء.",
-        "captcha_required_without_payment_information": "حلّ اختبار CAPTCHA لإتمام عملية الشراء.",
+        "captcha_required_without_payment_information": "حلّ اختبار التحقق لإتمام عملية الشراء.",
         "payment_credential_delegation_error": "حدثت مشكلة أثناء معالجة دفعتك. اختر طريقة دفع جديدة.",
         "three_d_secure_failed": "تعذّر التحقق من دفعتك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-        "three_d_secure_failed_duplicate": "فشلت مصادقة البطاقة الائتمانية باستخدام 3D Secure لأن مصادقة أخرى قيد التنفيذ بالفعل.",
-        "three_d_secure_failed_payment_method": "تعذّر التحقّق من بطاقتك. حاول مرة أخرى أو أضف بطاقة أخرى.",
-        "three_d_secure_throttled": "محاولات كثيرة جدًا؛ انتظر قبل المحاولة مجددًا",
+        "three_d_secure_failed_duplicate": "فشل التحقق باستخدام المصادقة ثلاثية الأبعاد لبطاقة الائتمان، لأن عملية تحقق أخرى جارية بالفعل.",
+        "three_d_secure_failed_payment_method": "تعذّر التحقق من بطاقتك. حاول مرة أخرى أو أضف بطاقة أخرى.",
+        "three_d_secure_throttled": "محاولات كثيرة جدًا؛ انتظر قبل المحاولة مجددًا.",
         "subscription_agreement_blank": "لشراء اشتراك، يجب حفظ تفاصيل الدفع الخاصة بك. للمتابعة، أكّد موافقتك أو أزل عناصر الاشتراك من طلبك.",
-        "shipping_must_match_billing": "يجب أن يطابق عنوان إرسال الفواتير عنوان الشحن. استخدم طريقة دفع مختلفة.",
-        "shipping_company_required_error": "يتطلب {{shopName}} اسم الشركة لعنوان الشحن.",
+        "shipping_must_match_billing": "يجب أن يتطابق عنوان إرسال الفواتير مع عنوان الشحن. استخدم طريقة دفع مختلفة.",
+        "shipping_company_required_error": "يتطلب {{shopName}} اسم شركة لعنوان الشحن.",
         "test_mode_live_card": "لا يمكن لهذا المتجر قبول طلبات حقيقية أو مدفوعات حقيقية.",
-        "test_mode_enabled_only_test_cards": "تم تفعيل وضع الاختبار، ولا يمكن إضافة سوى بطاقات ائتمان للاختبار.",
-        "transient_error": "حدثت مشكلة أثناء معالجة دفعتك. حاول تحديث هذه الصفحة أو تحقّق من اتصالك بالإنترنت.",
-        "successful_offsite_with_gift_card_error": "حدثت مشكلة أثناء معالجة دفعة بطاقة الهدايا الخاصة بك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-        "shop_pay_wallet_not_available": "خدمة Shop Pay غير متاحة لعملية الدفع هذه."
+        "test_mode_enabled_only_test_cards": "وضع الاختبار مفعّل، ولا يمكن إضافة سوى بطاقات ائتمان تجريبية.",
+        "transient_error": "حدثت مشكلة أثناء معالجة دفعتك. حاول تحديث هذه الصفحة أو تحقق من اتصالك بالإنترنت.",
+        "successful_offsite_with_gift_card_error": "حدثت مشكلة أثناء معالجة الدفع ببطاقة الهدايا. حاول مرة أخرى أو استخدم طريقة دفع أخرى.",
+        "shop_pay_wallet_not_available": "خدمة Shop Pay غير متاحة لإتمام عملية الدفع هذه.",
+        "installments": {
+          "retry_same_instrument": {
+            "heading": "تحقّق من تفاصيل بطاقتك",
+            "body": "حدّث بيانات بطاقتك أو اختر بطاقة أخرى"
+          },
+          "restart_payment_method": {
+            "heading": "انتهت مهلة جلستك.",
+            "body": "اختر خطة دفع لإعادة التفعيل"
+          }
+        },
+        "payment_approval_not_verified": "تعذّر علينا التحقق من الموافقة على الدفع. يُرجى الموافقة على الشراء مرة أخرى أو استخدام طريقة دفع أخرى.",
+        "payment_approval_expired": "انتهت صلاحية الموافقة على هذا الدفع. وافق على الشراء مجددًا للمتابعة.",
+        "payment_approval_terms_mismatch": "لا يتطابق هذا التفويض بالدفع مع إجمالي مبلغ عملية الدفع هذه أو عملتها أو عنوان الشحن أو طريقة الدفع. وافق على الشراء المحدّث للمتابعة.",
+        "no_payable_payment_line": "لا يمكن دفع ثمن هذا الطلب. تواصل مع المتجر.",
+        "invalid_customer_account": "تعذّر خصم المبلغ من حسابك. يمكنك المحاولة مجددًا بعد حل مشكلة حسابك، أو استخدام طريقة دفع أخرى.",
+        "code_expired": "انتهت صلاحية رمز الدفع أو سبق استخدامه. احصل على رمز جديد من تطبيقك المصرفي وحاول مرة أخرى.",
+        "code_invalid": "رمز الدفع غير صالح. تحقق من الرمز وحاول مرة أخرى، أو احصل على رمز جديد من تطبيقك المصرفي.",
+        "card_reentry_required": "لا يمكن استخدام هذه البطاقة. أضِفها مرة أخرى أو استخدم طريقة دفع أخرى.",
+        "spend_permission_not_covered": "لا يغطي إذن الإنفاق لدى المشتري عملية الشراء هذه. يمكن للمشتري إتمام عملية الشراء عند الدفع.",
+        "spend_permission_over_purchase_limit": "تتجاوز هذه عملية الشراء الحد المسموح به لعملية شراء واحدة وفقًا لصلاحية الإنفاق الممنوحة للمشتري.",
+        "spend_permission_not_enough_left": "تتجاوز قيمة هذا الشراء المبلغ المتبقي للمشتري المصرّح له بالإنفاق.",
+        "spend_permission_card_not_covered": "لا يشمل إذن الإنفاق الخاص بالمشتري هذه البطاقة.",
+        "spend_permission_unavailable": "تعذّر التحقق من إذن المشتري بالإنفاق. يُرجى المحاولة مرة أخرى لاحقًا.",
+        "payment_method_unavailable": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى باستخدام طريقة دفع مختلفة."
       },
       "payment_challenge_modal": {
-        "instructions": "أكمل عملية الشراء باستخدام رمز {{paymentMethod}} الخاص بك",
-        "timer_message": "لديك {{timeLeft}} لإتمام الدفع",
+        "instructions": "أكمِل عملية الشراء باستخدام رمز {{paymentMethod}} الخاص بك",
+        "timer_message": "لديك {{timeLeft}} للدفع",
         "copy_text": "انسخ رمز {{paymentMethod}}",
         "open_app_text": "افتح تطبيق {{paymentMethod}}",
         "header": "ادفع باستخدام {{paymentMethod}}",
         "qr_code": {
-          "instructions": "أكمل عملية الشراء باستخدام رمز {{paymentMethod}} الخاص بك",
-          "wechat_instructions": "امسح رمز QR هذا باستخدام تطبيق WeChat على هاتفك لإتمام عملية الشراء",
-          "wechat_instructions_mobile": "امسح رمز QR هذا باستخدام تطبيق WeChat على جهاز آخر لإكمال عملية الشراء"
+          "instructions": "أكمِل عملية الشراء باستخدام رمز {{paymentMethod}} الخاص بك",
+          "wechat_instructions": "امسح رمز QR هذا باستخدام تطبيق WeChat على هاتفك لإتمام عملية الشراء.",
+          "wechat_instructions_mobile": "امسح رمز QR هذا باستخدام تطبيق WeChat على جهاز آخر لإتمام عملية الشراء.",
+          "paynow_instructions": "امسح رمز QR هذا باستخدام تطبيق البنك أو الدفع لإتمام عملية الشراء.",
+          "paynow_mobile_steps": {
+            "save": "احفظ رمز QR",
+            "upload": "في تطبيق البنك أو الدفع، ارفعها من صورك",
+            "come_back": "عُد إلى هذه الصفحة بعد إتمام الدفع."
+          },
+          "save_qr_code": "احفظ رمز QR"
         },
         "external": {
-          "instructions": "أكّد الدفع على تطبيقك لإتمام عملية الشراء"
+          "instructions": "أكّد الدفع في تطبيقك لإتمام عملية الشراء"
         },
-        "close": "أغلِق التحدّي"
+        "close": "أغلق التحدي"
       },
       "payment_summary": {
         "gift_card_current_balance_notice": "الرصيد الحالي %{amount}",
         "credit_card_expires_on_notice": "ينتهي في %{month}/%{year}",
-        "express_payment_gateway_label": "سريع",
-        "manual_payment_gateway_label": "دليل الاستخدام",
+        "express_payment_gateway_label": "عبّر",
+        "manual_payment_gateway_label": "يدوي",
         "billing_address_title": "عنوان الفوترة",
-        "free_label": "مجانًا"
+        "free_label": "مجاني"
       },
       "payment_gateway": {
-        "credit_card_label": "بطاقة ائتمانية",
-        "bogus_label": "اختبار بوابة الدفع",
+        "credit_card_label": "بطاقة ائتمان",
+        "bogus_label": "بوابة الدفع التجريبية",
         "bank_deposit_label": "إيداع بنكي",
-        "bank_account_label": "حساب مصرفي",
+        "bank_account_label": "الحساب المصرفي",
         "cash_on_delivery_label": "الدفع عند الاستلام (COD)",
         "money_order_label": "حوالة مالية",
-        "debit_card_label": "بطاقة خصم مباشر",
+        "debit_card_label": "بطاقة خصم",
         "credit_or_debit_card_label": "ائتمان/خصم",
         "deferred_payment_label": "اختر طريقة الدفع لاحقًا",
-        "fixed_payment_label": "سيستحق دفعك في {{dueDate}}.",
-        "generic_payment_terms": "أنت تستخدم شروط {{translatedName}}. سيستحق دفعك في {{dueDate}}.",
+        "fixed_payment_label": "سيكون موعد استحقاق دفعتك في {{dueDate}}.",
+        "generic_payment_terms": "أنت على شروط {{translatedName}}. يستحق سداد دفعتك في {{dueDate}}.",
         "login_prompt": {
           "no_access": {
-            "message": "{{logIn}} إلى حساب يتيح الوصول إلى هذا الموقع لإضافة طرق الدفع المحفوظة أو استخدامها.",
-            "link": "تسجيل الدخول"
+            "message": "سجّل الدخول إلى حساب لديه صلاحية الوصول إلى هذا الموقع لإضافة وسائل الدفع المحفوظة أو استخدامها. {{logIn}}",
+            "link": "سجّل الدخول"
+          },
+          "not_signed_in": {
+            "link": "سجّل الدخول"
+          },
+          "different_account": {
+            "message": "لقد سجّلت الدخول إلى حساب آخر. {{switchAccount}} لاستخدام طرق الدفع المحفوظة."
           }
         },
-        "direct_payment_terms": "أنت مشمول بشروط {{translatedName}}. سيتم خصم المبلغ من بطاقتك في {{dueDate}}.",
+        "direct_payment_terms": "أنت تستخدم شروط {{translatedName}}. سيتم خصم المبلغ من بطاقتك في {{dueDate}}.",
         "fixed_direct_payment_terms": "سيتم خصم المبلغ من بطاقتك في {{dueDate}}.",
-        "order_due_on_fulfillment_choose_later": "سيستحق دفعك بمجرد تنفيذ طلبك.",
+        "order_due_on_fulfillment_choose_later": "سيكون الدفع مستحقًا بمجرد تجهيز طلبك.",
         "order_due_on_fulfillment_payment": "سيتم خصم المبلغ من بطاقتك بمجرد تنفيذ طلبك.",
-        "order_due_on_receipt_choose_later": "يستحق دفعك عند الاستلام.",
-        "order_deposit_due_now": "{{depositAmount}} مستحق اليوم. الرصيد وفق شروط {{translatedName}}، ويستحق في {{dueDate}}.",
-        "order_deposit_due_on_fulfillment": "مبلغ {{depositAmount}} مستحق اليوم. وسيصبح الرصيد مستحقًا عند إتمام طلبك.",
-        "order_deposit_due_on_receipt": "{{depositAmount}} مستحق اليوم. وسيستحق المبلغ المتبقي لاحقًا.",
-        "order_deposit_due_on_fixed_date": "يستحق سداد {{depositAmount}} اليوم. وسيستحق سداد الرصيد في {{dueDate}}.",
-        "draft_order_payment_due_later_no_terms": "سيستحق دفعك بمجرد تأكيد طلبك.",
+        "order_due_on_receipt_choose_later": "سيكون الدفع مستحقًا عند الاستلام.",
+        "order_deposit_due_now": "يستحق {{depositAmount}} اليوم. أما الرصيد فيخضع لشروط {{translatedName}} ويستحق في {{dueDate}}.",
+        "order_deposit_due_on_fulfillment": "{{depositAmount}} مستحق اليوم. وسيستحق الرصيد عند تنفيذ طلبك.",
+        "order_deposit_due_on_receipt": "يستحق {{depositAmount}} اليوم. وسيستحق المبلغ المتبقي لاحقًا.",
+        "order_deposit_due_on_fixed_date": "يستحق {{depositAmount}} اليوم. ويستحق باقي المبلغ في {{dueDate}}.",
+        "draft_order_payment_due_later_no_terms": "سيحين موعد السداد بعد تأكيد طلبك.",
         "draft_order_payment_due_later_no_terms_payment_selected": "سيتم خصم المبلغ من بطاقتك بمجرد تأكيد طلبك.",
-        "draft_order_payment_due_later_terms": "ستصبح على علاقة ودّية مع {{translatedName}} بمجرد تأكيد طلبك.",
-        "draft_order_payment_due_on_fulfillment": "سيستحق دفعك بمجرد تأكيد طلبك وتنفيذه.",
-        "draft_order_deposit_due_later": "سيستحق دفع {{depositAmount}} عند تأكيد طلبك. وسيكون الرصيد وفقًا لشروط {{translatedName}}.",
-        "draft_order_deposit_due_on_fulfillment": "سيستحق مبلغ {{depositAmount}} عند تأكيد طلبك. وسيُستحق المبلغ المتبقي بعد تنفيذ طلبك."
+        "draft_order_payment_due_later_terms": "ستصبحان على علاقة ودّية مع {{translatedName}} بمجرد تأكيد طلبك.",
+        "draft_order_payment_due_on_fulfillment": "سيكون الدفع مستحقًا بعد تأكيد طلبك وتنفيذه.",
+        "draft_order_deposit_due_later": "يستحق مبلغ {{depositAmount}} عند تأكيد طلبك. ويُدفع الرصيد وفق شروط {{translatedName}}.",
+        "draft_order_deposit_due_on_fulfillment": "سيكون {{depositAmount}} مستحقًا عند تأكيد طلبك. وسيُدفع المبلغ المتبقي بعد تنفيذ طلبك.",
+        "credit_or_debit_tile_label": "ائتمان أو خصم"
       },
       "pickup_point": {
         "business_hours": "ساعات العمل",
         "address_label": "العنوان",
-        "could_not_resolve_address": "تعذر العثور على عنوانك. حاول مرة أخرى أو استخدم عنوانًا مختلفًا.",
-        "change": "تغيير الموقع",
+        "could_not_resolve_address": "تعذّر العثور على عنوانك. حاول مرة أخرى أو استخدم عنوانًا مختلفًا.",
+        "change": "غيّر الموقع",
         "location_is_currently_closed": "مغلق",
         "no_business_hours": "لا تتوفر ساعات العمل",
         "open_twenty_four_hours": "مفتوح على مدار الساعة طوال أيام الأسبوع",
         "title": "نقطة الاستلام",
         "or": "أو",
-        "search_button": "بحث",
+        "search_button": "ابحث",
         "selector_tabs": "محدد نقطة الاستلام",
-        "selector_tab_map": "الخريطة",
-        "selector_tab_list": "القائمة",
+        "selector_tab_map": "خريطة",
+        "selector_tab_list": "قائمة",
         "no_pickup_points_near_you": "لم يتم العثور على نقاط استلام بالقرب من العنوان المحدد",
         "no_pickup_points_near_location": "لم يتم العثور على نقاط استلام بالقرب من موقعك",
         "pickup_unavailable_banner_title": {
-          "one": "لا تتوفر نقاط استلام لعنصرك",
+          "one": "لا تتوفر نقاط استلام لمنتجك",
           "other": "لا توجد نقاط استلام متاحة لمنتجاتك"
         },
         "no_pickup_points_found": "لم يتم العثور على نقاط استلام",
@@ -2540,29 +2579,29 @@
           "next_accessibility_label": "الصفحة التالية",
           "previous_accessibility_label": "الصفحة السابقة",
           "header": {
-            "one": "عرض %{first} - %{last} من أصل %{count} نقطة",
-            "other": "عرض %{first} - %{last} من أصل %{count} نقطة"
+            "one": "عرض %{first} - %{last} من %{count} نقطة",
+            "other": "عرض %{first} - %{last} من %{count} نقطة"
           },
           "selected_pickup_point_label": {
-            "one": "%{pickup_point_index} من %{count} نقطة",
-            "other": "%{pickup_point_index} من أصل %{count} نقطة"
+            "one": "النقطة %{pickup_point_index} من %{count}",
+            "other": "النقطة %{pickup_point_index} من %{count}"
           },
           "selected_page": {
-            "one": "%{first} - %{last} من أصل %{count} نقطة",
+            "one": "%{first} - %{last} من %{count} نقطة",
             "other": "%{first} - %{last} من أصل %{count} نقطة"
           }
         },
         "number_of_pickup_points_near_location": {
-          "one": "%{count} نقطة استلام بالقرب من موقعك",
+          "one": "نقطة استلام واحدة بالقرب من موقعك: %{count}",
           "other": "%{count} نقاط استلام بالقرب من موقعك"
         },
         "waiting_on_pickup_point_location_notice": "جارٍ البحث عن نقاط الاستلام...",
         "geolocation": {
           "shared_location_button": "استخدم موقعي",
           "errors": {
-            "unsuported_by_browser": "متصفحك لا يدعم الحصول على الموقع الجغرافي. حاول مرة أخرى أو استخدم متصفحًا مختلفًا.",
+            "unsuported_by_browser": "متصفحك لا يدعم تحديد الموقع الجغرافي. حاول مرة أخرى أو استخدم متصفحًا آخر.",
             "permission_not_allowed": "السماح بمشاركة موقعك.",
-            "permission_denied": "تعذّر الحصول على موقعك. حاول مرة أخرى."
+            "permission_denied": "تعذّر تحديد موقعك. حاول مرة أخرى."
           }
         }
       },
@@ -2570,39 +2609,39 @@
         "page_title": "ما بعد الشراء",
         "title": "ما بعد الشراء",
         "escape_confirmation": "لقد دفعت ثمن طلبك.",
-        "escape_action": "عرض تأكيد الطلب ›",
+        "escape_action": "اعرض تأكيد الطلب ›",
         "components": {
           "close": "إغلاق",
-          "expand": "عرض المزيد",
+          "expand": "اعرض المزيد",
           "processing": "جارٍ المعالجة…",
-          "submit": "إرسال"
+          "submit": "أرسل"
         }
       },
       "processing": {
         "redirecting_page_title": "جارٍ إعادة التوجيه…",
         "redirecting_title": "جارٍ إعادة التوجيه…",
-        "redirecting_notice": "انتظر ريثما نعيد توجيهك.",
+        "redirecting_notice": "انتظر بينما نعيد توجيهك.",
         "redirecting_to_bank": "جارٍ إعادة التوجيه إلى {{bank}}",
-        "complete_your_purchase_title": "أكمل عملية الشراء الخاصة بك",
+        "complete_your_purchase_title": "أكمل عملية الشراء",
         "continue_to_payment_gateway_notice": "تابع إلى الدفع لإضافة معلومات الدفع الخاصة بك.",
-        "continue_to_payment_gateway_button_label": "تابع إلى الدفع",
+        "continue_to_payment_gateway_button_label": "متابعة الدفع",
         "complete_your_purchase_title_error": "صحّح معلومات الدفع الخاصة بك",
-        "continue_to_payment_gateway_notice_error": "تعذّر التحقّق من معلومات الدفع الخاصة بك.",
-        "continue_to_payment_gateway_button_label_error": "تحديث معلومات الدفع",
+        "continue_to_payment_gateway_notice_error": "تعذّر التحقق من معلومات الدفع الخاصة بك.",
+        "continue_to_payment_gateway_button_label_error": "حدّث معلومات الدفع",
         "page_title": "ترتيب المعالجة",
-        "action_required": "الإجراء مطلوب",
+        "action_required": "يلزم اتخاذ إجراء",
         "modal_notice": "نتواصل مع {{paymentMethod}}",
         "title": "ترتيب المعالجة",
-        "your_order_has_been_received_title": "شكرًا لطلبك",
-        "you_will_receive_confirmation": "نتلقى الكثير من الطلبات الآن. من المفترض أن يصلك تأكيد عبر البريد الإلكتروني أو رسالة نصية قريبًا. إذا لم يصلك خلال الساعة القادمة، فأخبرنا.",
-        "you_will_not_be_charged": "لن يتم تحصيل أي رسوم منك حتى الآن",
+        "your_order_has_been_received_title": "شكرًا على طلبك",
+        "you_will_receive_confirmation": "نتلقى الكثير من الطلبات الآن. من المفترض أن يصلك التأكيد عبر البريد الإلكتروني أو رسالة نصية قريبًا. إذا لم يصلك خلال الساعة القادمة، فأخبرنا بذلك.",
+        "you_will_not_be_charged": "لن يتم تحصيل أي مبلغ منك الآن",
         "wait": {
           "short": "جارٍ معالجة طلبك.",
           "medium": {
-            "one": "يجري تجهيز طلبك. مدة الانتظار المقدّرة هي %{count} دقيقة.",
-            "other": "جارٍ معالجة طلبك. مدة الانتظار المقدّرة هي %{count} دقيقة."
+            "one": "يجري تجهيز طلبك. وقت الانتظار المتوقع %{count} دقيقة.",
+            "other": "جارٍ تجهيز طلبك. مدة الانتظار المقدّرة %{count} دقيقة."
           },
-          "long": "ستتلقى بريدًا إلكترونيًا فور معالجة طلبك. هناك حاليًا عدد كبير من الطلبات.",
+          "long": "ستتلقى بريدًا إلكترونيًا بمجرد معالجة طلبك. هناك حاليًا عدد كبير من الطلبات.",
           "no_auto_refresh_html": "إذا لم تتم إعادة توجيهك تلقائيًا، %{link}.",
           "refresh_this_page": "حدّث هذه الصفحة"
         },
@@ -2610,27 +2649,27 @@
         "remote_checkout_count": "%{current} من %{total}"
       },
       "remote_merchandise_only": {
-        "title": "أكمل عملية الشراء الخاصة بك",
-        "remote_only_notice": "تُباع هذه المنتجات وتُشحن من قِبل متاجر أخرى. أتمم عملية الدفع مع كل متجر لإكمال عملية الشراء.",
+        "title": "أكمل عملية الشراء",
+        "remote_only_notice": "تُباع هذه المنتجات وتُشحن من متاجر أخرى. أتمم عملية الشراء لدى كل متجر لإتمام طلبك.",
         "return_to_store_label": "العودة إلى المتجر",
         "detail_item_label": {
           "one": "{{count}} عنصر",
-          "other": "{{count}} عنصر"
+          "other": "{{count}} عناصر"
         },
-        "checkout_on_shop_label": "إتمام الشراء على %{shop_name}",
-        "single_shop_transition": "جارٍ إعادة توجيهك إلى %{advertiser} لإتمام عملية الشراء."
+        "checkout_on_shop_label": "أتمم عملية الشراء على %{shop_name}",
+        "single_shop_transition": "جارٍ توجيهك إلى %{advertiser} لإتمام عملية الشراء."
       },
       "redeemable_errors": {
         "gift_card": {
           "duplicate": "تم تطبيق بطاقة الهدايا على طلبك بالفعل",
-          "insufficient_funds": "بطاقة الهدايا هذه لا تحتوي على أي رصيد متبقٍ",
+          "insufficient_funds": "لا يتبقى رصيد في بطاقة الهدايا هذه",
           "expired": "انتهت صلاحية بطاقة الهدايا هذه",
           "not_available": "بطاقة الهدايا هذه لم تعد متاحة",
           "invalid": "أدخل بطاقة هدايا صالحة",
           "currency_mismatch": "تُقبل بطاقات الهدايا بعملة %{shop_currency} فقط",
-          "generic": "تعذّر إضافة بطاقة الهدايا إلى صفحة الدفع",
+          "generic": "تعذرت إضافة بطاقة الهدايا إلى صفحة إتمام الشراء",
           "throttle_limit_exceeded": "لقد تجاوزت الحد الأقصى لعدد المحاولات. حاول مرة أخرى لاحقًا.",
-          "no_longer_available": "لم يعد بالإمكان استخدام بطاقة الهدايا هذه مع عملية الدفع هذه"
+          "no_longer_available": "لم يعد بالإمكان استخدام بطاقة الهدايا هذه لإتمام عملية الدفع"
         }
       },
       "review": {
@@ -2642,40 +2681,40 @@
           "change_contact_method_link_label": "تغيير معلومات الاتصال",
           "change_billing_address_link_label": "تغيير عنوان الفوترة",
           "change_company_location_link_label": "تغيير موقع الشركة",
-          "change_shipping_address_link_label": "تغيير عنوان الشحن",
-          "change_shipping_method_link_label": "تغيير طريقة الشحن",
+          "change_shipping_address_link_label": "غيّر عنوان الشحن",
+          "change_shipping_method_link_label": "غيّر طريقة الشحن",
           "change_payment_method_link_label": "تغيير طريقة الدفع",
           "change_purchase_order_number_label": "تغيير رقم أمر الشراء",
           "change_delivery_method_link_label": "تغيير طريقة التوصيل",
-          "no_address": "(لا يوجد عنوان)",
+          "no_address": "(بدون عنوان)",
           "due_after_order_reviewed_html": "مستحق بعد مراجعة الطلب",
           "company_location": "موقع الشركة",
-          "shipping_address_title": "الشحن إلى",
+          "shipping_address_title": "اشحن إلى",
           "shipping_method_title": "طريقة الشحن",
           "payment_method_title": "طريقة الدفع",
           "pick_up_in_store_shipping_method_html": "الاستلام من المتجر · %{location_name}",
           "purchase_order_number_title": "رقم أمر الشراء",
           "no_purchase_order_number": "(لا يوجد رقم أمر شراء)",
-          "no_purchase_order_number_long": "لا يوجد رقم أمر شراء",
-          "review_title_free_order": "راجِع طلبك وأكمله",
+          "no_purchase_order_number_long": "لا يوجد رقم لأمر الشراء",
+          "review_title_free_order": "راجع طلبك وأكمله",
           "payment_method_saved_company_location": "حفظ البطاقة لهذا الموقع",
           "pickup_items_at": {
-            "one": "استلام %{count} عنصر عند",
-            "other": "استلام %{count} عناصر في"
+            "one": "استلم %{count} عنصرًا من",
+            "other": "استلم %{count} من العناصر في"
           },
           "ship_items_to": {
             "one": "اشحن %{count} عنصرًا إلى",
-            "other": "شحن %{count} من العناصر إلى"
+            "other": "اشحن %{count} من العناصر إلى"
           }
         },
         "block_title": "راجع معلوماتك",
         "title": "مراجعة",
         "review_title": "أكمل طلبك",
-        "review_and_confirm_title": "راجِع وأكِّد",
-        "checkout_as_guest": "إتمام الشراء كزائر",
-        "checkout_a_different_way": "جرّب طريقة مختلفة",
+        "review_and_confirm_title": "راجع وأكّد",
+        "checkout_as_guest": "إتمام الشراء كضيف",
+        "checkout_a_different_way": "اكتشف طريقة مختلفة",
         "item_header": {
-          "change_value": "تغيير القيمة",
+          "change_value": "غيّر القيمة",
           "section": "قسم",
           "value": "القيمة"
         }
@@ -2685,15 +2724,15 @@
       },
       "remote": {
         "errors": {
-          "only_remote_merchandise_lines": "تحتوي عملية الدفع على منتجات المتجر البعيد فقط. يلزم الانتقال إلى المتجر البعيد لإكمال عملية الدفع.",
-          "currency_mismatch": "لا يمكن إضافة هذا المنتج إلى سلة التسوق لأنّه من متجر يستخدم عملة مختلفة.",
-          "currency_mismatch_removal": "تمت إزالة أحد العناصر من سلة التسوق لأنه من متجر يستخدم عملة مختلفة.",
-          "max_remote_shops_exceeded": "لا يمكن إضافة هذا المنتج لأن سلة التسوق تحتوي بالفعل على الحد الأقصى من المنتجات من متاجر أخرى."
+          "only_remote_merchandise_lines": "لا تحتوي صفحة الدفع إلا على منتجات المتجر البعيد. يلزم الانتقال إلى المتجر البعيد لإتمام عملية الدفع.",
+          "currency_mismatch": "لا يمكن إضافة هذا المنتج إلى سلة التسوق لأنه من متجر يستخدم عملة مختلفة.",
+          "currency_mismatch_removal": "تمت إزالة أحد المنتجات من سلة التسوق لأن المتجر الذي يبيعه يستخدم عملة مختلفة.",
+          "max_remote_shops_exceeded": "لا يمكن إضافة هذا المنتج لأن سلتك تحتوي بالفعل على الحد الأقصى من المنتجات من متاجر أخرى."
         }
       },
       "required_extensions": {
         "errors": {
-          "interaction_required": "يلزم التفاعل مع الإضافة لإتمام عملية الدفع."
+          "interaction_required": "يلزم إجراء تفاعل مع إحدى الإضافات لإكمال عملية الدفع."
         }
       },
       "shipping": {
@@ -2945,7 +2984,7 @@
         },
         "subtitle_no_match": "هذا العنوان لا يطابق أيًا من عناوينك المحفوظة.",
         "subtitle_must_use": "سيتم شحن طلبك إلى هذا العنوان.",
-        "continue": "متابعة باستخدام هذا العنوان",
+        "continue": "تابع باستخدام هذا العنوان",
         "use_saved_address": "استخدم عنوانًا مختلفًا",
         "return_to_cart": "العودة إلى سلة التسوق"
       },
