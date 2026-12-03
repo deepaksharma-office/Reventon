@@ -4635,7 +4635,7 @@
       "type": "_blocks",
       "blocks": {
         "k_google_reviews_importer_app_embeded_gBaXBk": {
-          "type": "shopify://apps/k-google-reviews-importer/blocks/app-embeded/d356cdc8-81d9-427a-96f3-78536845c525",
+          "type": "shopify://apps/k-google-reviews/blocks/app-embeded/d356cdc8-81d9-427a-96f3-78536845c525",
           "settings": {
             "popup_embedded_id": "googrev-id-10289429611705343974"
           }
@@ -5830,15 +5830,39 @@
     "178947520856d5f1b0": {
       "type": "_blocks",
       "blocks": {
-        "k_google_reviews_importer_app_embeded_Vx8XNc": {
-          "type": "shopify://apps/k-google-reviews-importer/blocks/app-embeded/d356cdc8-81d9-427a-96f3-78536845c525",
+        "google_reviews_carousel_widget_block_jhDWnQ": {
+          "type": "shopify://apps/google-reviews/blocks/carousel-widget-block/8b378e9e-c56d-47ce-a754-feca5e0caf59",
           "settings": {
-            "popup_embedded_id": "googrev-id-25563"
+            "contentIndex": "1",
+            "tag": "",
+            "variant": "carousel",
+            "headerType_rotator": "top",
+            "headerType_carousel": "top",
+            "navigationType": "arrows",
+            "customContentIndex": 31,
+            "font": "theme",
+            "themeId": "light",
+            "ratingType": "stars",
+            "emojiType": "0",
+            "cardColor": "#F3F6F9",
+            "starsColor": "#FBB000",
+            "textColor": "#404040",
+            "transparent": 1,
+            "solidShadow": false,
+            "hasShadow": false,
+            "autoscroll": true,
+            "fluidScrolling": false,
+            "delay": 5,
+            "reviewPhotosType_carousel": "small",
+            "reviewPhotosType_rotator": "small",
+            "writeReview": true,
+            "writeReview_rotator": true,
+            "fixedReviewsHeight": true
           }
         }
       },
       "block_order": [
-        "k_google_reviews_importer_app_embeded_Vx8XNc"
+        "google_reviews_carousel_widget_block_jhDWnQ"
       ],
       "settings": {
         "content_direction": "column",
@@ -5864,8 +5888,8 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
+        "padding-block-start": 40,
+        "padding-block-end": 40
       }
     }
   },
@@ -5880,12 +5904,12 @@
     "collection_list_yyABBD",
     "product_list_fa6P9H",
     "featured_product_information_qjBqjg",
+    "178947520856d5f1b0",
     "carousel_4i7jmh",
     "slideshow_cJdEQQ",
     "178524324542001d76",
     "section_d7yQRU",
     "section_dBPMGm",
-    "section_ypN4CL",
-    "178947520856d5f1b0"
+    "section_ypN4CL"
   ]
 }
