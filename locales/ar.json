@@ -3517,9 +3517,9 @@
         "order_status_confirmed_order_local": "نجهز طلبك للتوصيل.",
         "order_status_confirmed_order_local_pick_up": "نجهّز طلبك.",
         "order_status_confirmed_order_local_payment": "نجهّز طلبك.",
-        "order_status_updates_with_email": "ستتلقى تحديثات الشحن والتسليم عبر البريد الإلكتروني.",
-        "order_status_updates_with_phone": "يمكنك الحصول على تحديثات الشحن والتوصيل عبر الرسائل النصية.",
-        "order_status_updates_with_email_and_phone": "ستتلقى تحديثات الشحن والتسليم عبر البريد الإلكتروني.",
+        "order_status_updates_with_email": "ستتلقى تحديثات الشحن والتوصيل عبر البريد الإلكتروني.",
+        "order_status_updates_with_phone": "يمكنك تلقي تحديثات الشحن والتوصيل عبر الرسائل النصية.",
+        "order_status_updates_with_email_and_phone": "ستتلقى تحديثات الشحن والتوصيل عبر البريد الإلكتروني.",
         "order_status_updates_with_missing": "اختر الطريقة التي تريد بها تلقي تحديثات الشحن.",
         "order_status_confirmed_with_installments_payment_return": "أعد توجيه انتباهك إلى موظف المبيعات.",
         "order_status_confirmed_with_installments_payment_confirm": "ستتلقى قريبًا رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك وتفاصيل جدول أقساطك.",
@@ -3529,43 +3529,43 @@
         "non_shippable_title": "اكتمل طلبك",
         "order_number_label": "رقم الطلب",
         "thank_you_confirmed_with_email_description": {
-          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا",
-          "multi_store": "ستتلقى قريبًا رسائل بريد إلكتروني منفصلة للتأكيد من كل متجر"
+          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا.",
+          "multi_store": "ستتلقى قريبًا رسائل تأكيد منفصلة من كل متجر"
         },
         "thank_you_confirmed_with_phone_description": {
-          "single_store": "ستتلقى رسالة تأكيد قريبًا",
+          "single_store": "ستتلقى رسالة تأكيد قريبًا.",
           "multi_store": "ستتلقى قريبًا رسائل تأكيد منفصلة من كل متجر."
         },
         "thank_you_confirmed_with_email_and_phone_description": {
-          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا",
-          "multi_store": "ستتلقى قريبًا رسائل بريد إلكتروني منفصلة للتأكيد من كل متجر"
+          "single_store": "ستتلقى رسالة تأكيد عبر البريد الإلكتروني قريبًا.",
+          "multi_store": "ستتلقى قريبًا رسائل تأكيد منفصلة من كل متجر"
         },
         "thank_you_confirmed_order_with_email": "ستتلقى قريبًا رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_confirmed_order_with_phone": "ستتلقى رسالة تأكيد تتضمن رقم طلبك بعد قليل.",
+        "thank_you_confirmed_order_with_phone": "ستتلقى قريبًا رسالة تأكيد تتضمن رقم طلبك.",
         "thank_you_confirmed_order_with_email_and_phone": "ستتلقى قريبًا رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_confirmed_orders_with_email": "ستتلقى قريبًا رسائل بريد إلكتروني منفصلة لتأكيد طلباتك، تتضمن أرقام الطلبات.",
-        "thank_you_confirmed_orders_with_phone": "ستتلقى قريبًا رسائل تأكيد منفصلة تتضمن أرقام طلباتك.",
-        "thank_you_confirmed_orders_with_email_and_phone": "ستتلقى قريبًا رسائل بريد إلكتروني منفصلة لتأكيد طلباتك، تتضمن أرقام الطلبات.",
-        "thank_you_confirmed_order_with_email_payment": "لقد أجريت دفعةً على طلبك في تاريخ %{date}.",
-        "thank_you_confirmed_order_with_phone_payment": "لقد أجريت دفعةً على طلبك في تاريخ %{date}.",
-        "thank_you_confirmed_order_with_email_and_phone_payment": "لقد أجريت دفعةً على طلبك في تاريخ %{date}.",
-        "thank_you_confirmed_order_with_email_pick_up": "ستتلقى رسالة بريد إلكتروني عندما يصبح طلبك جاهزًا للاستلام.",
+        "thank_you_confirmed_orders_with_email": "ستتلقى قريبًا رسائل تأكيد منفصلة عبر البريد الإلكتروني تتضمن أرقام طلباتك.",
+        "thank_you_confirmed_orders_with_phone": "ستتلقى قريبًا رسائل تأكيد منفصلة تتضمن أرقام طلباتك",
+        "thank_you_confirmed_orders_with_email_and_phone": "ستتلقى قريبًا رسائل تأكيد منفصلة عبر البريد الإلكتروني تتضمن أرقام طلباتك.",
+        "thank_you_confirmed_order_with_email_payment": "لقد أجريت دفعة على طلبك بتاريخ %{date}.",
+        "thank_you_confirmed_order_with_phone_payment": "لقد أجريت دفعة على طلبك بتاريخ %{date}.",
+        "thank_you_confirmed_order_with_email_and_phone_payment": "لقد أجريت دفعة على طلبك بتاريخ %{date}.",
+        "thank_you_confirmed_order_with_email_pick_up": "ستصلك رسالة بريد إلكتروني عندما يصبح طلبك جاهزًا للاستلام.",
         "thank_you_confirmed_order_with_phone_pick_up": "ستتلقى رسالة نصية عندما يصبح طلبك جاهزًا للاستلام.",
-        "thank_you_confirmed_order_with_email_and_phone_pick_up": "ستتلقى رسالة بريد إلكتروني عندما يصبح طلبك جاهزًا للاستلام.",
+        "thank_you_confirmed_order_with_email_and_phone_pick_up": "ستصلك رسالة بريد إلكتروني عندما يصبح طلبك جاهزًا للاستلام.",
         "thank_you_confirmed_order_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_confirmed_order_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_confirmed_order_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
-        "thank_you_confirmed_order_with_draft_payment": "سنُعلمك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
-        "thank_you_confirmed_order_with_draft_pick_up": "سنُعلمك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "thank_you_confirmed_order_with_draft_payment": "سنخبرك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "thank_you_confirmed_order_with_draft_pick_up": "سنخبرك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
         "thank_you_item_label": {
           "one": "%{count} عنصر",
-          "other": "%{count} عنصر"
+          "other": "%{count} عناصر"
         },
         "thank_you_from_shop": "من %{shop_name}",
         "thank_you_from_other_store": "من متجر آخر",
-        "thank_you_payments_app_failed_pending_payment": "لم يتم تحصيل أي رسوم من طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
-        "thank_you_payments_app_failed_pending_payment_payment": "لم يتم تحصيل أي رسوم من طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
-        "thank_you_payments_app_failed_pending_payment_pick_up": "لم يتم تحصيل أي رسوم من طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_failed_pending_payment": "لم يتم خصم أي مبلغ مقابل طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_failed_pending_payment_payment": "لم يتم خصم أي مبلغ مقابل طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
+        "thank_you_payments_app_failed_pending_payment_pick_up": "لم يتم خصم أي مبلغ مقابل طلبك. عُد إلى سلة التسوق لمراجعة طلبك والدفع مرة أخرى.",
         "thank_you_payments_app_pending_payment_description_default_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_payments_app_pending_payment_description_default_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_payments_app_pending_payment_description_default_with_email_and_phone": "ستتلقى قريبًا رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
@@ -3577,104 +3577,157 @@
         "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_payment": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
         "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_pick_up": "بعد إتمام عملية الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone": "بعد إتمام الدفع، ستتلقى رسالة تأكيد تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "بعد إتمام الدفع، ستتلقى رسالة تأكيد تتضمن رقم طلبك.",
-        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_pick_up": "بعد إتمام الدفع، ستتلقى رسالة تأكيد تتضمن رقم طلبك.",
-        "title": "شكرًا لك على شرائك!",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_pick_up": "بعد إتمام الدفع، ستتلقى رسالة تأكيد عبر البريد الإلكتروني تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone": "بعد إتمام الدفع، ستتلقى رسالة تأكيد نصية تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "بعد إتمام الدفع، ستتلقى رسالة تأكيد نصية تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_pick_up": "بعد إتمام الدفع، ستتلقى رسالة تأكيد نصية تتضمن رقم طلبك.",
+        "title": "شكرًا على شرائك!",
         "tracking_number": "رقم التتبع:",
         "thank_you_title": "تم تأكيد طلبك",
         "thank_you_title_payment": "تم تأكيد دفعتك",
         "thank_you_title_review": "تم إرسال طلبك للمراجعة",
-        "thank_you_title_payments_app_pending_default": "جارٍ معالجة دفعتك",
+        "thank_you_title_payments_app_pending_default": "جارٍ معالجة عملية الدفع الخاصة بك",
         "thank_you_title_payments_app_pending_buyer_action_required": "تم استلام طلبك",
-        "thank_you_title_payments_app_failed_pending_payment": "تعذّر معالجة دفعتك",
+        "thank_you_title_payments_app_failed_pending_payment": "تعذرت معالجة دفعتك",
         "thank_you_unconfirmed_items_heading": {
           "one": "لم يتم تأكيد عنصر واحد",
-          "other": "بعض العناصر لم يتم تأكيدها"
+          "other": "لم يتم تأكيد بعض العناصر"
         },
         "thank_you_unconfirmed_items_description": {
-          "one": "لم يتم تحصيل أي رسوم منك.",
-          "other": "لم يتم تحصيل رسوم منك مقابل هذه العناصر"
+          "one": "لم يتم تحصيل أي مبلغ منك مقابل هذا",
+          "other": "لم يتم تحصيل رسوم منك مقابل هذه الأشياء"
         },
         "thank_you_payments_app_pending_payment_description_default_with_missing_pick_up": "تواصل معنا عبر البريد الإلكتروني أو الهاتف لتلقي تأكيد الطلب.",
-        "thank_you_payments_app_pending_payment_description_default_with_phone": "ستتلقى رسالة تأكيد تتضمن رقم طلبك بعد قليل.",
-        "thank_you_payments_app_pending_payment_description_default_with_phone_payment": "ستتلقى رسالة تأكيد تتضمن رقم طلبك بعد قليل.",
-        "thank_you_payments_app_pending_payment_description_default_with_phone_pick_up": "ستتلقى رسالة تأكيد تتضمن رقم طلبك بعد قليل.",
-        "thank_you_payments_app_pending_payment_description_provider_action_required_default": "ستتلقى رسالة بريد إلكتروني عند تأكيد دفعتك.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone": "ستتلقى قريبًا رسالة تأكيد تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_payment": "ستتلقى قريبًا رسالة تأكيد تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_pick_up": "ستتلقى قريبًا رسالة تأكيد تتضمن رقم طلبك.",
+        "thank_you_payments_app_pending_payment_description_provider_action_required_default": "ستتلقى رسالة بريد إلكتروني عند تأكيد الدفع.",
         "track_your_order_link_text": "تتبّع طلبك",
-        "updated_time": "تم التحديث منذ %{time_ago}",
-        "unfulfilled_items_title": "جارٍ التحضير للشحن",
-        "unfulfilled_items_description": "نُجهّز هذه العناصر حاليًا للشحن.",
+        "updated_time": "تم التحديث قبل %{time_ago}",
+        "unfulfilled_items_title": "جارٍ التجهيز للشحن",
+        "unfulfilled_items_description": "نجهّز هذه المنتجات حاليًا للشحن.",
         "track_shipment": "تتبّع الشحنة",
         "view_business_customer_account": "عرض الحساب",
         "thank_you_ready_for_picked_up": "تم استلام طلبك من %{address}.",
         "vat_invoices": {
           "title": "فواتير ضريبة القيمة المضافة"
         },
-        "verify_shop_account_title": "تحقّق من حسابك على Shop",
-        "verify_shop_account_message": "تم حفظ معلوماتك باستخدام Shop، تحقّق من حسابك لاستخدامها تلقائيًا على ملايين المتاجر.",
+        "verify_shop_account_title": "تحقّق من حسابك في Shop",
+        "verify_shop_account_message": "تم حفظ معلوماتك باستخدام Shop، تحقّق من حسابك لاستخدامها تلقائيًا في ملايين المتاجر.",
         "verify_shop_account_cta": "تحقّق من حسابك",
-        "verify_shop_account_confirmation": "تم حفظ تفاصيل الدفع",
+        "verify_shop_account_confirmation": "تم حفظ تفاصيل إتمام الشراء",
         "items_fulfilled_by_store_single": "ستأتي المنتجات التي اشتريتها من %{remote_shop_name}.",
         "hsa_qualification": {
           "review_pending": "يراجع طبيب شريك لدى Truemed استبيانك الصحي. لن تُخصم أي مبالغ من بطاقتك إلا إذا صدرت رسالة ضرورة طبية. ستصلك رسالة تأكيد عبر البريد الإلكتروني قريبًا.",
           "review_pending_pickup": "يراجع طبيب شريك لدى Truemed استبيانك الصحي. لن تُخصم أي مبالغ من بطاقتك إلا إذا صدرت رسالة ضرورة طبية."
-        }
+        },
+        "print_link_label": "اطبع الإيصال",
+        "page_title": "شكرًا لك، %{display_name}!",
+        "recommendations": {
+          "title": "قد يعجبك أيضًا"
+        },
+        "pickup_address_title": "الاستلام من",
+        "shipping_address_map_title": "خريطة Google تعرض موقع عنوان الشحن: %{address}",
+        "payment_method_not_charged": "غير مشحون",
+        "re-order": "أعد طلب العناصر نفسها",
+        "thank_you_confirmed_order_with_draft": "سنخبرك إذا احتجنا إلى مزيد من المعلومات أو عند تأكيد طلبك.",
+        "ready_for_pickup_description": "طلبك جاهز للاستلام. أحضر تأكيد الطلب عند استلامه.",
+        "ready_for_delivery_title": "طلبك جاهز للتوصيل",
+        "ready_for_delivery_description": "جهّزنا طلبك.",
+        "order_updates_title": "تحديثات الطلبات",
+        "shop_phone_description": "ستتلقى رسالة نصية تحتوي على رابط لتطبيق Shop لمساعدتك في تتبّع طلبك.",
+        "order_updates_past_step_prefix": "الخطوة السابقة:",
+        "order_updates_upcoming_step_prefix": "الخطوة القادمة:",
+        "out_for_delivery_title": "طلبك في طريقه إليك للتسليم",
+        "out_for_delivery_description_html": "طلبك في الطريق ومن المفترض أن يصل اليوم. إذا لم يتم تسليمه خلال اليومين المقبلين، %{contact_us}.",
+        "out_for_delivery_local_title": "طلبك في طريقه إليك للتسليم",
+        "picked_up_description_html": "تم استلام طلبك من %{location_name} بتاريخ %{date}.",
+        "pickup_map_marker": {
+          "callout": "الاستلام من {{location}}",
+          "directions_link_accessibility_label": "استلم من {{location}} واحصل على الاتجاهات"
+        },
+        "order_updates_description_missing": "لا تصلك تحديثات الشحن.",
+        "order_updates_subscribe_to_email_notifications": "احصل على تحديثات الشحن عبر البريد الإلكتروني",
+        "order_updates_subscribe_to_email_or_phone_notifications": "احصل على تحديثات الشحن عبر البريد الإلكتروني أو الرسائل النصية",
+        "order_updates_subscribe_to_phone_notifications": "احصل على تحديثات الشحن عبر الرسائل النصية",
+        "order_updates_submit_subscription": "أرسل",
+        "qr_code": {
+          "title": "تتبّع على هاتفك"
+        },
+        "ready_for_delivery": "جاهز للتوصيل",
+        "order_updates_subscribe_to_email_notifications_failed": "لا يمكننا حفظ هذا البريد الإلكتروني لتلقي التحديثات. حاول مرة أخرى أو استخدم بريدًا إلكترونيًا آخر.",
+        "subscriptions_management": {
+          "title": "اشتراك",
+          "description": "تابع إلى حسابك لعرض اشتراكاتك وإدارتها.",
+          "button_label": "أدر اشتراكك"
+        },
+        "resend_gift_cards_by_email": "أعد إرسال البريد الإلكتروني"
       },
       "tips": {
-        "add_tip": "إضافة إكرامية",
-        "title": "إضافة إكرامية",
-        "description": "أظهر دعمك للفريق لدى %{shop_name}",
-        "presets_description": "اختر نسبة البقشيش",
+        "add_tip": "أضف إكرامية",
+        "title": "أضف إكرامية",
+        "description": "أظهر دعمك لفريق %{shop_name}",
+        "presets_description": "اختر نسبة الإكرامية",
         "custom_label": "إكرامية مخصصة",
-        "update_tip": "تحديث النصيحة",
-        "message": "شكرًا لك، نحن نُقدّر ذلك.",
+        "update_tip": "حدّث النصيحة",
+        "message": "شكرًا لك، نحن نقدّر ذلك.",
         "no_tip_label": "لا شيء",
-        "not_available_with_spi": "غير متاح مع أقساط Shop Pay"
+        "not_available_with_spi": "غير متاح مع خدمة التقسيط من Shop Pay"
       },
       "throttle": {
         "too_many_attempts": {
           "message": "محاولات كثيرة جدًا",
           "description": "حاول مرة أخرى بعد بضع دقائق"
         },
-        "line_to_check_out": "أنت في قائمة الانتظار لإتمام عملية الشراء",
-        "cart_summary_heading": "سلة مشترياتك",
+        "line_to_check_out": "أنت في طابور الدفع",
+        "cart_summary_heading": "سلة التسوق الخاصة بك",
         "merchandise": {
           "available": "متاح",
-          "sold_out": "نفد المخزون"
+          "sold_out": "نفدت الكمية"
         },
         "inventory": {
-          "partial_inventory_banner": "جزء من سلة التسوق الخاصة بك نفد من المخزون ولن يكون متاحًا للشراء عند إتمام عملية الدفع.",
+          "partial_inventory_banner": "بعض المنتجات في سلتك نفدت ولن تكون متاحة للشراء عند إتمام الدفع.",
           "sold_out": {
-            "heading": "نفدت جميع المنتجات من سلة التسوق لديك",
-            "storefront_body": "عُد إلى المتجر لمواصلة التسوق",
-            "no_storefront_body": "للأسف، لم يعد المنتج الذي تريد شراءه متاحًا.",
+            "heading": "نفدت المنتجات من سلتك",
+            "storefront_body": "عُد إلى المتجر لمتابعة التسوق",
+            "no_storefront_body": "للأسف، لم يعد المنتج الذي ترغب في شرائه متوفرًا.",
             "link": "العودة إلى المتجر"
           }
         },
         "title": "قائمة الانتظار",
-        "time_to_checkout_title": "حان وقت إتمام الشراء - {{shopName}}",
+        "time_to_checkout_title": "حان وقت الدفع - {{shopName}}",
         "estimated_wait_time": {
-          "calculating": "جارٍ حساب الوقت التقديري للانتظار",
-          "less_than_one": "الوقت المتوقع للانتظار: أقل من دقيقة",
-          "one": "الوقت المقدّر للانتظار: {{count}} دقيقة",
-          "other": "الوقت المتوقع للانتظار: {{count}} دقيقة"
+          "calculating": "جارٍ حساب وقت الانتظار المقدّر",
+          "less_than_one": "وقت الانتظار المُقدّر: أقل من دقيقة واحدة",
+          "one": "وقت الانتظار المقدّر: {{count}} دقيقة",
+          "other": "وقت الانتظار المتوقع: {{count}} دقيقة"
         },
-        "last_checked": "(آخر فحص: {{time}})",
+        "last_checked": "(آخر تحقق: {{time}})",
         "footer": {
-          "heading": "لا تُحدّث هذه الصفحة، إذ ستتحدّث تلقائيًا.",
-          "body": "لا تُحجز المنتجات في سلة التسوق حتى تُكمل عملية الدفع."
+          "heading": "لا تُحدّث هذه الصفحة، فسيتم تحديثها تلقائيًا.",
+          "body": "لا يتم حجز المنتجات في سلة التسوق حتى إتمام عملية الدفع."
         }
       },
       "ucp": {
         "standard_errors": {
-          "item_unavailable": "لا يمكن شراء العنصر"
+          "item_unavailable": "لا يمكن شراء هذا المنتج"
+        },
+        "totals": {
+          "items_discount": "خصومات على المنتجات",
+          "discount": "خصومات الطلبات",
+          "duty": "واجب",
+          "fee": "رسوم"
+        },
+        "validation_errors": {
+          "invalid_gid": "ليس معرّف GID صالحًا من النوع %{type} (القيمة المستلمة: %{value})",
+          "missing_destination_country": "بلد عنوان الوجهة في طريقة التنفيذ غير موجود",
+          "invalid_destination_country": "كان متوقعًا أن يكون %{country_code} أحد القيم التالية: %{valid_country_codes}",
+          "unsupported_quantity_unit": "تُدعم الكميات المقاسة بالوحدة فقط (C62) وبمقياس 0. استخدم هذه الوحدة أو احذف هذه القيمة."
         }
       },
       "vaulted": {
@@ -3779,7 +3832,7 @@
         "milligram": "ملغ",
         "kilogram": "كغ",
         "milliliter": "مل",
-        "centiliter": "نعم",
+        "centiliter": "مئوية",
         "liter": "L",
         "cubic_meter": "م³",
         "millimeter": "مم",
@@ -3799,12 +3852,12 @@
       },
       "tooltip": {
         "accessibility_label_context": "مزيد من المعلومات حول %{context}",
-        "additional_payment_methods": "طرق الدفع الإضافية"
+        "additional_payment_methods": "طرق دفع إضافية"
       },
       "too_many_requests": {
-        "title": "محاولات دفع كثيرة جدًا",
-        "body": "يرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى من سلة التسوق.",
-        "body_no_cart": "يرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى.",
+        "title": "محاولات كثيرة جدًا لإتمام عملية الدفع",
+        "body": "يُرجى الانتظار بضع دقائق ثم المحاولة مجددًا من سلة التسوق.",
+        "body_no_cart": "يُرجى الانتظار بضع دقائق ثم المحاولة مجددًا.",
         "return_to_cart": "العودة إلى سلة التسوق"
       },
       "datepicker": {
