@@ -2743,12 +2743,12 @@
         "add_delivery_instructions": "أضف تعليمات التوصيل",
         "address_more": "مزيد من الإجراءات لهذا العنوان",
         "address_edit": "تعديل العنوان",
-        "address_delete": "حذف العنوان",
+        "address_delete": "احذف العنوان",
         "address_confirm": "هل أنت متأكد من رغبتك في حذف هذا العنوان من حسابك؟",
         "address_default": "تعيين كافتراضي",
         "address_form": {
-          "add_address": "إضافة عنوان",
-          "save": "حفظ",
+          "add_address": "أضف عنوانًا",
+          "save": "احفظ",
           "cancel": "إلغاء",
           "edit": "تعديل العنوان",
           "update": "حفظ التغييرات",
@@ -2758,43 +2758,43 @@
         "add_shipping_address": "أضف عنوان الشحن",
         "add_new_delivery_address": "أضف عنوان توصيل جديدًا",
         "delivery_title": "التوصيل",
-        "no_rates_for_cart_or_destination_notice": "لا توجد طرق شحن متاحة لسلة مشترياتك أو لعنوانك",
+        "no_rates_for_cart_or_destination_notice": "لا توجد طرق شحن متاحة لسلة التسوق أو عنوانك",
         "no_pickup_location_notice": "منتج واحد على الأقل من منتجاتك غير متاح للاستلام",
         "no_rates_for_country_notice": "لم يتم العثور على أسعار الشحن لهذا العنوان.",
         "no_rates_contact_notice": "تواصل معنا لمزيد من المعلومات",
-        "free_rate_label": "مجانًا",
+        "free_rate_label": "مجاني",
         "cheapest_rate_label": "الأرخص",
         "estimated_delivery_date": {
           "one": "%{count} يوم عمل",
-          "other": "%{count} يوم عمل"
+          "other": "%{count} أيام عمل"
         },
         "estimated_delivery_date_range": "من %{minimum} إلى %{maximum} يوم عمل",
         "estimated_delivery_time": "موعد التسليم المتوقع %{time}",
-        "estimated_delivery_time_range": "التوصيل المُقدّر %{min_time}–%{max_time}",
-        "delivery_today": "توصيل في اليوم نفسه %{time}",
+        "estimated_delivery_time_range": "موعد التسليم المقدّر %{min_time}–%{max_time}",
+        "delivery_today": "التوصيل في اليوم نفسه %{time}",
         "delivery_tomorrow": "التوصيل في اليوم التالي %{time}",
         "delivery": "التوصيل %{time}",
         "delivery_to": "التوصيل إلى",
-        "estimated_time": "متوقع في %{time}",
-        "estimated_time_range": "المدة المقدّرة %{min_time}–%{max_time}",
+        "estimated_time": "الوقت المقدر %{time}",
+        "estimated_time_range": "الوقت المقدّر %{min_time}–%{max_time}",
         "default_description": "يُشحن خلال يوم عمل واحد",
         "optional_shipping_line_delivery_instructions_label": "تعليمات التوصيل (اختياري)",
         "other_method": {
           "zero": "لا تتوفر طرق أخرى",
-          "one": "%{count} طريقة أخرى متاحة على",
-          "other": "%{count} طرق أخرى متاحة بدءًا من"
+          "one": "%{count} طريقة أخرى متاحة ابتداءً من",
+          "other": "طرق أخرى متاحة ابتداءً من %{count}"
         },
         "local_delivery": "التوصيل المحلي",
         "prime_not_available": {
-          "default": "خدمة التوصيل برايم غير متاحة لطلبك. تم تحديث خيارات الشحن الخاصة بك."
+          "default": "خدمة التوصيل برايم غير متاحة لطلبك. تم تحديث خيارات الشحن."
         },
         "one_time_purchase_shipping": "شحن لمرة واحدة",
         "duties_and_taxes_title": "الرسوم والضرائب",
-        "loading_progressive_rates": "جارٍ البحث عن أسعار أخرى…",
+        "loading_progressive_rates": "جارٍ البحث عن أسعار إضافية…",
         "no_other_methods_available": "لا تتوفر طرق أخرى",
         "duties_and_taxes_options": {
           "ddu_title": "الدفع عند الاستلام",
-          "ddu_caption": "قد تُطبَّق رسوم إضافية",
+          "ddu_caption": "قد تُطبَّق رسوم إضافية.",
           "ddp_title": "ادفع الآن",
           "ddp_caption": "لا توجد رسوم إضافية عند التوصيل"
         },
@@ -2804,17 +2804,17 @@
         "back": "رجوع",
         "different_shipping_method_summary": "أدخل عنوان شحن مختلفًا لعرض طرق الشحن المتاحة",
         "invalid_shipping_method_summary": "أدخل عنوان شحن صالحًا لعرض طرق الشحن المتاحة",
-        "invalid_shipping_method_summary_selected": "حدّد عنوان شحن مختلفًا لعرض طرق الشحن المتاحة",
+        "invalid_shipping_method_summary_selected": "اختر عنوان شحن مختلفًا لعرض طرق الشحن المتاحة",
         "method_summary": {
           "incomplete_address_entered": "أدخل عنوان شحن كاملًا لعرض طرق الشحن المتاحة",
-          "incomplete_address_selected": "حدّد عنوان شحن كاملًا لعرض طرق الشحن المتاحة"
+          "incomplete_address_selected": "اختر عنوان شحن كاملًا لعرض طرق الشحن المتاحة"
         },
         "local_pickup": {
           "search_address": "ابحث عن عنوان",
           "rollup_title": "موقع الاستلام",
           "rollup_accessibility_label": "خيارات موقع الاستلام"
         },
-        "missing_shipping_address": "عنوان الشحن مفقود",
+        "missing_shipping_address": "عنوان الشحن غير موجود",
         "pre_order_ships_now": "يُشحن الآن",
         "pre_order_ships_later": "يُشحن لاحقًا",
         "pre_order_ships_date": "يُشحن في %{date}",
@@ -2824,114 +2824,120 @@
         "shipping_method_one_time_purchase_group_title": "شراء لمرة واحدة",
         "shipping_method_first_shipment_group_title": {
           "one": "الشحنة الأولى",
-          "other": "أولى الشحنات"
+          "other": "الشحنات الأولى"
         },
         "shipping_method_subscription_group_title": "اشتراك",
         "shipping_method_recurring_shipments_group_title": {
-          "one": "شحنة دورية",
+          "one": "شحنة متكررة",
           "other": "الشحنات المتكررة"
         },
         "shipping_line_phone_label": "رقم الهاتف المحمول (مطلوب)",
         "shipping_line_phone": "قد يستخدم مندوب التوصيل هذا الرقم للتواصل معك.",
         "shipping_line_delivery_phone_label": "رقم الهاتف المحمول",
-        "shipping_line_delivery_phone": "قد يتم التواصل معك لإطلاعك على مستجدات توصيل طلبك.",
-        "shipping_line_delivery_instructions": "أدخل المعلومات اللازمة، مثل رموز الأبواب أو تعليمات التسليم.",
-        "shipping_rate_discounted_amount": "كان: %{original_amount}. الآن: %{amount}",
+        "shipping_line_delivery_phone": "قد يتم التواصل معك لإطلاعك على مستجدات التوصيل.",
+        "shipping_line_delivery_instructions": "أدخل المعلومات اللازمة مثل رموز الأبواب أو تعليمات التسليم.",
+        "shipping_rate_discounted_amount": "سابقًا: %{original_amount}. الآن: %{amount}",
         "subscription_delivery_description": {
           "free_shipping_cycles": {
-            "one": "شحن مجاني لـ %{count} عمليات توصيل إضافية",
-            "other": "شحن مجاني لـ %{count} عمليات توصيل إضافية"
+            "one": "شحن مجاني عند طلب %{count} توصيلات إضافية",
+            "other": "شحن مجاني بعد %{count} عملية توصيل إضافية"
           },
           "free_shipping_cycles_delivery_not_included": {
-            "one": "شحن مجاني لـ %{count} عملية توصيل",
-            "other": "شحن مجاني لـ %{count} من عمليات التسليم"
+            "one": "شحن مجاني لتوصيل %{count}",
+            "other": "شحن مجاني لـ %{count} عملية توصيل"
           },
           "first_n_order_free_with_cycle": {
-            "one": "الشحن المجاني لـ %{count} عمليات توصيل إضافية، ثم %{recurring_order_shipping_price}",
-            "other": "شحن مجاني لـ %{count} عمليات توصيل إضافية، ثم %{recurring_order_shipping_price}"
+            "one": "شحن مجاني لعدد %{count} من عمليات التوصيل الإضافية، ثم %{recurring_order_shipping_price}",
+            "other": "شحن مجاني لعدد %{count} من التوصيلات الإضافية، ثم %{recurring_order_shipping_price}"
           },
           "first_n_order_free_with_cycle_delivery_not_included": {
             "one": "شحن مجاني للتوصيل %{count}، ثم %{recurring_order_shipping_price}",
             "other": "شحن مجاني لـ %{count} من التوصيلات، ثم %{recurring_order_shipping_price}"
           },
           "first_order_shipping_price_included": "الطلب الأول مشمول، يليه %{recurring_order_shipping_price}",
-          "first_order_different_shipping_price": "%{first_order_shipping_price} (%{per_delivery_price} لكل عملية توصيل)، يتبعها %{recurring_order_shipping_price}",
+          "first_order_different_shipping_price": "%{first_order_shipping_price} (%{per_delivery_price} لكل عملية توصيل)، يليها %{recurring_order_shipping_price}",
           "first_n_order_free": {
-            "one": "الطلب الأول مجانًا",
-            "other": "أول %{count} طلبات مجانية"
+            "one": "الطلب الأول مجاني لـ %{count}",
+            "other": "أول %{count} طلب مجانًا"
           },
           "free_for_first_n_order": {
-            "one": "للطلب الأول",
-            "other": "لأول %{count} طلبًا"
+            "one": "لأول طلب %{count}",
+            "other": "لأول %{count} طلب"
           },
           "max_cycles_base_shipping": {
             "one": "%{count} توصيل إضافي مقابل %{shipping_price}",
-            "other": "%{count} عمليات توصيل إضافية بسعر %{shipping_price} لكل منها"
+            "other": "%{count} عملية توصيل إضافية بسعر %{shipping_price} لكل عملية"
           },
           "max_cycles_base_shipping_delivery_not_included": {
             "one": "توصيل %{count} مقابل %{shipping_price}",
-            "other": "%{count} عمليات توصيل إضافية بسعر %{shipping_price} لكل منها"
+            "other": "%{count} عملية توصيل بسعر %{shipping_price} لكل عملية"
           },
           "prepaid_free_shipping_with_cycles": {
-            "one": "الشحن المجاني لأول %{cycle}، يليه %{recurring_order_shipping_price}",
-            "other": "الشحن المجاني لأول %{cycle}، يليه %{recurring_order_shipping_price}"
+            "one": "شحن مجاني خلال %{cycle} الأولى، ثم %{recurring_order_shipping_price}",
+            "other": "شحن مجاني خلال %{cycle} الأولى، ثم %{recurring_order_shipping_price}"
           },
           "prepaid_order_one_cycle": {
-            "one": "%{shipping_price} مقابل توصيل %{count} إضافية",
-            "other": "%{shipping_price} مقابل %{count} عمليات توصيل إضافية (%{per_delivery_cost})"
+            "one": "%{shipping_price} مقابل %{count} عملية توصيل إضافية (%{per_delivery_cost})",
+            "other": "%{shipping_price} مقابل %{count} عمليات تسليم إضافية (%{per_delivery_cost})"
           },
           "prepaid_order_one_cycle_delivery_not_included": {
-            "one": "%{shipping_price} مقابل توصيل %{count}",
-            "other": "%{shipping_price} مقابل %{count} عمليات توصيل (%{per_delivery_cost})"
+            "one": "%{shipping_price} مقابل %{count} عملية توصيل (%{per_delivery_cost})",
+            "other": "%{shipping_price} مقابل %{count} عملية توصيل (%{per_delivery_cost})"
           },
           "prepaid_order_no_cycle": {
-            "one": "%{shipping_price} مقابل %{count} عملية توصيل إضافية، يليه %{recurring_order_shipping_price}",
-            "other": "%{shipping_price} مقابل %{count} عمليات توصيل إضافية (%{per_delivery_cost})، يتبعها %{recurring_order_shipping_price}"
+            "one": "%{shipping_price} مقابل %{count} عملية توصيل إضافية (%{per_delivery_cost})، يتبعها %{recurring_order_shipping_price}",
+            "other": "%{shipping_price} مقابل %{count} عملية توصيل إضافية (%{per_delivery_cost})، يتبعها %{recurring_order_shipping_price}"
           },
           "prepaid_order_no_cycle_delivery_not_included": {
-            "one": "%{shipping_price} لتوصيل %{count}، يتبعه %{recurring_order_shipping_price}",
-            "other": "%{shipping_price} مقابل %{count} عمليات توصيل (%{per_delivery_cost})، يليه %{recurring_order_shipping_price}"
+            "one": "%{shipping_price} مقابل %{count} عملية توصيل (%{per_delivery_cost})، تتبعها %{recurring_order_shipping_price}",
+            "other": "%{shipping_price} مقابل %{count} عملية توصيل (%{per_delivery_cost})، ثم %{recurring_order_shipping_price}"
           },
           "subscription_free_with_frequency_label": "شحن مجاني %{delivery_frequency}",
           "prepaid_delivery_frequency": {
-            "one": "لـ %{count} عملية توصيل",
-            "other": "لـ %{count} عمليات توصيل"
+            "one": "لمدة %{count} عملية توصيل",
+            "other": "لـ %{count} عملية توصيل"
           },
           "subscription_delivery_frequency": {
             "day": {
-              "one": "كل يوم",
-              "other": "كل %{count} أيام"
+              "one": "كل %{count} يوم",
+              "other": "كل %{count} يوم"
             },
             "week": {
-              "one": "كل أسبوع",
+              "one": "كل %{count} أسبوع",
               "other": "كل %{count} أسابيع"
             },
             "month": {
-              "one": "كل شهر",
+              "one": "كل %{count} شهر",
               "other": "كل %{count} أشهر"
             },
             "year": {
-              "one": "كل عام",
+              "one": "كل %{count} سنة",
               "other": "كل %{count} سنوات"
-            }
+            },
+            "year_single": "كل عام"
           },
-          "multiple_subscriptions_shipping_price_label": "%{shipping_price} لكل توصيل",
-          "prepaid_shipping_price_label": "%{shipping_price} لكل توصيل × %{delivery_interval_count}",
+          "multiple_subscriptions_shipping_price_label": "%{shipping_price} لكل عملية توصيل",
+          "prepaid_shipping_price_label": "%{shipping_price} لكل عملية توصيل × %{delivery_interval_count}",
           "initial_order_discounted": "تكلفة الشحن الأولى %{discounted_shipping_cost}، ثم %{frequency_description}",
           "prepaid_initial_order_discounted": "تكلفة الشحن الأولى %{discounted_shipping_price} %{prepaid_delivery_frequency}",
           "prepaid_initial_order_discounted_with_per_delivery_price": "تكلفة الشحن الأولى %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery})",
           "prepaid_initial_order_discounted_with_renewal": "تكلفة الشحن الأولى %{discounted_shipping_price} %{prepaid_delivery_frequency}، ثم %{shipping_price} %{billing_cycle}",
           "prepaid_initial_order_discounted_with_per_delivery_price_and_renewal": "تكلفة الشحن الأولى %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery})، ثم %{shipping_price} %{billing_cycle}",
-          "shipping_price_included": "مُضمَّن",
-          "recurring_order_shipping_price": "يتبعها %{recurring_order_shipping_price}"
+          "shipping_price_included": "مُضمّن",
+          "recurring_order_shipping_price": "يتبعه %{recurring_order_shipping_price}",
+          "prepaid_order_one_cycle_single": "%{shipping_price} لتوصيلة أخرى واحدة",
+          "prepaid_order_one_cycle_delivery_not_included_single": "%{shipping_price} لتوصيلة واحدة",
+          "prepaid_order_no_cycle_single": "%{shipping_price} لتوصيلة واحدة إضافية، ثم %{recurring_order_shipping_price}",
+          "prepaid_order_no_cycle_delivery_not_included_single": "%{shipping_price} لتوصيلة واحدة، يليها %{recurring_order_shipping_price}",
+          "first_n_order_free_single": "الطلب الأول مجاني"
         },
         "shipping_information_required_notice": "معلومات الشحن مطلوبة. {{link}}.",
         "shipping_information_redirect_link": "أدخل معلوماتك هنا",
         "shipping_method_combinations": {
           "combination": "%{rest} و %{current}"
         },
-        "shipping_used_as_billing_notice": "سيُستخدم هذا أيضًا كعنوان الفوترة الخاص بك لهذا الطلب.",
-        "shipping_address_title": "الشحن إلى",
+        "shipping_used_as_billing_notice": "سيُستخدم هذا أيضًا كعنوان الفوترة لهذا الطلب.",
+        "shipping_address_title": "اشحن إلى",
         "split_shipping_merchandise_quantity_label_standard": "%{quantity} عناصر",
         "split_shipping_merchandise_quantity_label_additional": "+%{quantity} إضافية",
         "split_shipping_merchandise_shipment_number": "الشحنة %{number} من %{total}",
@@ -2939,54 +2945,67 @@
         "split_shipping_multiple_shipment_label": "شحنات متعددة",
         "split_shipping_shipping_label": "الطريقة",
         "split_shipping_shipment_notice": "سيصل طلبك في %{quantity_shipments}",
-        "split_shipping_first_shipment_notice": "سيصل طلبك الأول ضمن %{quantity_shipments}",
+        "split_shipping_first_shipment_notice": "سيصل طلبك الأول خلال %{quantity_shipments}",
         "split_shipping_multiple_shipment_quantity_label": "%{quantity} شحنات",
-        "split_shipping_multiple_shipment_notice": "سيصل طلبك في شحنات متعددة",
+        "split_shipping_multiple_shipment_notice": "سيصل طلبك على عدة شحنات",
         "split_shipping_multiple_shipment_notice_one_time_purchase": "سيصل طلبك في %{quantity} شحنات",
-        "split_shipping_more_shipping_options": "المزيد من خيارات الشحن",
+        "split_shipping_more_shipping_options": "خيارات شحن إضافية",
         "split_shipping_shipment_number": "الشحنة %{number}",
         "split_shipping_option_free": "شحن مجاني",
         "split_shipping_option_lowest_price": "أقل سعر",
         "split_shipping_option_fastest": "الأسرع",
         "split_shipping_option_recommended": "موصى به",
-        "split_shipping_option_custom": "مخصّص",
+        "split_shipping_option_custom": "مخصص",
         "title": "الشحن",
         "subscription_shipping": "الشحن بالاشتراك",
-        "subscription_local_delivery": "التوصيل المحلي بالاشتراك",
+        "subscription_local_delivery": "التوصيل المحلي للاشتراكات",
         "subscription_pickup": "استلام الاشتراك",
-        "two_day_delivery": "توصيل خلال يومين %{time}",
+        "two_day_delivery": "التوصيل خلال يومين %{time}",
         "unbranded_default_description": "جاهز للشحن",
         "unbranded_description_same_day": "يُشحن في يوم العمل نفسه",
         "unbranded_description_with_fulfillment_days": {
-          "one": "يُشحن في يوم العمل التالي",
+          "one": "يُشحن خلال %{count} يوم عمل",
           "other": "يُشحن خلال %{count} أيام عمل"
         },
         "unbranded_description_with_fulfillment_weeks": {
-          "one": "سيُشحن خلال %{count} أسبوعٍ",
+          "one": "يُشحن خلال %{count} أسبوع",
           "other": "يُشحن خلال %{count} أسابيع"
         },
-        "third_party_address_timeout": "تعذّر تحميل العناوين. أعد المحاولة أو استخدم عنوانًا مختلفًا.",
+        "third_party_address_timeout": "تعذّر تحميل العناوين. أعد المحاولة أو استخدم عنوانًا آخر.",
         "third_party_address_error": "حدث خطأ أثناء تحميل اختيار العنوان. أدخل عنوانك يدويًا أدناه.",
-        "third_party_payment_timeout": "تعذّر تحميل طرق الدفع. أعد المحاولة أو استخدم طريقة دفع مختلفة.",
+        "third_party_payment_timeout": "تعذّر تحميل طرق الدفع. أعد المحاولة أو استخدم طريقة دفع أخرى.",
         "third_party_payment_error": "حدث خطأ أثناء تحميل خيارات الدفع. استخدم طريقة دفع أخرى.",
-        "waiting_on_rate_notice": "جارٍ الحصول على أسعار الشحن المتاحة…",
-        "waiting_on_pickup_location_notice": "جارٍ الحصول على مواقع الاستلام المتاحة…"
+        "waiting_on_rate_notice": "جارٍ جلب أسعار الشحن المتاحة…",
+        "waiting_on_pickup_location_notice": "جارٍ تحميل مواقع الاستلام المتاحة…",
+        "other_method_single": "طريقة أخرى متاحة في 1",
+        "protected_destination_notice": "أنت تشحن مباشرةً إلى {{firstName}}.",
+        "includes_recurring_items": "يتضمن عناصر متكررة",
+        "unbranded_description_with_fulfillment_days_single": "يُشحن في يوم العمل التالي",
+        "split_shipping_shipment_count_notice_one_time_purchase": {
+          "one": "سيصل طلبك ضمن %{count} شحنة.",
+          "other": "سيصل طلبك في %{count} شحنات"
+        },
+        "split_shipping_arrives_in_shipments": {
+          "one": "يصل في %{count} شحنة",
+          "other": "يصل في %{count} شحنات"
+        }
       },
       "session_errors": {
         "session_not_unique": "حدثت مشكلة أثناء معالجة طلبك. حدّث هذه الصفحة للعودة إلى المتجر.",
-        "session_already_finished": "تم إرسال هذا الطلب مسبقًا. يمكنك العودة إلى المتجر لبدء طلب جديد."
+        "session_already_finished": "تم إرسال هذا الطلب بالفعل. يمكنك العودة إلى المتجر لبدء طلب جديد."
       },
       "review_address_modal": {
         "title": "مراجعة العنوان",
         "subtitle": {
-          "one": "سيتم شحن هذا الطلب إلى العنوان الذي قدّمه {{merchant}}.",
-          "other": "سيتم شحن هذا الطلب إلى عنوان يقدمه {{merchant}}. اختر عنوان الشحن."
+          "one": "سيتم شحن هذا الطلب إلى عنوان يقدّمه {{merchant}}. اختر عنوانًا للشحن.",
+          "other": "سيتم شحن هذا الطلب إلى عنوان يقدّمه {{merchant}}. اختر عنوانًا للشحن."
         },
         "subtitle_no_match": "هذا العنوان لا يطابق أيًا من عناوينك المحفوظة.",
         "subtitle_must_use": "سيتم شحن طلبك إلى هذا العنوان.",
         "continue": "تابع باستخدام هذا العنوان",
         "use_saved_address": "استخدم عنوانًا مختلفًا",
-        "return_to_cart": "العودة إلى سلة التسوق"
+        "return_to_cart": "العودة إلى سلة التسوق",
+        "subtitle_single": "سيتم شحن هذا الطلب إلى العنوان الذي قدّمه {{merchant}}."
       },
       "shipping_errors": {
         "shipping_method": "لقد تغيّرت خيارات الشحن لطلبك. راجع اختيارك.",
@@ -3001,7 +3020,7 @@
           "other": "عنصر واحد أو أكثر من العناصر التي أضفتها لا يمكن شحنه إلى موقعك. أزِلها لإتمام الشراء، أو تواصل مع المتجر."
         },
         "payment_method_not_supported": "لا يمكنك استخدام طريقة الدفع هذه في %{country}. استخدم طريقة دفع أخرى للشحن إلى هذا البلد.",
-        "empty_state": "أدخل عنوان الشحن لعرض طرق الشحن المتاحة.",
+        "empty_state": "أدخل عنوان الشحن لعرض خيارات الشحن المتاحة.",
         "title": "الشحن غير متاح",
         "invalid_selected_address": "عنوان الشحن المحدد غير صالح",
         "invalid_selected_address_with_update_link": "عنوان الشحن المحدد غير صالح. %{update_address_link} أو اختر عنوانًا مختلفًا",
