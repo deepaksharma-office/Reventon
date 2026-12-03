@@ -439,7 +439,7 @@
         "address_title": "العنوان",
         "delivery_option_title": "التوصيل",
         "contact_method_title": "تواصل",
-        "email_label": "البريد الإلكتروني",
+        "email_label": "بريد إلكتروني",
         "email_or_phone_label": "البريد الإلكتروني أو رقم الهاتف المحمول",
         "available_addresses_label": "العناوين المتاحة",
         "company_label": "شركة",
@@ -449,7 +449,7 @@
         "barangay_label": "حيّ",
         "colony_label": "مستعمرة",
         "commune_label": "بلدية",
-        "district_label": "المنطقة район",
+        "district_label": "منطقة",
         "block_label": "حاجز",
         "area_label": "المنطقة",
         "city_label": "المدينة",
@@ -463,10 +463,10 @@
         "change_company_location_link_label": "تغيير موقع الشركة",
         "change_location_link_label": "غيّر الموقع",
         "email_rollup_accessibility_label": "خيارات البريد الإلكتروني",
-        "email_placeholder": "البريد الإلكتروني",
+        "email_placeholder": "بريد إلكتروني",
         "email_or_phone_placeholder": "البريد الإلكتروني أو رقم الهاتف المحمول",
         "field_saved_label": "تم الحفظ",
-        "field_tooltip_helper_text": "يُستخدم لتأكيد طلبك وتذكيرات سلة التسوق لديك",
+        "field_tooltip_helper_text": "يُستخدم لتأكيد طلبك وتذكيرك بمحتويات سلة التسوق",
         "field_tooltip_accessibility_label": "مزيد من المعلومات حول كيفية استخدام معلومات الاتصال الخاصة بك",
         "new_address_label": "استخدم عنوانًا جديدًا",
         "first_name_label": "الاسم الأول",
@@ -476,28 +476,28 @@
         "optional_company_label": "الشركة (اختياري)",
         "optional_street_name_label": "الشارع (اختياري)",
         "optional_street_number_label": "رقم المبنى (اختياري)",
-        "optional_address2_label": "الشقة أو الجناح، وما إلى ذلك (اختياري)",
-        "neighborhood_label": "الحيّ",
+        "optional_address2_label": "الشقة، الجناح، إلخ (اختياري)",
+        "neighborhood_label": "حيّ",
         "optional_neighborhood_label": "الحي (اختياري)",
-        "optional_barangay_label": "الحيّ (اختياري)",
+        "optional_barangay_label": "بارانغاي (اختياري)",
         "optional_colony_label": "المستعمرة (اختياري)",
         "optional_commune_label": "البلدية (اختياري)",
         "optional_district_label": "الحي (اختياري)",
-        "optional_subdistrict_label": "الناحية (اختياري)",
-        "optional_ward_label": "الجناح (اختياري)",
-        "optional_block_label": "الكتلة (اختياري)",
+        "optional_subdistrict_label": "المنطقة الفرعية (اختياري)",
+        "optional_ward_label": "الحي (اختياري)",
+        "optional_block_label": "الحظر (اختياري)",
         "optional_area_label": "المنطقة (اختياري)",
         "province_label": "مقاطعة",
         "province_placeholder": "مقاطعة",
-        "prefecture_label": "المحافظة",
-        "prefecture_placeholder": "المحافظة",
-        "governorate_label": "المحافظة",
-        "governorate_placeholder": "المحافظة",
+        "prefecture_label": "محافظة",
+        "prefecture_placeholder": "محافظة",
+        "governorate_label": "محافظة",
+        "governorate_placeholder": "محافظة",
         "emirate_label": "إمارة",
         "emirate_placeholder": "إمارة",
         "phone_label": "هاتف",
         "phone_rollup_accessibility_label": "خيارات الهاتف",
-        "phone_country_code_label": "رمز البلد لرقم الهاتف",
+        "phone_country_code_label": "رمز الدولة لرقم الهاتف",
         "optional_phone_label": "الهاتف (اختياري)",
         "phone_placeholder": "هاتف",
         "phone_tooltip": "في حال احتجنا إلى التواصل معك بشأن طلبك",
@@ -513,7 +513,7 @@
         "pincode_placeholder": "رمز PIN",
         "optional_last_name_label": "اسم العائلة (اختياري)",
         "title": "معلومات",
-        "shipping_used_as_billing_notice": "سيُستخدم هذا أيضًا كعنوان الفوترة الخاص بك لهذا الطلب.",
+        "shipping_used_as_billing_notice": "سيُستخدم هذا أيضًا كعنوان الفوترة لهذا الطلب.",
         "stored_addresses_label": "العناوين المحفوظة",
         "storefront_link": "موقع التاجر الإلكتروني",
         "street_name_label": "شارع",
@@ -521,11 +521,11 @@
         "subdistrict_label": "ناحية",
         "ward_label": "جناح",
         "suburb_label": "ضاحية",
-        "state_label": "الحالة",
-        "state_placeholder": "الحالة",
-        "region_label": "المنطقة",
-        "region_placeholder": "المنطقة",
-        "region_none": "لم يتم تحديد أيٍّ منها",
+        "state_label": "ولاية",
+        "state_placeholder": "ولاية",
+        "region_label": "منطقة",
+        "region_placeholder": "منطقة",
+        "region_none": "لم يتم تحديد أي شيء",
         "state_and_territory_label": "الولاية/الإقليم",
         "state_and_territory_placeholder": "الولاية/الإقليم",
         "zip_code_label": "الرمز البريدي",
@@ -569,29 +569,29 @@
       "customer_account": {
         "not_user_label": "ألست %{first_name}؟",
         "have_an_account_label": "هل لديك حساب؟",
-        "sign_in_link_label": "تسجيل الدخول",
+        "sign_in_link_label": "سجّل الدخول",
         "sign_out_link_label": "تسجيل الخروج",
-        "save_my_information_label": "احفظ هذه المعلومات للمرة القادمة",
+        "save_my_information_label": "احفظ هذه المعلومات للمرة القادمة.",
         "invalid_address": "العنوان المحدد غير صالح. %{update_address_link} أو اختر عنوانًا مختلفًا.",
-        "incomplete_address": "العنوان المحدد غير مكتمل. %{update_address_link} أو اختر عنوانًا مختلفًا.",
-        "rollup_label": "الحساب",
+        "incomplete_address": "العنوان المحدد غير مكتمل. %{update_address_link} أو اختر عنوانًا آخر.",
+        "rollup_label": "حساب",
         "rollup_accessibility_label": "خيارات الحساب",
-        "invalid_shipping_method_summary": "حدّد عنوان شحن صالحًا لعرض طرق الشحن المتاحة",
+        "invalid_shipping_method_summary": "اختر عنوان شحن صالحًا لعرض طرق الشحن المتاحة",
         "saved_address_option_description": {
           "one": "لديك {{count}} عنوان محفوظ.",
-          "other": "لديك {{count}} عناوين محفوظة."
+          "other": "لديك {{count}} عنوانًا محفوظًا."
         },
         "saved_address_option_link": "استخدم عنوانًا محفوظًا",
         "saved_address_modal_title": "استخدم عنواني المحفوظ"
       },
       "contextual_availability": {
         "title": {
-          "one": "المنتج غير متاح",
-          "other": "المنتجات غير المتاحة"
+          "one": "المنتج غير متوفر",
+          "other": "المنتجات غير متوفرة"
         },
         "products_not_available": {
-          "one": "ستتم إزالة هذا المنتج من سلة التسوق الخاصة بك لأنه غير متاح في بلدك/منطقتك.",
-          "other": "ستُزال هذه المنتجات من سلة التسوق لأنها غير متاحة في بلدك/منطقتك."
+          "one": "ستتم إزالة هذا المنتج من سلة التسوق لأنّه غير متاح في بلدك/منطقتك.",
+          "other": "ستتم إزالة هذه المنتجات من سلة التسوق لأنّها غير متوفرة في بلدك/منطقتك."
         },
         "all_products_in_cart_unavailable": {
           "one": "هذا المنتج غير متوفر في بلدك/منطقتك.",
@@ -603,11 +603,11 @@
         "not_deliverable": {
           "title": {
             "one": "لا يتوفر توصيل لـ %{count} عنصر",
-            "other": "لا يوجد توصيل للعناصر البالغ عددها %{count}"
+            "other": "لا يتوفر التوصيل لـ %{count} من العناصر"
           },
           "message": {
-            "one": "ستتم إزالة هذا العنصر من سلة التسوق الخاصة بك لعدم توفر طرق توصيل لعنوانك.",
-            "other": "ستتم إزالة هذه المنتجات من سلة التسوق لأنّه لا توجد طرق توصيل متاحة لعنوانك."
+            "one": "ستتم إزالة هذا المنتج من سلة التسوق لعدم توفر طرق توصيل إلى عنوانك.",
+            "other": "ستُزال هذه المنتجات من سلة التسوق لعدم توفر طرق توصيل إلى عنوانك."
           },
           "label": "لا يوجد توصيل"
         }
@@ -615,10 +615,10 @@
       "customer_payment_methods": {
         "page_title": "طرق الدفع",
         "title": "طرق الدفع",
-        "update_card_button_label": "تحديث البطاقة",
+        "update_card_button_label": "حدّث البطاقة",
         "delete_customer_mandate": {
           "generic_error": "حدثت مشكلة أثناء معالجة طلبك.",
-          "success_message": "تم حذف طريقة الدفع بنجاح"
+          "success_message": "تم حذف طريقة الدفع بنجاح."
         }
       },
       "embed": {
@@ -626,29 +626,34 @@
           "review_order": "راجع طلبك"
         },
         "shipping": {
-          "shipping_options": "عرض جميع خيارات الشحن"
+          "shipping_options": "اطّلع على جميع خيارات الشحن"
         },
         "payment": {
-          "payment_options": "عرض جميع خيارات الدفع"
+          "payment_options": "اطّلع على جميع خيارات الدفع"
+        },
+        "errors": {
+          "validation": "يرجى التحقق من معلوماتك والمحاولة مرة أخرى",
+          "discount_invalid": "لا يمكن تطبيق رمز الخصم هذا على هذا الطلب.",
+          "general": "حدث خطأ. يُرجى المحاولة مرة أخرى."
         }
       },
       "delivery_options": {
-        "free_total_label": "مجانًا",
-        "ship": "اشحن",
+        "free_total_label": "مجاني",
+        "ship": "شحن",
         "ship_to_address": "الشحن إلى العنوان",
         "shipping_address": "عنوان الشحن",
-        "pick_up": "استلام",
+        "pick_up": "استلم",
         "pickup": "الاستلام",
         "pickup_store": "الاستلام من المتجر",
         "pickup_point": "نقطة الاستلام",
         "pick_up_from_store": "الاستلام من المتجر",
         "pick_up_locations": "مواقع الاستلام",
         "pickup_point_map_title": "خريطة نقاط الاستلام",
-        "pick_up_in_one_hour": "عادةً ما يكون جاهزًا خلال ساعة واحدة",
+        "pick_up_in_one_hour": "جاهز عادةً خلال ساعة واحدة",
         "pick_up_in_two_hours": "عادةً ما يكون جاهزًا خلال ساعتين",
-        "pick_up_in_four_hours": "عادةً ما يكون جاهزًا خلال 4 ساعات",
-        "pick_up_in_twenty_four_hours": "عادةً ما يكون جاهزًا خلال 24 ساعة",
-        "pick_up_in_two_to_four_days": "عادةً ما يكون جاهزًا خلال 2-4 أيام",
+        "pick_up_in_four_hours": "جاهز عادةً خلال 4 ساعات",
+        "pick_up_in_twenty_four_hours": "جاهز عادةً خلال 24 ساعة",
+        "pick_up_in_two_to_four_days": "جاهز عادةً خلال 2-4 أيام",
         "pick_up_in_five_or_more_days": "عادةً ما يكون جاهزًا خلال 5 أيام أو أكثر",
         "pick_up_in_zero_to_two_hours": "جاهز للاستلام خلال ساعتين",
         "pick_up_in_two_to_four_hours": "جاهز للاستلام خلال 4 ساعات",
@@ -656,63 +661,63 @@
         "pick_up_next_day": "جاهز للاستلام في اليوم التالي",
         "pickup_point_method_definition": "الشحن إلى نقطة الاستلام",
         "retail_method_definition": "الشحن بالتجزئة",
-        "company_location_no_address_banner": "ستُحال الطلبات التي يتم شحنها إلى مواقع بلا عنوان للمراجعة.",
+        "company_location_no_address_banner": "ستُحال الطلبات المشحونة إلى مواقع بلا عنوان للمراجعة.",
         "none_method_definition": "لا يوجد شحن",
         "digital_product": "منتج رقمي",
-        "subscription_pickup_information": "سيكون هذا موقع الاستلام لجميع الطلبات المستقبلية لاشتراكك."
+        "subscription_pickup_information": "سيكون هذا موقع استلام جميع الطلبات المستقبلية لاشتراكك."
       },
       "field_errors": {
         "address_address1_blank": "أدخل عنوانًا",
-        "address_address1_too_long": "سطر العنوان الأول طويل جدًا (الحد الأقصى هو 255 حرفًا)",
-        "address_address1_contains_emojis": "لا يمكن أن يحتوي العنوان 1 على رموز تعبيرية",
-        "address_address1_contains_html_tags": "لا يمكن أن يحتوي العنوان 1 على وسوم HTML.",
-        "address_address1_contains_mathematical_symbols": "لا يمكن أن يحتوي السطر الأول من العنوان على رموز رياضية",
-        "address_address2_blank": "أدخل رقم الشقة أو الجناح، إلخ.",
-        "address_address2_too_long": "سطر العنوان الثاني طويل جدًا (الحد الأقصى هو 255 حرفًا)",
+        "address_address1_too_long": "سطر العنوان الأول طويل جدًا (الحد الأقصى 255 حرفًا)",
+        "address_address1_contains_emojis": "لا يمكن أن يحتوي Address1 على رموز تعبيرية",
+        "address_address1_contains_html_tags": "لا يمكن أن يحتوي العنوان 1 على وسوم HTML",
+        "address_address1_contains_mathematical_symbols": "لا يمكن أن يحتوي سطر العنوان الأول على رموز رياضية",
+        "address_address2_blank": "أدخل شقة أو جناحًا أو ما شابه ذلك.",
+        "address_address2_too_long": "سطر العنوان الثاني طويل جدًا (الحد الأقصى 255 حرفًا)",
         "address_address2_contains_emojis": "لا يمكن أن يحتوي العنوان 2 على رموز تعبيرية",
-        "address_address2_contains_html_tags": "لا يمكن أن يحتوي العنوان 2 على وسوم HTML.",
-        "address_address2_contains_mathematical_symbols": "لا يمكن أن يحتوي سطر العنوان الثاني على رموز رياضية",
-        "address_barangay_blank": "أدخل اسم منطقة بارانغاي",
-        "address_barangay_too_long": "اسم القرية طويل جدًا (الحد الأقصى هو {{count}} حرفًا)",
-        "address_barangay_contains_emojis": "لا يمكن أن تحتوي القرية على رموز تعبيرية",
-        "address_barangay_contains_html_tags": "لا يمكن أن تحتوي خانة القرية على وسوم HTML.",
-        "address_barangay_contains_mathematical_symbols": "لا يمكن أن تحتوي منطقة بارانغاي على رموز رياضية",
-        "address_colony_blank": "أدخل مستعمرة",
-        "address_colony_too_long": "اسم المستعمرة طويل جدًا (الحد الأقصى هو {{count}} حرفًا)",
+        "address_address2_contains_html_tags": "لا يمكن أن يحتوي العنوان 2 على وسوم HTML",
+        "address_address2_contains_mathematical_symbols": "لا يمكن أن يحتوي السطر الثاني من العنوان على رموز رياضية",
+        "address_barangay_blank": "أدخل اسم القرية",
+        "address_barangay_too_long": "كلمة Barangay طويلة جدًا (الحد الأقصى {{count}} حرفًا)",
+        "address_barangay_contains_emojis": "لا يمكن أن يحتوي البارانغاي على رموز تعبيرية",
+        "address_barangay_contains_html_tags": "لا يمكن أن تحتوي القرية على وسوم HTML",
+        "address_barangay_contains_mathematical_symbols": "لا يجوز أن تحتوي البارانغاي على رموز رياضية",
+        "address_colony_blank": "ادخل مستعمرة",
+        "address_colony_too_long": "اسم المستعمرة طويل جدًا (الحد الأقصى {{count}} حرف)",
         "address_colony_contains_emojis": "لا يمكن أن تحتوي المستعمرة على رموز تعبيرية",
-        "address_colony_contains_html_tags": "لا يمكن أن تحتوي المجموعة على علامات HTML.",
+        "address_colony_contains_html_tags": "لا يمكن أن تحتوي المستعمرة على علامات HTML",
         "address_colony_contains_mathematical_symbols": "لا يمكن أن تحتوي المستعمرة على رموز رياضية",
         "address_commune_blank": "أدخل بلدية",
         "address_commune_too_long": "اسم البلدية طويل جدًا (الحد الأقصى هو {{count}} حرفًا)",
-        "address_commune_contains_emojis": "لا يمكن أن تحتوي البلدية على رموز تعبيرية",
-        "address_commune_contains_html_tags": "لا يمكن أن تحتوي خانة «البلدية» على وسوم HTML.",
-        "address_commune_contains_mathematical_symbols": "لا يمكن أن تحتوي خانة البلدية على رموز رياضية",
+        "address_commune_contains_emojis": "لا يمكن أن يحتوي اسم البلدية على رموز تعبيرية",
+        "address_commune_contains_html_tags": "لا يمكن أن يحتوي الحقل على وسوم HTML.",
+        "address_commune_contains_mathematical_symbols": "لا يمكن أن تحتوي البلدية على رموز رياضية",
         "address_district_blank": "أدخل المنطقة",
         "address_district_contains_emojis": "لا يمكن أن تحتوي المنطقة على رموز تعبيرية",
         "address_district_contains_html_tags": "لا يمكن أن تحتوي المنطقة على علامات HTML.",
         "address_block_blank": "أدخل كتلة",
-        "address_block_too_long": "الكتلة طويلة جدًا (الحد الأقصى هو {{count}} حرفًا)",
-        "address_block_contains_emojis": "لا يمكن أن تحتوي الكتلة على رموز تعبيرية",
-        "address_block_contains_html_tags": "لا يمكن أن تحتوي الكتلة على علامات HTML.",
+        "address_block_too_long": "النص طويل جدًا (الحد الأقصى هو {{count}} حرفًا)",
+        "address_block_contains_emojis": "لا يمكن أن يحتوي الحظر على رموز تعبيرية",
+        "address_block_contains_html_tags": "لا يمكن أن يحتوي الحظر على وسوم HTML",
         "address_block_contains_mathematical_symbols": "لا يمكن أن تحتوي الكتلة على رموز رياضية",
         "address_area_blank": "أدخل منطقة",
-        "address_area_too_long": "المنطقة طويلة جدًا (الحد الأقصى هو {{count}} حرفًا)",
+        "address_area_too_long": "المساحة طويلة جدًا (الحد الأقصى هو {{count}} حرفًا)",
         "address_area_contains_emojis": "لا يمكن أن تحتوي المنطقة على رموز تعبيرية",
-        "address_area_contains_html_tags": "لا يمكن أن تحتوي المنطقة على علامات HTML.",
+        "address_area_contains_html_tags": "لا يمكن أن تحتوي المنطقة على وسوم HTML.",
         "address_area_contains_mathematical_symbols": "لا يمكن أن تحتوي المنطقة على رموز رياضية",
         "address_city_blank": "أدخل مدينة",
-        "address_city_too_long": "اسم المدينة طويل جدًا (الحد الأقصى هو 255 حرفًا)",
+        "address_city_too_long": "اسم المدينة طويل جدًا (الحد الأقصى 255 حرفًا)",
         "address_city_contains_emojis": "لا يمكن أن تحتوي المدينة على رموز تعبيرية",
-        "address_city_contains_html_tags": "لا يمكن أن تحتوي المدينة على علامات HTML.",
+        "address_city_contains_html_tags": "لا يمكن أن تحتوي المدينة على وسوم HTML",
         "address_city_contains_mathematical_symbols": "لا يمكن أن تحتوي المدينة على رموز رياضية",
-        "address_country_blank": "اختر دولة/منطقة",
+        "address_country_blank": "اختر بلدًا/منطقة",
         "address_country_not_supported": "لا نوصل إلى هذه الدولة أو المنطقة. أدخل عنوان شحن جديدًا وحاول مرة أخرى.",
         "address_company_blank": "أدخل اسم الشركة",
-        "address_company_too_long": "اسم الشركة طويل جدًا (الحد الأقصى هو 255 حرفًا)",
-        "address_company_contains_emojis": "لا يمكن أن يحتوي اسم الشركة على رموز تعبيرية",
-        "address_company_contains_html_tags": "لا يمكن أن يحتوي اسم الشركة على علامات HTML.",
-        "address_company_contains_mathematical_symbols": "لا يجوز أن يحتوي اسم الشركة على رموز رياضية",
-        "address_country_invalid": "اختر دولة/منطقة من القائمة",
+        "address_company_too_long": "اسم الشركة طويل جدًا (الحد الأقصى 255 حرفًا)",
+        "address_company_contains_emojis": "لا يمكن أن تحتوي الشركة على رموز تعبيرية",
+        "address_company_contains_html_tags": "لا يمكن أن تحتوي الشركة على وسوم HTML",
+        "address_company_contains_mathematical_symbols": "لا يمكن أن تحتوي الشركة على رموز رياضية",
+        "address_country_invalid": "اختر بلدًا/منطقة من القائمة",
         "address_first_name_blank": "أدخل الاسم الأول",
         "address_first_name_too_long": "الاسم الأول طويل جدًا (الحد الأقصى هو 255 حرفًا)",
         "address_first_name_contains_emojis": "لا يمكن أن يحتوي الاسم الأول على رموز تعبيرية",
@@ -846,26 +851,26 @@
       },
       "error_page": {
         "terminal": {
-          "title": "حدثت مشكلة أثناء إتمام عملية الدفع الخاصة بنا",
-          "message": "أعد تحميل هذه الصفحة أو حاول مرة أخرى بعد بضع دقائق",
+          "title": "حدثت مشكلة في عملية الدفع لدينا",
+          "message": "حدّث هذه الصفحة أو حاول مرة أخرى بعد بضع دقائق",
           "action": {
-            "cta": "تحديث الصفحة"
+            "cta": "حدّث الصفحة"
           },
           "request_id": "معرّف الطلب: {{requestId}}"
         },
         "embed_errors": {
           "storefront_password_required": "هذا المتجر محمي بكلمة مرور",
-          "customer_account_required": "يلزم وجود حساب عميل لإكمال إتمام الطلب",
-          "cart_completed": "تم إكمال عملية الدفع هذه بالفعل",
+          "customer_account_required": "يلزم وجود حساب للعميل لإتمام عملية الدفع.",
+          "cart_completed": "تم إتمام عملية الدفع هذه بالفعل",
           "invalid_cart": "لم تعد سلة التسوق صالحة",
-          "not_authorized": "فشلت مصادقة الدفع. تحقّق من بيانات اعتماد تطبيقك",
+          "not_authorized": "فشل التحقق من الهوية عند إتمام الشراء. تحقّق من بيانات اعتماد تطبيقك.",
           "killswitch_enabled": "إتمام الشراء غير متاح مؤقتًا",
-          "policy_violation": "تعذّر إتمام الدفع بسبب قيود إعدادات السياسات",
-          "unrecoverable_failure": "تعذّر تحميل صفحة الدفع. حاول مرة أخرى"
+          "policy_violation": "تعذّر إتمام عملية الدفع بسبب قيود إعدادات السياسات",
+          "unrecoverable_failure": "تعذّر تحميل صفحة الدفع. حاول مرة أخرى."
         }
       },
       "discount_errors": {
-        "generic_error": "تعذّر معالجة طلبك لأن رمز الخصم لم يعد متاحًا. راجع إجمالي طلبك وحاول مرة أخرى."
+        "generic_error": "تعذّرت معالجة طلبك لأن رمز الخصم لم يعد متاحًا. راجع إجمالي طلبك وحاول مرة أخرى."
       },
       "editor": {
         "navigation": {
@@ -3439,6 +3444,9 @@
         "body": "يرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى من سلة التسوق.",
         "body_no_cart": "يرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى.",
         "return_to_cart": "العودة إلى سلة التسوق"
+      },
+      "datepicker": {
+        "choose_date": "اختر تاريخًا"
       }
     },
     "attributes": {
