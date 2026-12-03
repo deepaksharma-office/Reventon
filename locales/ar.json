@@ -1033,31 +1033,31 @@
             "fixed_selling_plans_not_supported_for_draft_orders": "خيار الشراء هذا غير متاح للطلبات المسودة."
           },
           "payment": {
-            "manual_payments_not_allowed_for_b2b": "لا يُسمح بالمدفوعات اليدوية في متاجر B2B.",
-            "positive_amount_expected": "يجب أن يكون المبلغ المطلوب دفعه أكبر من 0.",
-            "missing_session_id": "معلومات جلسة بطاقة الائتمان مفقودة.",
-            "gateway_not_supported": "بوابة الدفع لا تدعم تخزين طريقة الدفع.",
+            "manual_payments_not_allowed_for_b2b": "لا يُسمح بالمدفوعات اليدوية في متاجر الأعمال بين الشركات.",
+            "positive_amount_expected": "يجب أن يكون المبلغ المستحق للدفع أكبر من 0.",
+            "missing_session_id": "معلومات جلسة بطاقة الائتمان غير متوفرة.",
+            "gateway_not_supported": "بوابة الدفع لا تدعم حفظ طريقة الدفع.",
             "credit_card_last_name_required": "لا يمكن أن يكون 'اسم العائلة' فارغًا.",
             "credit_card_update_failed": "فشل تحديث بطاقة الائتمان.",
-            "invalid_address_type": "نوع العنوان المُقدَّم غير صالح لطريقة الدفع هذه.",
-            "missing_retail_attributions": "يُشترط إدخال بيانات جهة البيع بالتجزئة لمدفوعات بطاقات الائتمان المُدخلة يدويًا.",
+            "invalid_address_type": "نوع العنوان المُدخل غير صالح لوسيلة الدفع هذه.",
+            "missing_retail_attributions": "يلزم إدخال بيانات إسناد البيع بالتجزئة لمدفوعات بطاقات الائتمان المُدخلة يدويًا.",
             "invalid_card_source": "لا تملك هذه الجلسة إذنًا لاستخدام مصدر البطاقة هذا.",
             "payment_instrument_not_found": "تعذّر العثور على طريقة الدفع",
-            "saved_payment_methods_cvv_verification_disabled": "طريقة الدفع المحددة تتطلب التحقق من رمز CVV، وهو غير مفعّل لهذا المتجر. اختر طريقة دفع مختلفة.",
+            "saved_payment_methods_cvv_verification_disabled": "تتطلب طريقة الدفع المحددة التحقق من رمز CVV، وهذه الميزة غير مفعّلة لهذا المتجر. اختر طريقة دفع أخرى.",
             "gift_cards_not_allowed_for_b2b": "لا يُسمح ببطاقات الهدايا في متاجر الشركات.",
             "method_required": "يجب اقتراح طريقة دفع.",
             "paypal_express_address_invalid": "أعاد PayPal عنوانًا غير صالح.",
-            "total_amount_mismatch": "إجمالي المبلغ المستحق لا يطابق مجموع مبالغ الدفعات.",
+            "total_amount_mismatch": "المبلغ الإجمالي المستحق لا يطابق مجموع مبالغ الدفعات.",
             "subscription_terms_not_accepted": "لم يتم قبول شروط الاشتراك.",
-            "unexpected_retail_attributions": "تم تقديم نسب البيع بالتجزئة بشكل غير متوقع لعملية الدفع ببطاقة الائتمان.",
-            "wallet_content_missing": "محتوى المحفظة مفقود.",
-            "unauthorized_capture_method": "لا يُسمح بتهيئة طريقة تحصيل المدفوعات.",
-            "saved_payment_methods_not_allowed": "لا يُسمح باستخدام طرق الدفع المحفوظة.",
+            "unexpected_retail_attributions": "تم تقديم بيانات الإسناد للبيع بالتجزئة بشكل غير متوقع عند الدفع ببطاقة الائتمان.",
+            "wallet_content_missing": "محتوى المحفظة غير موجود.",
+            "unauthorized_capture_method": "غير مسموح بتهيئة طريقة تحصيل الدفعات.",
+            "saved_payment_methods_not_allowed": "لا يُسمح بطرق الدفع المحفوظة.",
             "saved_payment_methods_not_enabled": "طرق الدفع المحفوظة غير مفعّلة لهذا المتجر.",
             "store_credit_not_enabled": "رصيد المتجر غير مفعّل لهذا المتجر.",
             "store_credit_account_not_found": "لم يتم العثور على حساب رصيد المتجر.",
-            "store_credit_account_mismatch": "حساب رصيد المتجر لا يتطابق مع هوية المشتري.",
-            "store_credit_mismatched_currency": "عملة حساب رصيد المتجر لا تتطابق مع عملة إتمام الشراء.",
+            "store_credit_account_mismatch": "لا يتطابق حساب رصيد المتجر مع هوية المشتري.",
+            "store_credit_mismatched_currency": "عملة حساب رصيد المتجر لا تطابق عملة إتمام الشراء.",
             "store_credit_insufficient_funds": "لا توجد أموال كافية في حساب رصيد المتجر.",
             "store_credit_buying_gift_card": "لا يمكنك استخدام رصيد المتجر لشراء بطاقة هدايا."
           },
@@ -1068,38 +1068,38 @@
           "optional_duties": {
             "optional_duties_not_permitted": "لا يُسمح برفض الرسوم عند إتمام الشراء."
           },
-          "session_identifier_not_unique_error": "حدث خطأ ما في طلبك، يُرجى محاولة إتمام الشراء مرة أخرى.",
-          "session_is_already_finished": "تم إتمام جلسة الدفع هذه مسبقًا.",
+          "session_identifier_not_unique_error": "حدث خطأ ما في طلبك، حاول إتمام الشراء مرة أخرى.",
+          "session_is_already_finished": "تم إتمام عملية الدفع هذه بالفعل.",
           "tax": {
             "new_tax_must_be_accepted": "تغيّرت الضرائب المرتبطة بطلبك. راجع الطلب وحاول مرة أخرى.",
-            "unresolvable_tax_terms": "يتعذر حسم الشروط المقترحة في سياق المفاوضات الحالي.",
-            "delivery_price_is_abstract": "سعر التوصيل المرتبط مُجرّد.",
+            "unresolvable_tax_terms": "لا يمكن حسم الشروط المقترحة في ظل سياق المفاوضات الحالي.",
+            "delivery_price_is_abstract": "سعر التوصيل المرتبط به غير محدد",
             "tax_inclusivity_mismatch": "أعد التفاوض باستخدام قيمة محددة لـ totalTaxAndDutyAmount أو totalAmountIncludedInTarget.",
-            "mixed_tax_inclusivity_not_supported": "يجب أن تكون جميع بنود الضرائب شاملة للضريبة أو مستثناة منها.",
-            "tax_exemption_not_supported": "الإعفاءات الضريبية غير مدعومة لجلسة التفاوض الحالية.",
-            "delivery_tax_exemption_not_supported": "الإعفاءات الضريبية لأسطر التوصيل غير مدعومة حاليًا.",
+            "mixed_tax_inclusivity_not_supported": "يجب أن تكون جميع بنود الضرائب شاملة للضريبة أو جميعها غير شاملة لها.",
+            "tax_exemption_not_supported": "الإعفاءات الضريبية غير متاحة لجلسة التفاوض الحالية.",
+            "delivery_tax_exemption_not_supported": "الإعفاءات الضريبية لخطوط التوصيل غير مدعومة حاليًا.",
             "proposed_allocations_required": "حقل «التخصيصات المقترحة» مفقود.",
-            "merchandise_terms_must_be_defined": "يجب تحديد مصطلحات البضائع.",
+            "merchandise_terms_must_be_defined": "يجب تحديد شروط البضائع.",
             "delivery_terms_must_be_defined": "يجب تحديد شروط التسليم.",
             "merchandise_discount_terms_must_be_defined": "يجب تحديد شروط خصم البضائع.",
             "delivery_discount_terms_must_be_defined": "يجب تحديد شروط خصم التوصيل.",
             "allocated_required": "الحقل \"allocated\" مفقود.",
-            "value_required": "حقل \"القيمة\" مفقود.",
-            "line_splits_not_supported": "يجب تقسيم حقل «بنود البضائع» بحيث يحتوي كل بند على مكوّن سطر واحد في عرض البائع."
+            "value_required": "حقل \"value\" مفقود.",
+            "line_splits_not_supported": "يجب تقسيم حقل 'بنود البضائع' بحيث يحتوي كل بند على مكوّن سطر واحد في مقترح البائع."
           },
           "tip": {
-            "not_accepted_by_shop": "المتجر لا يقبل الإكراميات.",
-            "only_one_tip_line_allowed": "لا يتم دعم أسطر النصائح المتعددة.",
-            "tips_not_allowed_for_b2b": "لا يُسمح بالإكراميات في متاجر التعاملات بين الشركات.",
-            "currency_change_reset": "تمت إعادة ضبط البقشيش بسبب تغيير العملة.",
-            "tips_not_allowed_for_deferred_purchase_options": "لم يتم دعم الإكراميات بعد لخيارات الشراء المؤجّل."
+            "not_accepted_by_shop": "لا يقبل المتجر الإكراميات.",
+            "only_one_tip_line_allowed": "لا يمكن استخدام عدة أسطر للنصائح.",
+            "tips_not_allowed_for_b2b": "لا يُسمح بالإكراميات في متاجر الشركات.",
+            "currency_change_reset": "تمت إعادة ضبط الإكرامية بسبب تغيير العملة.",
+            "tips_not_allowed_for_deferred_purchase_options": "الإكراميات غير مدعومة بعد لخيارات الشراء المؤجل."
           },
           "sale_attribution": {
-            "draft_order_not_exist": "مسودة الطلب هذه غير موجودة في المتجر الحالي.",
+            "draft_order_not_exist": "طلب المسودة هذا غير موجود في المتجر الحالي.",
             "staff_member_not_exist": "هذا الموظف غير موجود في المتجر الحالي.",
             "location_not_exist": "هذا الموقع غير موجود في المتجر الحالي.",
             "point_of_sale_device_not_exist": "جهاز نقطة البيع هذا غير موجود في المتجر الحالي.",
-            "unresolvable_target_merchandise_lines": "يتعذّر حسم الإسنادات المقترحة للبيع في ظل سياق التفاوض الحالي."
+            "unresolvable_target_merchandise_lines": "لا يمكن حسم نسب المبيعات المقترحة في ظل سياق المفاوضات الحالي."
           }
         },
         "continue_to_payment_plans_button_label": "متابعة إلى خطط الدفع",
@@ -1149,16 +1149,16 @@
           "invalid_file_type": "نوع الملف غير مدعوم",
           "dragged_over": "أفلِت الملف لتحميله"
         },
-        "finalize_order_accessibility_label": "إتمام الطلب",
-        "expand_notice_label": "عرض المزيد",
+        "finalize_order_accessibility_label": "أكمِل الطلب",
+        "expand_notice_label": "اعرض المزيد",
         "forwarding_indicator": {
-          "new_window": "يُفتح في نافذة جديدة.",
+          "new_window": "يفتح في نافذة جديدة.",
           "external": "يفتح موقعًا إلكترونيًا خارجيًا.",
-          "external_and_new_window": "يفتح موقعًا إلكترونيًا خارجيًا في نافذة جديدة."
+          "external_and_new_window": "يفتح موقعًا خارجيًا في نافذة جديدة."
         },
         "full_price": "السعر الكامل:",
         "full_title": "{{pageTitle}} - {{shopName}} - إتمام الشراء",
-        "google_map_title": "خرائط Google",
+        "google_map_title": "خرائط جوجل",
         "list_formatter": {
           "and": {
             "lastWordConnector": "{{previousWords}}، و{{lastWord}}",
@@ -1172,34 +1172,34 @@
         "page_title": "إتمام الشراء",
         "skip_to_content": "تخطَّ إلى المحتوى",
         "pay_now_button_label": "ادفع الآن",
-        "print_policies_link_label": "طباعة",
+        "print_policies_link_label": "نقشة مطبوعة",
         "tooltip_accessibility_label": "مزيد من المعلومات",
         "qr_code": "رمز الاستجابة السريعة",
         "title": "إتمام الشراء - {{shopName}}",
         "loading": "جارٍ التحميل…",
         "loading_title": "إتمام الشراء - {{shopName}}",
-        "submit_order_button_label": "إرسال الطلب",
-        "submit_for_review_button_label": "إرسال للمراجعة",
-        "submit_for_review_notice_label": "لن يكون الدفع مستحقًا حتى تتم مراجعة طلبك.",
-        "submit": "إرسال",
+        "submit_order_button_label": "أرسل الطلب",
+        "submit_for_review_button_label": "أرسل للمراجعة",
+        "submit_for_review_notice_label": "لن يكون الدفع مستحقًا حتى تتم مراجعة طلبك",
+        "submit": "أرسل",
         "processing": "جارٍ المعالجة…",
         "stepper": {
           "increase": "زيادة {{type}}",
           "decrease": "تقليل {{type}}",
           "minimum_reached": "تم الوصول إلى الحد الأدنى وهو {{value}}",
-          "maximum_reached": "تم بلوغ الحد الأقصى البالغ {{value}}"
+          "maximum_reached": "تم الوصول إلى الحد الأقصى {{value}}"
         },
         "remove_chip": "إزالة العنصر",
-        "remove_item": "إزالة %{label}",
-        "remove_tag": "إزالة الوسم",
+        "remove_item": "أزل %{label}",
+        "remove_tag": "أزل الوسم",
         "map": {
           "cluster_title": {
-            "one": "مجموعة من {{number}} علامات.",
+            "one": "مجموعة من {{number}} علامة",
             "other": "مجموعة من {{number}} علامة"
           }
         },
         "sheet": {
-          "expand": "توسيع"
+          "expand": "وسّع"
         }
       },
       "local_pickup": {
@@ -1209,78 +1209,78 @@
         "location_closest_one_item": "أقرب موقع يتوفر فيه منتجك",
         "location_closest_other_items": "أقرب موقع تتوفر فيه منتجاتك",
         "location_information": {
-          "one": "هناك %{count} موقعًا تتوفر فيه المنتجات بالقرب منك",
-          "other": "هناك %{count} مواقع يتوفر فيها المخزون بالقرب منك"
+          "one": "يوجد %{count} موقع يتوفر فيه مخزون بالقرب منك.",
+          "other": "توجد %{count} مواقع يتوفر فيها المنتج بالقرب منك"
         },
         "location_far_away": {
-          "one": "%{count} موقعًا مع منتجك",
-          "other": "%{count} موقعًا يتوفر فيه منتجك"
+          "one": "موقع %{count} مع منتجك",
+          "other": "%{count} مواقع يتوفر فيها منتجك"
         },
         "location_far_away_one_item": {
-          "one": "%{count} موقعًا مع منتجك",
-          "other": "%{count} موقعًا يتوفر فيه منتجك"
+          "one": "موقع %{count} مع منتجك",
+          "other": "%{count} مواقع يتوفر فيها منتجك"
         },
         "location_far_away_other_items": {
-          "one": "%{count} موقعًا يحتوي على منتجاتك",
-          "other": "%{count} مواقع تحتوي على عناصرك"
+          "one": "%{count} موقع يحتوي على أغراضك",
+          "other": "%{count} موقعًا تحتوي على منتجاتك"
         },
         "cancel": "إلغاء",
         "all_stores_far_away": {
-          "title": "أقرب المواقع تبعد أكثر من %{distance}",
+          "title": "أقرب المواقع تبعد أكثر من %{distance}.",
           "title_with_item": {
-            "one": "أقرب موقع يتوفر فيه منتجك يبعد أكثر من %{distance} عن %{location}",
-            "other": "أقرب موقع تتوفر فيه أغراضك يبعد أكثر من %{distance} عن %{location}"
+            "one": "أقرب موقع يتوفر فيه العنصر يبعد أكثر من %{distance} عن %{location}",
+            "other": "أقرب موقع تتوفر فيه منتجاتك يبعد أكثر من %{distance} عن %{location}"
           },
           "title_with_location": "أقرب موقع يبعد أكثر من %{distance} عن %{location}",
-          "title_with_specific_location": "أقرب موقع يتوفر فيه منتجك يبعد أكثر من %{distance} عن %{location}",
+          "title_with_specific_location": "أقرب موقع يتوفر فيه المنتج يبعد أكثر من %{distance} عن %{location}",
           "description": "اختر موقعًا أو %{ship_to_address_link}",
           "description_with_location": "%{change_location_link} أو %{ship_to_address_link}",
           "ship_to_address_link": "الشحن إلى العنوان",
           "change_location_link": "غيّر موقعك"
         },
-        "could_not_resolve_address": "تعذر العثور على عنوانك. حاول مرة أخرى أو استخدم عنوانًا مختلفًا.",
+        "could_not_resolve_address": "تعذّر العثور على عنوانك. حاول مرة أخرى أو استخدم عنوانًا مختلفًا.",
         "geolocation": {
           "permission_not_allowed": "اسمح بمشاركة الموقع أو ابحث بدلًا من ذلك."
         },
         "title": "الموقع",
         "location_selected": "موقعك المحدد",
         "location_information_far_away": {
-          "one": "يوجد %{count} موقعًا به منتجك",
-          "other": "هناك %{count} موقعًا يتوفر فيه منتجك"
+          "one": "يوجد %{count} موقع يتوفر فيه منتجك",
+          "other": "يوجد %{count} موقعًا يتوفر فيه منتجك"
         },
         "location_information_far_away_one_item": {
-          "one": "يوجد %{count} موقعًا به منتجك",
-          "other": "هناك %{count} موقعًا يتوفر فيه منتجك"
+          "one": "يوجد %{count} موقع يتوفر فيه منتجك",
+          "other": "يوجد %{count} موقعًا يتوفر فيه منتجك"
         },
         "location_information_far_away_other_items": {
-          "one": "هناك %{count} موقعًا يحتوي على أغراضك",
-          "other": "هناك %{count} موقعًا تتوفر فيه عناصرك"
+          "one": "يوجد %{count} موقع يحتوي على أغراضك",
+          "other": "توجد %{count} مواقع تحتوي على أغراضك"
         },
         "location_nearby": {
           "one": "يوجد %{count} موقع قريب يتوفر فيه منتجك",
-          "other": "هناك %{count} موقعًا قريبًا يتوفر فيه منتجك"
+          "other": "توجد %{count} مواقع قريبة يتوفر فيها منتجك"
         },
         "location_nearby_one_item": {
           "one": "يوجد %{count} موقع قريب يتوفر فيه منتجك",
-          "other": "هناك %{count} موقعًا قريبًا يتوفر فيه منتجك"
+          "other": "توجد %{count} مواقع قريبة يتوفر فيها منتجك"
         },
         "location_nearby_other_items": {
-          "one": "يوجد %{count} موقع قريب يحتوي على منتجاتك",
-          "other": "هناك %{count} موقعًا قريبًا تتوفر فيه منتجاتك"
+          "one": "يوجد %{count} موقع قريب تتوفر فيه منتجاتك",
+          "other": "توجد %{count} مواقع قريبة تتوفر فيها منتجاتك"
         },
         "location_nearby_short": {
           "one": "%{count} موقع قريب يتوفر فيه منتجك",
-          "other": "%{count} مواقع قريبة يتوفر فيها منتجك"
+          "other": "%{count} موقع قريب يتوفر فيه منتجك"
         },
         "location_nearby_short_one_item": {
           "one": "%{count} موقع قريب يتوفر فيه منتجك",
-          "other": "%{count} مواقع قريبة يتوفر فيها منتجك"
+          "other": "%{count} موقع قريب يتوفر فيه منتجك"
         },
         "location_nearby_short_other_items": {
-          "one": "%{count} موقع قريب تتوفر فيه منتجاتك",
-          "other": "%{count} مواقع قريبة تحتوي على أغراضك"
+          "one": "%{count} موقع قريب يحتوي على منتجاتك",
+          "other": "%{count} مواقع قريبة تتوفر فيها منتجاتك"
         },
-        "toggle_location": "تغيير الموقع",
+        "toggle_location": "غيّر الموقع",
         "toggle_more_locations": {
           "one": "%{count} موقعًا إضافيًا",
           "other": "%{count} موقعًا إضافيًا"
@@ -1291,41 +1291,109 @@
         "search_button": "العثور على المتاجر",
         "no_stores_found": "لم يتم العثور على متاجر",
         "selected_pickup_option_no_longer_available": {
-          "title": "الموقع الذي اخترته سابقًا لم يعد متاحًا",
-          "description": "لقد اخترنا أقرب موقع تتوفر فيه منتجاتك."
+          "title": "لم يعد الموقع الذي اخترته متاحًا.",
+          "description": "اخترنا أقرب موقع تتوفر فيه منتجاتك في المخزون"
         },
         "paginator": {
           "accessibility_label": "ترقيم صفحات الاستلام المحلي",
           "previous": "الصفحة السابقة",
           "next": "الصفحة التالية",
           "label": {
-            "one": "%{first} - %{last} من أصل %{count} متجرًا",
+            "one": "%{first} - %{last} من %{count} متجر",
             "other": "%{first} - %{last} من أصل %{count} متجرًا"
           }
         },
         "reveal_more_label": {
-          "one": "عرض %{count} موقع إضافي",
-          "other": "عرض %{count} موقع إضافي"
+          "one": "عرض %{count} موقعًا إضافيًا",
+          "other": "اعرض %{count} موقعًا إضافيًا"
         },
         "no_pickup_locations_found": "لم يتم العثور على مواقع للاستلام",
         "pickup_unavailable_banner_title": {
-          "one": "لا توجد مواقع تتوفر فيها سلعتك",
-          "other": "لا توجد مواقع تتوفر فيها منتجاتك"
+          "one": "لا توجد مواقع تحتوي على منتجك",
+          "other": "لا توجد مواقع لعناصرك"
         },
         "pickup_unavailable_banner_title_with_country": {
-          "one": "لا توجد مواقع في %{country} لعنصرك",
-          "other": "لا توجد مواقع في %{country} تحتوي على أغراضك"
+          "one": "لا توجد مواقع في %{country} يتوفر فيها منتجك",
+          "other": "لا توجد مواقع في %{country} بها منتجاتك"
         },
         "pickup_unavailable_banner_body": {
           "try_different_location": "جرّب موقعًا مختلفًا",
           "ship_to_address": "الشحن إلى العنوان",
-          "there_are_no_stores": "لا توجد متاجر بالقرب من عنوانك، أو أن أغراضك غير متاحة للاستلام.",
-          "ship_items": "اشحن منتجاتك",
+          "there_are_no_stores": "لا توجد متاجر بالقرب من عنوانك، أو أن منتجاتك غير متاحة للاستلام.",
+          "ship_items": "اشحن أغراضك",
           "search_elsewhere": "ابحث في مكان آخر",
           "search_elsewhere_standalone": "ابحث في مكان آخر",
           "ship_items_or_search_elsewhere": "%{ship_items} أو %{search_elsewhere}"
         },
-        "your_location": "موقعك"
+        "your_location": "موقعك",
+        "all_items_available": "جميع العناصر متاحة",
+        "only_fully_stocked_locations": "أظهر المواقع التي تتوفر فيها جميع العناصر فقط",
+        "available_item_count": {
+          "one": "%{available} من أصل %{count} عنصر متاح",
+          "other": "%{available} من أصل %{count} عنصر متاح"
+        },
+        "available_of_item_count": {
+          "one": "%{available} من %{count} عنصر",
+          "other": "%{available} من أصل %{count} عنصرًا"
+        },
+        "ship_separately_notice": {
+          "one": "سيتم شحن %{count} عنصر بشكل منفصل",
+          "other": "سيتم شحن %{count} عنصرًا بشكل منفصل"
+        },
+        "stock_details": {
+          "out_of_stock": "غير متوفر في هذا الموقع",
+          "ship_separately": {
+            "one": "سيُشحن بشكل منفصل",
+            "other": "سيُشحن بشكل منفصل"
+          },
+          "remove_items": {
+            "one": "ستتم إزالته من طلبك",
+            "other": "ستتم إزالته من طلبك"
+          }
+        },
+        "stock_details_modal": {
+          "unavailable_title": "غير متاح للاستلام من المتجر",
+          "can_ship_description": {
+            "one": "هذا المنتج غير متوفر في موقع الاستلام الذي اخترته.",
+            "other": "هذه المنتجات غير متوفرة في موقع الاستلام الذي اخترته."
+          },
+          "cannot_ship_description": {
+            "one": "هذا المنتج غير متوفر في موقع الاستلام الذي اخترته، ولا يمكن شحنه.",
+            "other": "هذه المنتجات غير متوفرة في موقع الاستلام الذي اخترته، ولا يمكن شحنها."
+          },
+          "ship_separately": "اشحن بشكل منفصل",
+          "choose_different_location": "اختر موقعًا مختلفًا"
+        },
+        "bundle_removal_modal": {
+          "message": {
+            "one": "{{items}} جزء من {{bundle}}. ستتم إزالة العناصر المجمعة أيضًا.",
+            "other": "{{items}} جزء من {{bundle}}. ستتم أيضًا إزالة العناصر المجمّعة."
+          }
+        },
+        "stock_details_banner": {
+          "heading": {
+            "one": "عنصر واحد غير متاح للاستلام من %{location} من أصل %{count} عنصرًا",
+            "other": "لا تتوفر %{count} من العناصر للاستلام في %{location}"
+          },
+          "location_heading": "غير متاح للاستلام في %{location}",
+          "closest_location": "أقرب موقع للاستلام تتوفر فيه جميع المنتجات يبعد %{distance} 񟿿",
+          "ship_separately": {
+            "one": "اشحنه بشكل منفصل",
+            "other": "أرسلها بشكل منفصل"
+          },
+          "select_location_or_ship_separately": {
+            "one": "اختر موقع استلام آخر أو اشحنه بشكل منفصل.",
+            "other": "اختر موقع استلام آخر أو اشحنها بشكل منفصل."
+          },
+          "select_location_or_remove_items": {
+            "one": "اختر موقع استلام مختلفًا أو أزِله.",
+            "other": "اختر موقع استلام مختلفًا أو أزلها."
+          },
+          "ship_items_separately": {
+            "one": "شحن العنصر بشكل منفصل",
+            "other": "اشحن العناصر بشكل منفصل"
+          }
+        }
       },
       "localized_fields": {
         "additional_information": {
@@ -3455,6 +3523,11 @@
       },
       "datepicker": {
         "choose_date": "اختر تاريخًا"
+      },
+      "hsa_qualification_errors": {
+        "ineligible": "هذا الطلب غير مؤهل للدفع باستخدام حساب HSA/FSA.",
+        "processing_error": "حدثت مشكلة أثناء معالجة طلبك باستخدام HSA/FSA. حاول مرة أخرى أو أتمم عملية الشراء بدون HSA/FSA.",
+        "unsupported_checkout": "لا يتوفر استخدام HSA/FSA لهذا الطلب."
       }
     },
     "attributes": {
