@@ -3008,29 +3008,31 @@
         "subtitle_single": "سيتم شحن هذا الطلب إلى العنوان الذي قدّمه {{merchant}}."
       },
       "shipping_errors": {
-        "shipping_method": "لقد تغيّرت خيارات الشحن لطلبك. راجع اختيارك.",
+        "shipping_method": "تغيرت خيارات الشحن لطلبك. راجع اختيارك.",
         "shipping_method_not_available": "تم تحديث سلة التسوق، ولا يمكن شحن العناصر التي أضفتها إلى عنوانك. أزِل العناصر لإكمال طلبك.",
         "shipping_method_not_available_generic": {
-          "one": "يتعذر شحن طلبك إلى العنوان المحدد. راجع عنوانك للتأكد من صحته وحاول مرة أخرى، أو اختر عنوانًا مختلفًا.",
-          "other": "لا يمكن شحن بعض العناصر في سلة التسوق إلى العنوان الذي أدخلته. راجع عنوانك للتأكد من صحته وحاول مرة أخرى، أو اختر عنوانًا مختلفًا."
+          "one": "لا يمكن شحن بعض المنتجات في سلة التسوق إلى العنوان الذي أدخلته. راجع عنوانك للتأكد من صحته وحاول مرة أخرى، أو اختر عنوانًا آخر.",
+          "other": "لا يمكن شحن بعض المنتجات في سلة التسوق إلى العنوان الذي أدخلته. راجع عنوانك للتأكد من صحته وحاول مرة أخرى، أو اختر عنوانًا آخر."
         },
-        "shipping_method_not_available_due_to_unsatisfied_conditions": "العناصر الموجودة في سلة التسوق لا تستوفي متطلبات السعر أو الوزن للتأهل للشحن. حدّث سلتك وحاول مرة أخرى.",
+        "shipping_method_not_available_due_to_unsatisfied_conditions": "العناصر الموجودة في سلة التسوق لا تستوفي متطلبات السعر أو الوزن للتأهل للشحن. حدّث سلة التسوق وحاول مرة أخرى.",
         "shipping_method_not_available_updated": {
-          "one": "المنتج الذي أضفته لا يتم شحنه إلى موقعك. أزِله لإتمام عملية الشراء، أو تواصل مع المتجر.",
-          "other": "عنصر واحد أو أكثر من العناصر التي أضفتها لا يمكن شحنه إلى موقعك. أزِلها لإتمام الشراء، أو تواصل مع المتجر."
+          "one": "لا يتم شحن المنتج الذي أضفته إلى موقعك. أزِله لإتمام الشراء، أو تواصل مع المتجر.",
+          "other": "لا يمكن شحن عنصر واحد أو أكثر أضفتها إلى موقعك. أزلها لإتمام الشراء، أو تواصل مع المتجر."
         },
         "payment_method_not_supported": "لا يمكنك استخدام طريقة الدفع هذه في %{country}. استخدم طريقة دفع أخرى للشحن إلى هذا البلد.",
         "empty_state": "أدخل عنوان الشحن لعرض خيارات الشحن المتاحة.",
         "title": "الشحن غير متاح",
         "invalid_selected_address": "عنوان الشحن المحدد غير صالح",
-        "invalid_selected_address_with_update_link": "عنوان الشحن المحدد غير صالح. %{update_address_link} أو اختر عنوانًا مختلفًا",
+        "invalid_selected_address_with_update_link": "عنوان الشحن المحدد غير صالح. %{update_address_link} أو اختر عنوانًا آخر",
         "unavailable_addresses_only_countries": "لا يمكن شحن طلبك إلا إلى {{countriesList}}. أضف عنوانًا جديدًا للمتابعة.",
-        "unavailable_address_country": "الشحن غير متاح في البلد الذي اخترته. استخدم عنوانًا مختلفًا للمتابعة",
+        "unavailable_address_country": "الشحن غير متاح إلى البلد الذي اخترته. استخدم عنوانًا آخر للمتابعة.",
         "unavailable_selected_address": "الشحن غير متاح للعنوان المحدد",
-        "unavailable_selected_address_for_region": "الشحن غير متاح إلى {{region}}. حدّد عنوانًا مختلفًا للمتابعة"
+        "unavailable_selected_address_for_region": "الشحن غير متاح إلى {{region}}. اختر عنوانًا آخر للمتابعة.",
+        "shipping_method_not_available_generic_single": "يتعذر شحن طلبك إلى العنوان المحدد. راجع عنوانك للتأكد من صحته وحاول مرة أخرى، أو اختر عنوانًا مختلفًا.",
+        "no_delivery_strategy_available": "لا يمكن شحن طلبك إلى العنوان المحدد. راجع عنوانك للتأكد من صحته، ثم حاول مرة أخرى أو استخدم عنوانًا مختلفًا."
       },
       "shop_policies": {
-        "policy_label": "السياسة",
+        "policy_label": "سياسة",
         "policies_label": "السياسات",
         "select_policy_label": "اختر سياسة",
         "refund_policy": "سياسة استرداد الأموال",
@@ -3055,25 +3057,25 @@
           }
         },
         "delivery_method": "تقسيم طريقة التوصيل",
-        "delivery_method_menu": "قسّم قائمة طرق التسليم",
+        "delivery_method_menu": "قائمة طرق التسليم المنفصل",
         "inventory_issue_banner": {
           "heading": {
             "cannot_be_picked_up": {
-              "one": "لا يمكن استلام %{count} من العناصر",
+              "one": "لا يمكن استلام %{count} عنصر",
               "other": "لا يمكن استلام %{count} من العناصر"
             },
             "cannot_be_shipped": {
-              "one": "لا يمكن شحن %{count} من العناصر",
+              "one": "لا يمكن شحن %{count} عنصر",
               "other": "لا يمكن شحن %{count} من العناصر"
             }
           },
           "remove_item": {
-            "one": "إزالة العنصر",
+            "one": "أزل العنصر",
             "other": "إزالة العناصر"
           },
           "remove_item_only": {
             "one": "إزالة العنصر",
-            "other": "إزالة العناصر"
+            "other": "أزِل العناصر"
           },
           "ship_separately": {
             "one": "اشحنه بشكل منفصل",
@@ -3088,140 +3090,182 @@
         },
         "cross_border": {
           "modal": {
-            "heading": "تغيير الدولة؟",
-            "content": "يجب أن تكون مواقع الاستلام والشحن في البلد نفسه. سيؤدي تغيير البلد إلى إعادة تعيين جميع العناصر إلى الشحن.",
-            "country_changed_heading": "تم تغيير الدولة",
-            "change_country": "تغيير الدولة"
+            "heading": "تغيير البلد؟",
+            "content": "يجب أن يكون موقعا الاستلام والشحن في البلد نفسه. سيؤدي تغيير البلد إلى تحويل جميع العناصر إلى الشحن.",
+            "country_changed_heading": "تم تغيير البلد",
+            "change_country": "غيّر البلد"
           },
           "banner": "تم تحديث طريقة التوصيل الخاصة بك"
         },
-        "pickup_all_items": "التقط جميع العناصر",
-        "items_for_pickup": "العناصر للاستلام",
-        "items_for_shipping": "العناصر للشحن",
-        "items_moved_to_shipping_toast": "تم نقل العناصر التي لا يمكن استلامها إلى الشحن"
+        "pickup_all_items": "استلم جميع العناصر",
+        "items_for_pickup": "أغراض للاستلام",
+        "items_for_shipping": "أغراض للشحن",
+        "items_moved_to_shipping_toast": "تم نقل العناصر التي لا يمكن استلامها إلى الشحن",
+        "delivery_updated_toast": {
+          "shipping_only": "تم تحديث عملية التوصيل الخاصة بك. {{shipping}}",
+          "removal_only": "تم تحديث موعد التسليم الخاص بك. {{removal}}",
+          "shipping_and_removal": "تم تحديث موعد التسليم. {{shipping}} {{removal}}",
+          "shipping": {
+            "one": "تم نقل {{count}} عنصر إلى الشحن.",
+            "other": "تم نقل {{count}} عنصرًا إلى قسم الشحن."
+          },
+          "removal": {
+            "one": "تمت إزالة {{count}} عنصر.",
+            "other": "تمت إزالة {{count}} من العناصر."
+          }
+        },
+        "pickup_and_ship": "الاستلام والشحن",
+        "ship_all_items": "اشحن جميع العناصر",
+        "separate_pickup_email_notice": "ستتلقى رسالة بريد إلكتروني منفصلة عندما يصبح طلبك جاهزًا للاستلام.",
+        "items_count": {
+          "other": "%{count} عناصر"
+        },
+        "pickup_items_count": {
+          "one": "استلم %{count} عنصرًا",
+          "other": "استلم %{count} عنصرًا"
+        },
+        "ship_items_count": {
+          "other": "اشحن %{count} من العناصر"
+        }
       },
       "shop_pay_external": {
-        "title": "إتمام الدفع عبر Shop Pay",
+        "title": "إتمام الشراء عبر Shop Pay",
         "errors": {
           "problem_loading": "توجد مشكلة في تحميل Shop Pay",
-          "try_again_later": "تحقق من اتصالك أو أغلق هذه النافذة وحاول مجددًا بعد لحظات قليلة.",
-          "checkout_has_expired": "انتهت صلاحية إتمام طلبك. أغلق هذه النافذة وحاول إتمام الطلب مرة أخرى من {{shopName}}."
+          "try_again_later": "تحقّق من اتصالك أو أغلق هذه النافذة وحاول مرة أخرى بعد لحظات قليلة.",
+          "checkout_has_expired": "انتهت صلاحية عملية الدفع. أغلق هذه النافذة وحاول إتمام الدفع مرة أخرى من {{shopName}}."
         },
         "return_to_store": "العودة إلى {{shopName}}",
         "return_to_store_simple": "العودة إلى المتجر"
       },
       "stock": {
         "page_title": "مشكلات المخزون",
-        "title": "غير متوفر حاليًا",
+        "title": "غير متوفر في المخزون",
         "items_unavailable_notice": "بعض العناصر لم تعد متوفرة.",
         "product_column_header": "المنتجات",
         "quantity_column_header": "الكمية",
         "price_column_header": "السعر",
         "status_column_header": "الحالة",
-        "removed_from_cart_notice": "تمت إزالته من سلة التسوق",
-        "sold_out_label": "نفد من المخزون",
+        "removed_from_cart_notice": "أُزيل من سلة التسوق",
+        "sold_out_label": "نفدت الكمية",
         "reduced_label": "مُخفَّض",
         "reduced_with_quantity_label": "لم يتبقَّ سوى %{quantity_available}",
-        "remove_from_cart_button_label": "إزالة من السلة",
-        "continue_shopping_button_label": "متابعة",
-        "go_back_to_cart_button_label": "العودة إلى سلّتي",
+        "remove_from_cart_button_label": "أزل من سلة التسوق",
+        "continue_shopping_button_label": "تابع",
+        "go_back_to_cart_button_label": "ارجع إلى سلتي",
         "remove": "إزالة",
         "return_to_store_label": "العودة إلى المتجر",
         "continue_cta_label": "متابعة إتمام الشراء",
         "item_label": {
           "one": "{{count}} عنصر",
-          "other": "{{count}} عنصر"
+          "other": "{{count}} عناصر"
         },
-        "empty_cart_label": "سلة التسوق فارغة",
+        "empty_cart_label": "سلة التسوق فارغة لديك",
         "quantity_update": {
           "page_title": "تحديث الكمية",
           "title": "تحديث الكمية",
-          "description": "تم تغيير الكميات المتاحة لهذه العناصر وتحديثها في سلة التسوق."
+          "description": "تم تحديث الكميات المتاحة لهذه المنتجات في سلة التسوق."
         },
         "unfulfillable_product": {
           "default_message": {
-            "one": "طريقة التوصيل المختارة لم تعد متاحة لهذا المنتج.",
+            "one": "لم تعد طريقة التوصيل المختارة متاحة لهذا العنصر.",
             "other": "لم تعد طريقة التوصيل المحددة متاحة لهذه العناصر."
           },
           "title": "التوصيل غير متاح",
           "message": {
             "one": "لم يعد %{delivery_method} متاحًا لهذا العنصر.",
-            "other": "لم يعد %{delivery_method} متاحًا لهذه العناصر."
+            "other": "لم يعد %{delivery_method} متاحًا لهذه المنتجات."
           }
         },
         "price_update": {
           "title": "تحديث السعر",
-          "description": "تم تغيير أسعار هذه العناصر وتحديثها في سلة التسوق الخاصة بك.",
-          "updated_price": "السعر المُحدَّث"
+          "description": "تم تغيير أسعار هذه المنتجات وتحديثها في سلة التسوق.",
+          "updated_price": "السعر المحدّث"
         },
         "price_and_quantity_update": {
           "title": "تحديث السعر والكمية",
-          "description": "تم تغيير الأسعار والكميات المتاحة لهذه العناصر وتحديثها في سلة التسوق."
+          "description": "تم تغيير الأسعار والكميات المتاحة لهذه المنتجات وتحديثها في سلة التسوق الخاصة بك."
         },
         "out_of_stock": {
-          "description": "هذه العناصر لم تعد متاحة وستُزال من سلة التسوق.",
-          "items_unavailable": "لم تعد بعض العناصر متاحة، وستتم إزالتها من سلة التسوق الخاصة بك."
+          "description": "لم تعد هذه العناصر متاحة وستُزال من سلة التسوق.",
+          "items_unavailable": "بعض المنتجات لم تعد متوفرة وستُزال من سلة التسوق.",
+          "missing_items": {
+            "title": {
+              "one": "لم يعد العنصر {{count}} متاحًا",
+              "other": "لم تعد {{count}} عناصر متاحة"
+            },
+            "some_available_notice": {
+              "one": "لا تزال العناصر المتبقية متاحة لإتمام الشراء. ستتم إزالة العنصر غير المتاح من سلة التسوق.",
+              "other": "لا تزال العناصر المتبقية متاحة لإتمام الشراء. ستُزال العناصر غير المتاحة من سلة التسوق."
+            },
+            "none_available_notice": {
+              "one": "هذا المنتج لم يعد متاحًا وقد أُزيل من سلة التسوق.",
+              "other": "لم تعد هذه المنتجات متوفرة، وقد أُزيلت من سلة التسوق."
+            },
+            "mixed_issues_title": "بعض المنتجات لم تعد متوفرة"
+          }
         },
         "out_of_stock_in_context_label": "هذا المنتج غير متوفر في بلدك/منطقتك.",
         "unpurchasable_product": {
           "title": "منتج غير قابل للشراء",
           "header": "تمت إزالة بعض العناصر من سلة التسوق الخاصة بك",
-          "message": "هذه المنتجات غير متاحة لطلبات الشركات (B2B).",
+          "message": "هذه المنتجات غير متاحة لطلبات الشركات.",
           "status_column_header": "غير متاح"
         },
         "unpurchasable_product_generic": {
           "title": "منتج غير قابل للشراء",
           "header": "تمت إزالة بعض العناصر من سلة التسوق الخاصة بك",
-          "message": "هذه العناصر غير متاحة.",
+          "message": "هذه المنتجات غير متاحة.",
           "status_column_header": "غير متاح"
         },
         "unshippable_product": {
-          "title": "لا يتوفر توصيل",
+          "title": "لا يتوفر التوصيل",
           "header": {
             "one": "لا يتوفر توصيل لـ %{count} عنصر",
-            "other": "لا يوجد توصيل للعناصر البالغ عددها %{count}"
+            "other": "لا يتوفر التوصيل لـ %{count} من العناصر"
           },
           "message": {
-            "one": "ستتم إزالة هذا العنصر من سلة التسوق الخاصة بك لعدم توفر طرق توصيل لعنوانك.",
-            "other": "ستتم إزالة هذه المنتجات من سلة التسوق لأنّه لا توجد طرق توصيل متاحة لعنوانك."
+            "one": "ستتم إزالة هذا المنتج من سلة التسوق لعدم توفر طرق توصيل إلى عنوانك.",
+            "other": "ستُزال هذه المنتجات من سلة التسوق لعدم توفر طرق توصيل إلى عنوانك."
           },
           "status_column_header": "لا يوجد توصيل"
-        }
+        },
+        "unavailable_at_pickup_location_label": "هذا المنتج غير متاح للاستلام من الموقع المحدد."
       },
       "store_credit_errors": {
-        "generic_error": "حدثت مشكلة في رصيد متجرك. حاول مرة أخرى أو أعد تحميل الصفحة."
+        "generic_error": "حدثت مشكلة في رصيد المتجر الخاص بك. حاول مرة أخرى أو أعد تحميل الصفحة."
       },
       "subscriptions": {
         "recurring_total_intervals": {
           "day": {
-            "one": "يوم",
+            "one": "%{count} يوم",
             "other": "%{count} يومًا"
           },
           "week": {
-            "one": "أسبوع",
-            "other": "%{count} أسبوعًا"
+            "one": "%{count} أسبوع",
+            "other": "%{count} أسابيع"
           },
           "month": {
-            "one": "شهر",
-            "other": "%{count} شهرًا"
+            "one": "%{count} شهر",
+            "other": "%{count} أشهر"
           },
           "year": {
-            "one": "السنة",
-            "other": "%{count} سنة"
+            "one": "%{count} سنة",
+            "other": "%{count} سنوات"
           }
         },
         "recurring_totals": "%{total_price} كل %{interval}",
         "recurring_totals_with_initial_order_shipping_discount": "الدفعة الأولى %{total_price_with_discount}، ثم %{recurring_total}",
         "recurring_totals_with_policies": {
           "first_cycles": {
-            "one": "الدفعة الأولى %{total_price}",
+            "one": "الدفعة الأولى: %{total_price} لكل دفعة من أصل %{count}",
             "other": "أول %{count} دفعات بقيمة %{total_price} لكل دفعة"
           },
           "following_cycles": "، ثم %{total_price} كل %{interval}"
         },
         "recurring_totals_with_initial_order_shipping_discount_with_policies": {
           "first_cycles": {
-            "one": "، ثم دفعة %{count} بقيمة %{total_price}",
+            "one": "ثم دفعة واحدة بقيمة %{count} عند %{total_price}",
             "other": "، ثم %{count} دفعات بقيمة %{total_price} لكل دفعة"
           }
         }
@@ -3799,6 +3843,46 @@
           "merchandise": {
             "subtotal_limit_reached": "تم الوصول إلى الحد الأقصى لقيمة عناصر السطر."
           }
+        }
+      },
+      "shop_wallet": {
+        "loading": "جارٍ تحميل محفظة Shop Pay…",
+        "ready_status": "محفظة Shop Pay جاهزة. اختر طريقة دفع.",
+        "retry": "حاول مجددًا",
+        "payment_method": {
+          "expiry": "تنتهي صلاحيته في {{expiry}}",
+          "accessibility_label": "{{brand}} المنتهي بـ {{lastDigits}}"
+        },
+        "confirm": {
+          "success_message": "تفاصيل المحفظة المحددة جاهزة. لا يعيدها هذا النموذج الأولي إلى تطبيق الشريك بعد."
+        },
+        "cancelled": {
+          "title": "تم إلغاء التحديد",
+          "message": "لم تتم مشاركة أي تفاصيل عن المحفظة ولم يتم إجراء أي عملية شراء."
+        },
+        "ineligible": {
+          "message": "لا يمكن استخدام أي من البطاقات المحفوظة لإتمام عملية الشراء هذه."
+        },
+        "expired": {
+          "title": "انتهت صلاحية جلسة المحفظة هذه",
+          "message": "عُد إلى تطبيق الشريك وابدأ عملية الشراء من جديد."
+        },
+        "revoked": {
+          "message": "أعد ربط Shop Pay في تطبيق الشريك قبل المتابعة."
+        },
+        "error": {
+          "title": "تعذّر تحميل محفظة Shop Pay الخاصة بك",
+          "message": "ارجع إلى Hatch وحاول فتح Shop Pay مرة أخرى."
+        }
+      },
+      "shop_wallet_button": {
+        "label": "اشترِ باستخدام Shop Pay",
+        "buy_with": "اشترِ باستخدام"
+      },
+      "tax": {
+        "attribution": {
+          "orders_sold_by_shop_marketplace": "الطلبات التي تتم معالجتها عبر سوق Shop الإلكتروني",
+          "orders_sold_by_shop_name": "الطلبات التي يبيعها %{shop_name}"
         }
       }
     },
