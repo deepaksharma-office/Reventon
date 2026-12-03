@@ -2025,8 +2025,8 @@
         "custom_onsite_payment_method_modal": {
           "title": "تأكيد الدفع المخصص في الموقع"
         },
-        "network_card_payment_options": "اختر شبكة البطاقات",
-        "network_card_persistence_description": "سيتم حفظ الشبكة المحددة مع طريقة الدفع الخاصة بك للمعاملات المستقبلية.",
+        "network_card_payment_options": "اختر شبكة بطاقات",
+        "network_card_persistence_description": "سيتم حفظ الشبكة المحددة مع طريقة الدفع لاستخدامها في المعاملات المستقبلية.",
         "gift_card_code_label": "رمز بطاقة الهدايا",
         "gift_card_balance_label": "الرصيد:",
         "ftd_vault_credit_card_label": "احفظ بطاقة الائتمان هذه في حسابي لإتمام الشراء بشكل أسرع",
@@ -2037,14 +2037,14 @@
         "free_order_notice_html": "طلبك <strong>مجاني</strong>. لا يلزم الدفع.",
         "express_checkout_free_order": "لن يتم تحصيل أي رسوم منك مقابل طلب مجاني",
         "no_js_credit_card_fields_redirect_hint": "ستتم إعادة توجيهك لإضافة معلومات الدفع الخاصة بك.",
-        "missing_credit_card_error": "أدخل تفاصيل بطاقتك لإتمام الدفع",
+        "missing_credit_card_error": "أدخل بيانات بطاقتك لإتمام عملية الدفع.",
         "generic_incorrect_card_info": "تعذّر التحقق من تفاصيل الدفع. تحقّق من تفاصيل بطاقتك وحاول مرة أخرى.",
         "klarna_label": "كلارنا",
         "klarna_pay_later_label": "ادفع لاحقًا باستخدام Klarna",
         "klarna_pay_now_label": "ادفع الآن باستخدام Klarna",
         "giropay_label": "جيروباي",
-        "multibanco_label": "مولتيبانكو",
-        "mb_way_label": "MB WAY",
+        "multibanco_label": "مالتـي بانكو",
+        "mb_way_label": "إم بي واي",
         "klarna_slice_it_label": "موّل باستخدام Klarna",
         "ideal_label": "iDEAL | Wero",
         "grabpay_label": "GrabPay",
@@ -2053,7 +2053,7 @@
           "connect": "انقر للربط بحسابك على Google Pay",
           "error_authorizing": "حدث خطأ أثناء تفويض الدفع"
         },
-        "mor_disclaimer_html": "بالنقر أدناه وإتمام طلبك، فإنك توافق على شراء منتجك (منتجاتك) من Global-e بصفتها التاجر المسجّل لهذه المعاملة، وفقًا لـ <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{mor_terms}\" href=\"%{terms_href}\">الشروط والأحكام</a> و<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{privacy_policy}\" href=\"%{policy_href}\">سياسة الخصوصية</a> الخاصة بـ Global-e. Global-e هي مزوّد دولي لخدمات تنفيذ الطلبات لصالح %{shop_name}",
+        "mor_disclaimer_html": "بالنقر أدناه وإتمام طلبك، فإنك توافق على شراء منتجك (منتجاتك) من Global-e بصفتها التاجر المسجّل لهذه المعاملة، وفقًا لـ <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{mor_terms}\" href=\"%{terms_href}\">الشروط والأحكام</a> و<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{privacy_policy}\" href=\"%{policy_href}\">سياسة الخصوصية</a> الخاصة بـ Global-e. Global-e هي مزوّد خدمات تنفيذ الطلبات الدولية لصالح %{shop_name}\n",
         "location_billing_address_label": "عنوان الفوترة للموقع",
         "fact_billing_address_label": "عنوان الفوترة",
         "location_shipping_address_label": "الموقع وعنوان الشحن",
@@ -2072,42 +2072,42 @@
           "manage_label": "إدارة بطاقات الهدايا أو رصيد المتجر"
         },
         "gift_card_checkbox_label": "تطبيق بطاقة الهدايا",
-        "markets_pro_disclaimer_label": "بإتمام طلبك، فإنك توافق على الشراء من Global-e بصفتها التاجر المسجّل، وفقًا لـ %{markets_pro_terms} و%{privacy_policy} الخاصتين بـ Global-e، وعلى مشاركة معلوماتك مع %{shop_name}.",
+        "markets_pro_disclaimer_label": "بتقديم طلبك، فإنك توافق على الشراء من Global-e بصفتها التاجر المسجل، وفقًا لـ %{markets_pro_terms} و%{privacy_policy} الخاصة بـ Global-e، ومشاركة معلوماتك مع %{shop_name}.",
         "markets_pro_disclaimer_terms_and_conditions": "الشروط والأحكام",
         "markets_pro_disclaimer_privacy_policy": "سياسة الخصوصية",
         "markets_pro_disclaimer_terms_and_conditions_title": "شروط وأحكام التاجر المسجّل",
         "markets_pro_disclaimer_privacy_policy_title": "سياسة الخصوصية للتاجر المسجّل",
         "expired_payment_method": "انتهت صلاحية طريقة الدفع المحددة",
         "gift_cards_unavailable": "لم يعد بالإمكان استخدام بطاقة الهدايا في هذا الطلب، وقد أُزيلت.",
-        "new_bank_account_disclaimer": "بإكمال طلبك، تفوّض %{shop_name} بخصم المبلغ الموضّح من الحساب أدناه عبر ACH في الوقت المحدّد.",
-        "multiple_primary_payment_not_allowed": "طرق الدفع غير الصالحة",
+        "new_bank_account_disclaimer": "بإتمام طلبك، تفوّض %{shop_name} بخصم المبلغ من الحساب أدناه عبر ACH في الوقت المحدد.",
+        "multiple_primary_payment_not_allowed": "طرق الدفع غير صالحة",
         "payment_method_saved": "تم حفظ طريقة الدفع",
         "pay_with_payment_method": "ادفع باستخدام %{payment_method}",
-        "pay_with_credit_card": "ادفع باستخدام بطاقة ائتمانية",
-        "pay_with_debit_card": "ادفع ببطاقة الخصم",
+        "pay_with_credit_card": "ادفع ببطاقة ائتمان",
+        "pay_with_debit_card": "ادفع ببطاقة الخصم المباشر",
         "order_covered_by_gift_cards_notice": {
-          "one": "طلبك مُغطّى ببطاقة الهدايا الخاصة بك.",
-          "other": "طلبك مشمول ببطاقات الهدايا الخاصة بك."
+          "one": "طلبك مغطى ببطاقة الهدايا الخاصة بك.",
+          "other": "طلبك مغطى ببطاقات الهدايا الخاصة بك."
         },
-        "offsite_gateway_redirect_hint": "سيتم تحويلك إلى %{gateway_label} لإتمام عملية الشراء.",
-        "offsite_gateway_review_page_redirect_hint": "بعد مراجعة طلبك، ستتم إعادة توجيهك إلى %{gateway_label} لإتمام عملية الشراء.",
-        "offsite_gateway_redirect_hint_multi_currency_html": "%{gateway_label} الإجمالي %{total_shop_price}",
-        "offsite_gateway_redirect_hint_no_button_label": "سيتم تحويلك إلى %{gateway_label} لإتمام عملية الشراء.",
-        "no_method_error": "لا يمكن لهذا المتجر قبول المدفوعات في الوقت الحالي.",
-        "not_configured_error": "لا يمكن لهذا المتجر قبول المدفوعات في الوقت الحالي.",
+        "offsite_gateway_redirect_hint": "ستتم إعادة توجيهك إلى %{gateway_label} لإكمال عملية الشراء",
+        "offsite_gateway_review_page_redirect_hint": "بعد مراجعة طلبك، ستتم إعادة توجيهك إلى %{gateway_label} لإتمام عملية الشراء الخاصة بك.",
+        "offsite_gateway_redirect_hint_multi_currency_html": "إجمالي %{gateway_label} %{total_shop_price}",
+        "offsite_gateway_redirect_hint_no_button_label": "ستتم إعادة توجيهك إلى %{gateway_label} لإكمال عملية الشراء",
+        "no_method_error": "لا يمكن لهذا المتجر قبول المدفوعات حاليًا.",
+        "not_configured_error": "لا يمكن لهذا المتجر قبول المدفوعات حاليًا.",
         "payment_method_not_available_for_shipping_address_error": "طريقة الدفع غير متاحة لعنوان الشحن المحدد. اختر طريقة دفع أخرى.",
         "payment_method_unavailable_error": "طريقة الدفع هذه غير متاحة حاليًا. اختر طريقة دفع أخرى.",
         "payment_method_loading_error": "لا تزال طريقة الدفع هذه قيد التحميل. حاول مرة أخرى بعد بضع ثوانٍ.",
         "oxxo_label": "OXXO",
-        "no_real_orders_dev_store": "لا يمكن لهذا المتجر قبول طلبات حقيقية أو دفعات حقيقية.",
-        "no_taxes_banner_content": "لن تُفرض ضرائب على هذا الطلب. بعد تحصيل الدفعة، لا يمكن إضافة الضرائب.",
-        "order_covered_by_store_credit_notice": "طلبك مشمول برصيد متجرك.",
+        "no_real_orders_dev_store": "لا يمكن لهذا المتجر قبول طلبات أو مدفوعات حقيقية.",
+        "no_taxes_banner_content": "لن تُفرض ضرائب على هذا الطلب. بعد تحصيل المبلغ، لن يكون من الممكن إضافة الضرائب.",
+        "order_covered_by_store_credit_notice": "رصيد متجرك يغطي طلبك.",
         "order_covered_by_redeemables_notice": "طلبك مشمول بالتغطية.",
-        "no_working_method_error": "لا يمكن لهذا المتجر قبول المدفوعات حاليًا. حدّث هذه الصفحة أو عُد لاحقًا.",
-        "order_edit_banner_title": "يلزم دفع {{amount_owed}}",
+        "no_working_method_error": "لا يمكن لهذا المتجر قبول المدفوعات في الوقت الحالي. حدّث هذه الصفحة أو عُد لاحقًا.",
+        "order_edit_banner_title": "يلزم سداد {{amount_owed}}.",
         "order_edit_banner_subtitle": "تم تحديث طلبك {{order_number}}. راجع هذه التغييرات، ثم ادفع لتأكيد طلبك.",
         "order_edit_banner_items_added": {
-          "one": "تمت الإضافة",
+          "one": "تمت إضافة %{count}",
           "other": "تمت إضافة %{count}"
         },
         "order_edit_banner_items_removed": {
@@ -2116,27 +2116,27 @@
         },
         "order_edit_banner_items_returned": {
           "in_full": "تم إرجاع {{quantity}}",
-          "with_quantities": "تم إرجاع {{delta}} من أصل {{quantity}}"
+          "with_quantities": "أُعيد {{delta}} من {{quantity}}"
         },
         "order_edit_banner_items_return_line_item_removed": {
-          "in_full": "تمت إزالته من الإرجاع",
-          "with_quantities": "تمت إزالة {{delta}} من الإرجاع"
+          "in_full": "تمت الإزالة من الإرجاع",
+          "with_quantities": "تمت إزالة {{delta}} من المرتجعات"
         },
         "order_edit_banner_single_item_added": "تمت الإضافة",
         "order_edit_banner_multiple_items_added": "تمت إضافة {{amount}}",
         "order_edit_banner_single_item_removed": "تمت الإزالة",
         "order_edit_banner_multiple_items_removed": "تمت إزالة {{amount}}",
-        "order_edit_banner_single_item_returned": "تم الإرجاع",
+        "order_edit_banner_single_item_returned": "مُعاد",
         "order_edit_banner_multiple_items_returned": "تم إرجاع {{amount}}",
-        "order_edit_banner_single_item_return_line_item_removed": "تمت إزالته من الإرجاع",
-        "order_edit_banner_multiple_items_return_line_item_removed": "تمت إزالة {{amount}} من المرتجع",
-        "order_edit_banner_single_item_updated": "تم التحديث",
+        "order_edit_banner_single_item_return_line_item_removed": "تمت الإزالة من الإرجاع",
+        "order_edit_banner_multiple_items_return_line_item_removed": "تمت إزالة {{amount}} من الإرجاع",
+        "order_edit_banner_single_item_updated": "محدّث",
         "order_edit_banner_updated_order_label": "تم تحديث الطلب",
         "order_edit_banner_previous_taxes_label": "الضرائب السابقة:",
         "order_edit_banner_new_taxes_label": "ضرائب جديدة:",
         "order_edit_banner_no_taxes_label": "لا شيء",
         "payment_method": "طريقة الدفع",
-        "payment_method_rollup_accessibility_label": "خيارات طريقة الدفع",
+        "payment_method_rollup_accessibility_label": "خيارات طرق الدفع",
         "payment_method_update_failed": "فشل تحديث طريقة الدفع.",
         "payment_method_incompatible_with_payment_terms": "طريقة الدفع غير متوافقة مع شروط الدفع.",
         "pay_in_installments_split_pay_short": "4 دفعات بقيمة %{amount}",
@@ -2147,7 +2147,7 @@
         "receiver_payment_experience_hint": "بعد إتمام طلبك، ستتلقى تفاصيل الدفع. أجرِ الدفع عبر Multibanco أو عبر الإنترنت خلال %{due_days} يومًا.",
         "shop_pay_ideal_unavailable_error": "iDEAL | Wero غير متاح لهذا الطلب. اختر طريقة دفع أخرى.",
         "paypal_label": "باي بال",
-        "paypal_wallet_label": "محفظة PayPal",
+        "paypal_wallet_label": "محفظة باي بال",
         "shop_pay_installments_label": "أقساط Shop Pay",
         "paypal_modal": {
           "order_contains_subscriptions": "اشتراك",
@@ -2167,7 +2167,7 @@
           "connect": "انقر لربط حسابك على PayPal"
         },
         "pending_payment": {
-          "due_notice": "دفعتك البالغة %{amount_due} مستحقة في %{due_date}.",
+          "due_notice": "يستحق سداد مبلغ %{amount_due} في %{due_date}.",
           "multibanco": {
             "buyer_action_info": "يستحق سداد مبلغ %{amount_due} الخاص بك.",
             "instruction_html": "أجرِ دفعتك عبر Multibanco أو عبر الإنترنت باستخدام التفاصيل أدناه. للاستفسارات أو لتحديث تفاصيل الدفع، %{contact_us}.",
@@ -2175,6 +2175,16 @@
             "reference": "مرجع",
             "amount": "المبلغ",
             "find_nearest_atm": "اعثر على أقرب جهاز صراف آلي"
+          },
+          "apple_wallet": {
+            "badge_alt": "أضف إلى محفظة Apple",
+            "pass": {
+              "logo_text": "سند دفع",
+              "store_label": "متجر",
+              "payment_due_label": "موعد استحقاق الدفع",
+              "reference_number_label": "رقم المرجع",
+              "ordered_on_label": "تم الطلب في"
+            }
           }
         },
         "same_billing_address_checkbox_label": "استخدم عنوان الشحن كعنوان للفوترة",
@@ -2204,7 +2214,7 @@
         },
         "proposed_gateway_unavailable": "بوابة الدفع المقترحة غير متاحة",
         "payment_option": {
-          "accessibility_label": "اختر خيار دفع"
+          "accessibility_label": "اختر طريقة دفع"
         },
         "separate_payments_label": "منتجاتك من أكثر من متجر. سيتم تحصيل المبلغ منك عبر %{separate_payments_link}.",
         "separate_payments_text": "دفعات منفصلة",
@@ -2304,12 +2314,34 @@
               "copy_code": "انسخ %{label}",
               "code_copied": "نُسخ",
               "show_barcode": "عرض الباركود",
-              "keep_receipt": "احتفظ بإيصالك كإثبات للدفع"
+              "keep_receipt": "احتفظ بإيصالك كإثبات للدفع",
+              "view_instructions_accessibility_label": "عرض تعليمات الدفع (يفتح في علامة تبويب جديدة)"
             },
             "payment_option_details": "ادفع في أي متجر من متاجر FamilyMart أو Lawson أو Ministop أو Seicomart خلال 3 أيام باستخدام رمز الدفع الذي ستتلقاه بعد إتمام الشراء.",
             "payment_option_details_with_seven_eleven": "ادفع في أي متجر من متاجر 7-Eleven أو FamilyMart أو Lawson أو Ministop أو Seicomart خلال 3 أيام، باستخدام رمز الدفع الذي ستتلقاه بعد إتمام الشراء."
+          },
+          "multibanco": {
+            "voucher": {
+              "label": "مالتـي بانكو",
+              "codes": {
+                "entity": "كيان",
+                "reference_number": "مرجع"
+              },
+              "steps": {
+                "pay_at_atm_or_online": "ادفع في ماكينة صراف آلي من نوع Multibanco أو عبر الخدمات المصرفية عبر الإنترنت باستخدام التفاصيل أدناه."
+              }
+            }
+          },
+          "oxxo": {
+            "voucher": {
+              "number": "رقم المرجع",
+              "barcode_alt": "الرمز الشريطي لقسيمة OXXO للرقم المرجعي %{reference_number}"
+            }
           }
-        }
+        },
+        "pay_with_credit_or_debit_card": "ادفع باستخدام بطاقة ائتمان أو بطاقة خصم",
+        "paynow_label": "ادفع الآن",
+        "order_edit_banner_line_discount_added": "تمت إضافة الخصم"
       },
       "payment_collection": {
         "cancelled": "لم يعد هذا الدفع مطلوبًا. يُرجى زيارة صفحة الطلب لمعرفة التفاصيل.",
