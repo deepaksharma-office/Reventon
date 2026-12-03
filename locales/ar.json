@@ -1282,10 +1282,10 @@
         },
         "toggle_location": "غيّر الموقع",
         "toggle_more_locations": {
-          "one": "%{count} موقعًا إضافيًا",
-          "other": "%{count} موقعًا إضافيًا"
+          "one": "%{count} موقع إضافي",
+          "other": "%{count} موقع إضافي"
         },
-        "toggle_multiple_locations": "%{count}+ موقع إضافي",
+        "toggle_multiple_locations": "‏%{count}+ موقعًا إضافيًا",
         "pick_up_location": "موقع الاستلام",
         "or": "أو",
         "search_button": "العثور على المتاجر",
@@ -1393,16 +1393,20 @@
             "one": "شحن العنصر بشكل منفصل",
             "other": "اشحن العناصر بشكل منفصل"
           }
+        },
+        "unavailable_item_count": {
+          "one": "%{count} عنصر غير متوفر",
+          "other": "‏%{count} عناصر غير متاحة"
         }
       },
       "localized_fields": {
         "additional_information": {
           "title": "معلومات إضافية",
-          "tax_credential_br": "CPF/CNPJ",
-          "shipping_credential_br": "CPF/CNPJ",
-          "shipping_credential_kr": "الرمز الجمركي الشخصي",
+          "tax_credential_br": "رقم CPF/رقم CNPJ",
+          "shipping_credential_br": "رقم CPF/رقم CNPJ",
+          "shipping_credential_kr": "رمز الجمارك الشخصي",
           "shipping_credential_cn": "رقم هوية المقيم",
-          "tax_credential_it": "الرمز الضريبي (اختياري)",
+          "tax_credential_it": "الرقم الضريبي (اختياري)",
           "tax_email_it": "PEC (اختياري)",
           "tax_credential_cl": "RUT",
           "shipping_credential_cl": "RUT",
@@ -1410,38 +1414,38 @@
           "tax_credential_type_co": "نوع بطاقة الهوية",
           "shipping_credential_co": "رقم الهوية/ضريبة القيمة المضافة",
           "shipping_credential_type_co": "نوع بطاقة الهوية",
-          "tax_credential_cr": "رقم التعريف/‏RUT",
-          "shipping_credential_cr": "رقم التعريف/‏RUT",
+          "tax_credential_cr": "رقم الهوية/RUT",
+          "shipping_credential_cr": "رقم الهوية/RUT",
           "tax_credential_ec": "CI/RUC/IVA",
           "shipping_credential_ec": "CI/RUC/IVA",
-          "tax_credential_gt": "الرقم التعريفي الضريبي/ضريبة القيمة المضافة",
-          "shipping_credential_gt": "الرقم التعريفي الضريبي/ضريبة القيمة المضافة",
-          "tax_credential_id": "NPWP",
-          "shipping_credential_id": "NPWP",
-          "tax_credential_my": "رقم التعريف الضريبي/التسجيل",
-          "shipping_credential_my": "رقم التعريف الضريبي/التسجيل",
-          "shipping_credential_mx": "طلب التعليقات",
-          "tax_credential_mx": "طلب التعليقات",
+          "tax_credential_gt": "الرقم الضريبي/ضريبة القيمة المضافة",
+          "shipping_credential_gt": "الرقم الضريبي/ضريبة القيمة المضافة",
+          "tax_credential_id": "رقم تعريف دافع الضرائب الإندونيسي",
+          "shipping_credential_id": "رقم تعريف دافع الضرائب الإندونيسي",
+          "tax_credential_my": "الرقم الضريبي/رقم التسجيل",
+          "shipping_credential_my": "الرقم الضريبي/رقم التسجيل",
+          "shipping_credential_mx": "طلب التعليقات (RFC)",
+          "tax_credential_mx": "طلب التعليقات (RFC)",
           "tax_credential_type_mx": "النظام الضريبي",
           "tax_credential_use_mx": "استخدام CFDI",
           "tax_credential_py": "CI/RUC/IVA",
           "shipping_credential_py": "CI/RUC/IVA",
           "tax_credential_pe": "DNI/RUC/CE",
           "shipping_credential_pe": "DNI/RUC/CE",
-          "tax_credential_pt": "NIF/IVA",
-          "shipping_credential_pt": "NIF/IVA",
+          "tax_credential_pt": "الرقم الضريبي NIF/IVA",
+          "shipping_credential_pt": "الرقم الضريبي NIF/IVA",
           "tax_credential_es": "DNI/NIF",
           "shipping_credential_es": "DNI/NIF",
           "shipping_credential_tw": "رقم الهوية الوطنية/ضريبة القيمة المضافة",
-          "tax_credential_tr": "رقم هوية الجمهورية التركية/ضريبة القيمة المضافة",
-          "shipping_credential_tr": "رقم هوية الجمهورية التركية/ضريبة القيمة المضافة"
+          "tax_credential_tr": "رقم الهوية الوطنية للجمهورية التركية/ضريبة القيمة المضافة",
+          "shipping_credential_tr": "رقم الهوية الوطنية للجمهورية التركية/ضريبة القيمة المضافة"
         }
       },
       "marketing": {
-        "accept_marketing_checkbox_label": "أرسل لي عبر البريد الإلكتروني الأخبار والعروض",
-        "post_accept_marketing_checkbox_label": "لقد اشتركت في تلقي الأخبار والعروض عبر البريد الإلكتروني",
+        "accept_marketing_checkbox_label": "أرسلوا إليّ الأخبار والعروض عبر البريد الإلكتروني",
+        "post_accept_marketing_checkbox_label": "أنت مشترك لتلقي الأخبار والعروض عبر البريد الإلكتروني",
         "pending_accept_marketing_checkbox_label": "تحقّق من بريدك الإلكتروني لتأكيد اشتراكك في الأخبار والعروض",
-        "accept_sms_checkbox_label": "أرسل لي رسائل نصية بالأخبار والعروض",
+        "accept_sms_checkbox_label": "أرسلوا إليّ الأخبار والعروض عبر الرسائل النصية",
         "disclaimer": {
           "privacy_policy": "سياسة الخصوصية",
           "terms_of_service": "شروط الخدمة"
@@ -1450,43 +1454,49 @@
           "disclaimer": {
             "privacy_policy": "سياسة الخصوصية",
             "terms_of_service": "شروط الخدمة",
-            "description_html": "بالتسجيل عبر الرسائل النصية، توافق على تلقي رسائل تسويقية آلية متكررة، بما في ذلك تذكيرات سلة التسوق، على رقم الهاتف المقدَّم. لا تُعد الموافقة شرطًا للشراء. أرسل STOP لإلغاء الاشتراك. أرسل HELP للحصول على المساعدة. يختلف تواتر الرسائل. قد تُطبَّق رسوم الرسائل والبيانات. اطّلع على %{privacy_policy_link} و%{terms_of_service_link}.",
-            "description_transactional_html": "قد تتلقى رسائل نصية تتعلق بتأكيد الطلب وتحديثات الشحن. أرسل كلمة STOP لإلغاء الاشتراك. أرسل كلمة HELP للحصول على المساعدة. يختلف تواتر الرسائل. قد تُطبَّق رسوم الرسائل والبيانات. اطّلع على %{privacy_policy_modal_link} و%{terms_of_service_modal_link}."
+            "description_html": "بالتسجيل عبر الرسائل النصية، فإنك توافق على تلقي رسائل تسويقية آلية متكررة، بما في ذلك تذكيرات بسلة التسوق، على رقم الهاتف الذي قدمته. الموافقة ليست شرطًا للشراء. أرسل STOP لإلغاء الاشتراك. أرسل HELP للحصول على المساعدة. يختلف عدد الرسائل. قد تُطبق رسوم الرسائل والبيانات. اطّلع على %{privacy_policy_link} و%{terms_of_service_link}.",
+            "description_transactional_html": "قد تصلك رسائل نصية تتعلق بتأكيد الطلب وتحديثات الشحن. أرسل STOP لإلغاء الاشتراك. أرسل HELP للحصول على المساعدة. يختلف عدد الرسائل. قد تُطبق رسوم على الرسائل والبيانات. اطّلع على %{privacy_policy_modal_link} و%{terms_of_service_modal_link}."
           },
           "mobile_phone_number": "رقم الهاتف المحمول",
           "get_offers_by_text": "احصل على العروض عبر الرسائل النصية"
         },
-        "accept_shop_pay_marketing_checkbox_label": "سجّلني للحصول على الأخبار والعروض من هذا المتجر",
+        "accept_shop_pay_marketing_checkbox_label": "سجّلني لتلقي الأخبار والعروض من هذا المتجر",
         "unsubscribe": {
           "title": "لقد ألغيت اشتراكك",
           "description": "لن تتلقى منا أي تذكيرات أخرى بشأن سلة التسوق."
+        },
+        "accept_whatsapp_marketing_checkbox_label": "راسلني على واتساب بالأخبار والعروض",
+        "whatsapp": {
+          "disclaimer": {
+            "description_html": "بالتسجيل عبر واتساب، فإنك توافق على تلقي رسائل تسويقية عبر واتساب على رقم الهاتف الذي قدمته. الموافقة ليست شرطًا للشراء. أرسل STOP لإلغاء الاشتراك. يختلف تواتر الرسائل. قد تُطبق رسوم على الرسائل والبيانات. اطّلع على %{privacy_policy_link} و%{terms_of_service_link}."
+          }
         }
       },
       "merchandise_unavailable_in_buyer_location": {
         "banner_title": {
           "some_products_one": "هذا المنتج غير متاح للتوصيل إلى %{location_name}.",
           "some_products_other": "هذه المنتجات غير متاحة للتوصيل إلى %{location_name}.",
-          "all_products_one": "المنتج الموجود في سلة التسوق غير متاح للتوصيل إلى %{location_name}.",
-          "all_products_other": "المنتجات الموجودة في سلة التسوق الخاصة بك غير متاحة للتوصيل إلى %{location_name}."
+          "all_products_one": "المنتج الموجود في سلتك غير متاح للتوصيل إلى %{location_name}.",
+          "all_products_other": "المنتجات الموجودة في سلتك غير متاحة للتوصيل إلى %{location_name}."
         },
         "missing_country_fallback": "بلدك",
         "indeterminate_location_fallback": "موقعك",
         "cart_updated": "تم تحديث سلة التسوق الخاصة بك.",
         "change_address_only": "غيّر عنوان التوصيل للمتابعة.",
-        "change_address_or_remove": "تغيير عنوان التسليم أو %{remove_action}.",
+        "change_address_or_remove": "غيّر عنوان التوصيل أو %{remove_action}.",
         "remove_items_action": {
-          "one": "إزالة العنصر غير المتاح",
-          "other": "إزالة العناصر غير المتاحة"
+          "one": "أزل العنصر غير المتاح",
+          "other": "أزل العناصر غير المتاحة"
         },
-        "empty_cart_action": "أفرغ السلة والعودة إلى المتجر"
+        "empty_cart_action": "سلة التسوق فارغة والعودة إلى المتجر"
       },
       "merchant_instruction_errors": {
-        "empty_stable_id": "تحتوي تعليمات سلع %{position} %{name} على معرّف ثابت فارغ.",
-        "invalid_stable_id_target": "تشير تعليمات بضائع %{position} %{name} إلى المعرّف الثابت %{stable_id}، لكن هذا المعرّف الثابت غير موجود في أسطر البضائع.",
-        "duplicate_variant_id": "تحتوي تعليمة البضائع %{position} %{name} على معرّف متغير مكرر %{variant_id}.",
-        "invalid_variant_id_target": "تعليمات بضاعة %{name} تشير إلى معرّف المتغيّر %{variant_id}، لكن هذا المتغيّر غير موجود في أسطر البضاعة.",
-        "invalid_price_override_target": "تعليمة تجاوز سعر المنتج لبند السطر %{stable_id} غير صالحة لأنه مكوّن في حزمة.",
-        "discount_not_supported": "تعليمة التاجر لتطبيق خصم البضائع لا تدعم هذا النوع من الخصم."
+        "empty_stable_id": "تحتوي تعليمات البضائع %{position} %{name} على معرّف ثابت فارغ.",
+        "invalid_stable_id_target": "تشير تعليمات البضائع في %{position} %{name} إلى المعرّف الثابت %{stable_id}، لكن هذا المعرّف الثابت غير موجود في أسطر البضائع.",
+        "duplicate_variant_id": "تحتوي تعليمات المنتج %{position} %{name} على معرّف متغير مكرر %{variant_id}.",
+        "invalid_variant_id_target": "تشير تعليمات البضائع الخاصة بـ %{name} إلى معرّف المتغير %{variant_id}، لكن هذا المتغير غير موجود في بنود البضائع.",
+        "invalid_price_override_target": "تعليمات تعديل سعر المنتج لبند %{stable_id} غير صالحة لأنه أحد مكونات حزمة.",
+        "discount_not_supported": "تعليمات التاجر لتطبيق خصم على المنتجات لا تدعم هذا النوع من الخصومات."
       },
       "mor_policies": {
         "terms_and_conditions": "شروط وأحكام التاجر المسجّل",
@@ -1496,39 +1506,59 @@
         "invalid_market_manager_error": "راجع معلومات الاتصال الخاصة بك قبل إتمام الدفع"
       },
       "no_address_location": {
-        "title": "موقع بلا عنوان",
+        "title": "موقع بدون عنوان",
         "header": "ليس لديك عنوان شحن لهذا الموقع",
         "alt_header": "عنوان الشحن مفقود",
         "message": "تواصل معنا لإضافة عنوان لهذا الموقع وإتمام عملية الدفع.",
-        "email_us_button_label": "أرسل إلينا بريدًا إلكترونيًا"
+        "email_us_button_label": "أرسل لنا بريدًا إلكترونيًا"
       },
       "notice_banner": {
-        "company_location_changed": "تم تحديث سلة التسوق الخاصة بك. راجع طلبك قبل إرساله.",
+        "company_location_changed": "تم تحديث سلة التسوق. راجع طلبك قبل إرساله.",
         "company_location_changed_product_removed": "تم تحديث سلة التسوق لأن بعض المنتجات غير متاحة في هذا الموقع. راجع طلبك قبل إرساله.",
         "individual_violations_title": {
           "DeliveryViolations": "عنوان الشحن"
         },
         "all_violations_content": "اتصل بنا أو راسلنا عبر {{emailLink}} لتحديث هذه المعلومات وإكمال طلبك:",
-        "all_violations_email_link": "بريد إلكتروني",
+        "all_violations_email_link": "البريد الإلكتروني",
         "editable_shipping_address_violations_message_title": "أضف هذه المعلومات لإكمال طلبك:",
         "editable_shipping_address_violations_message_footer": "لتحديث عنوان هذا الموقع بشكل دائم، {{emailLink}}.",
         "editable_shipping_address_violations_email_link": "تواصل معنا",
-        "calculating_shipping": "لا يزال حساب تكلفة الشحن جارياً. حاول مرة أخرى بعد بضع ثوانٍ. لم يتم تحصيل أي رسوم منك.",
-        "calculating_taxes": "لا تزال الضرائب قيد الاحتساب. حاول مرة أخرى بعد بضع ثوانٍ. لم يتم تحصيل أي رسوم منك.",
+        "calculating_shipping": "لا تزال تكلفة الشحن قيد الحساب. حاول مرة أخرى بعد بضع ثوانٍ. لم يتم تحصيل أي مبلغ منك.",
+        "calculating_taxes": "لا تزال الضرائب قيد الاحتساب. حاول مرة أخرى بعد بضع ثوانٍ. لم يتم تحصيل أي مبلغ منك.",
         "generic_processing_error": {
           "title": "حدثت مشكلة أثناء معالجة طلبك",
-          "body": "لم يتم تحصيل أي مبلغ منك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة."
+          "body": "لم يتم خصم أي مبلغ منك. حاول مرة أخرى أو استخدم طريقة دفع مختلفة."
         },
         "contact_information": {
           "title": "معلومات الاتصال غير صالحة",
           "header": "لتحديث معلوماتك، {{emailLink}}.",
           "email_link": "تواصل معنا"
+        },
+        "delivery_address_validation_errors_banner": {
+          "contact_us": "تواصل معنا",
+          "use_different_address": "استخدم عنوان شحن مختلفًا"
+        },
+        "payment_method_not_available_with_payment_terms": "لم تعد طريقة الدفع التي اخترتها متاحة لأن الدفع لهذا الطلب أصبح وفق شروط {{paymentTerms}}",
+        "payment_method_not_available_with_fulfillment_terms": "لم تعد طريقة الدفع التي اخترتها متاحة لأن الدفع مقابل هذا الطلب أصبح مستحقًا عند التسليم",
+        "payment_method_not_available_with_fixed_terms": "لم تعد طريقة الدفع التي اخترتها متاحة لأن موعد دفع هذا الطلب لاحقًا.",
+        "payment_method_not_available_with_review_requirement": "لم تعد طريقة الدفع التي اخترتها متاحة، لأن الدفع سيكون مستحقًا بمجرد تأكيد طلبك.",
+        "validation_errors_banner": {
+          "heading": {
+            "one": "يوجد {{count}} خطأ:",
+            "other": "هناك {{count}} من الأخطاء:"
+          },
+          "section_label": {
+            "contact": "تواصل"
+          },
+          "errors_in_section": {
+            "other": "{{count}} أخطاء في {{section}}"
+          }
         }
       },
       "marketplaces": {
         "legal_notice": {
           "legal_text": "مراجعة",
-          "link_label": "{{partnerDisplayName}} الشروط والأحكام"
+          "link_label": "شروط وأحكام {{partnerDisplayName}}"
         }
       },
       "note": {
@@ -1536,69 +1566,69 @@
       },
       "memberships": {
         "delivery_promise_unfulfillable": "العنوان غير مدعوم للعضوية الحالية.",
-        "items_split_across_locations_unsupported": "خدمة التوصيل برايم غير متاحة لطلبك. تم تحديث خيارات الشحن الخاصة بك."
+        "items_split_across_locations_unsupported": "خدمة التوصيل برايم غير متاحة لطلبك. تم تحديث خيارات الشحن."
       },
       "order_summary": {
         "discount_code_applied": "تم تطبيق رمز الخصم",
         "discount_code_applied_with_code": "تم تطبيق رمز الخصم %{code}",
         "discount_code_removed": "تمت إزالة رمز الخصم %{code}",
         "discount_code_replaced": "تمت إزالة رمز الخصم %{old_code} وتطبيق %{code}",
-        "discount_code_replaced_multiple": "تمت إزالة رموز الخصم المتعددة وتطبيق %{code}",
-        "discount_code_allocations_mismatch": "تغيّر رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> الخاص بك. راجع سلة التسوق وحاول مرة أخرى.",
+        "discount_code_replaced_multiple": "أُزيلت رموز الخصم المتعددة وتم تطبيق %{code}",
+        "discount_code_allocations_mismatch": "تم تغيير رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> الخاص بك. راجع سلة التسوق وحاول مرة أخرى.",
         "applied_free_shipping_discount_label": "تم التطبيق",
-        "apply_discount_button_label": "تطبيق",
-        "applied_discount_message": "خصم %{amount} من السعر الإجمالي للطلب",
+        "apply_discount_button_label": "طبّق",
+        "applied_discount_message": "خصم %{amount} من إجمالي سعر الطلب",
         "discount_has_been_applied": "تم تطبيق الخصم",
-        "automatic_discount_tooltip": "لا يمكن إزالة الخصومات المُطبَّقة تلقائيًا",
+        "automatic_discount_tooltip": "لا يمكن إزالة الخصومات المطبقة تلقائيًا",
         "discount_already_applied": "تم تطبيق خصم على هذا الطلب. لا يمكنك إضافة خصم آخر.",
-        "cart_does_not_meet_discount_requirements_notice": "رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> غير صالح للعناصر الموجودة في سلة التسوق لديك",
-        "customer_does_not_meet_discount_requirements_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong> رمز الخصم غير متاح لك في الوقت الحالي",
-        "customer_already_used_once_per_customer_discount_notice": "تم استخدام رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> من قبل",
+        "cart_does_not_meet_discount_requirements_notice": "رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> غير صالح للمنتجات في سلة التسوق الخاصة بك.",
+        "customer_does_not_meet_discount_requirements_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong> رمز الخصم غير متاح لك حاليًا",
+        "customer_already_used_once_per_customer_discount_notice": "تم استخدام رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> بالفعل",
         "calculating_shipping": "جارٍ الحساب…",
         "calculating": "جارٍ الحساب…",
         "discount_code_aria_text": "رمز الخصم",
         "deposit_label": "إيداع",
-        "discount_and_gift_card_savings_notice": "بعد خصم بقيمة %{discount_amount} وبطاقات هدايا بقيمة %{gift_card_amount}",
+        "discount_and_gift_card_savings_notice": "بعد خصم %{discount_amount} وبطاقات هدايا بقيمة %{gift_card_amount}",
         "cost_table_title": "ملخص التكلفة",
         "cost_table_item_column_header": "عنصر",
         "cost_table_value_column_header": "القيمة",
         "description_label": "الوصف",
         "collapse_order_summary_short": "إخفاء",
-        "compare_at_sale": "التخفيض (%{sale_amount})",
-        "confirmation_number_label": "التأكيد رقم %{confirmation_number}",
+        "compare_at_sale": "تخفيض (%{sale_amount})",
+        "confirmation_number_label": "تأكيد رقم %{confirmation_number}",
         "amount_off_shipping": "خصم %{amount} على الشحن",
         "deferred_payment_info": {
-          "title": "يستحق دفع %{amount_due} في %{due_at}",
-          "description_html": "للاستفسارات حول طلبك، %{contact_us}.",
+          "title": "يستحق سداد %{amount_due} في %{due_at}",
+          "description_html": "للاستفسار عن طلبك، %{contact_us}.",
           "paid_today": "إجمالي المبلغ المدفوع اليوم",
-          "paid_today_next": "تم الدفع اليوم",
-          "due_on_fulfillment_title": "يستحق سداد %{amount_due} عند التنفيذ",
+          "paid_today_next": "دُفع اليوم",
+          "due_on_fulfillment_title": "يستحق سداد %{amount_due} عند إتمام الطلب.",
           "due_on_receipt_title": "يستحق سداد %{amount_due} عند الاستلام"
         },
         "deferred_balance_info": {
-          "title": "الرصيد المستحق البالغ {{amount_due}} مستحق في {{due_at}}",
-          "due_on_fulfillment_title": "الرصيد المتبقي وقدره {{amount_due}} مستحق عند التنفيذ"
+          "title": "يستحق سداد رصيد {{amount_due}} في {{due_at}}",
+          "due_on_fulfillment_title": "يستحق سداد الرصيد البالغ {{amount_due}} عند إتمام الطلب"
         },
         "discount_code_application_failed": "<strong style=\"text-transform:uppercase\">%{code}</strong> لا يعمل في الوقت الحالي. تواصل معنا للحصول على المساعدة.",
-        "deferred_total_due_date_label": "الإجمالي المستحق {{date}}",
+        "deferred_total_due_date_label": "الإجمالي المستحق في {{date}}",
         "deferred_total_due_date_label_next": "مستحق في %{date}",
         "custom_discount": "خصم مخصص",
         "collapse_component_information": {
           "one": "إخفاء %{count} عنصر",
-          "other": "إخفاء %{count} من العناصر"
+          "other": "أخفِ %{count} عناصر"
         },
         "discount_discovery": {
-          "add_code": "أضف الخصم",
-          "back_to_finalize_order": "العودة إلى إتمام الطلب",
+          "add_code": "أضف خصمًا",
+          "back_to_finalize_order": "العودة لإتمام الطلب",
           "merchandise_quantity_label": {
             "one": "%{count} عنصر",
-            "other": "%{count} عنصر"
+            "other": "%{count} عناصر"
           }
         },
-        "alternative_payment_currency_total": "تم الخصم بقيمة %{amount_due}",
-        "alternative_payment_currency_chinese_yuan": "أكّد إجمالي اليوان الصيني النهائي في تطبيق %{wallet}.",
+        "alternative_payment_currency_total": "تم تحصيل %{amount_due}",
+        "alternative_payment_currency_chinese_yuan": "أكّد إجمالي المبلغ النهائي باليوان الصيني في تطبيق %{wallet}.",
         "alternative_payment_currency_total_disclosure": "يعالج %{shop_name} المدفوعات بعملة %{shop_currency} (%{amount_due}).",
-        "discount_applies_to_subscription_items_only": "يسري هذا الخصم على عناصر الاشتراك فقط",
+        "discount_applies_to_subscription_items_only": "يسري هذا الخصم على منتجات الاشتراك فقط.",
         "group_title_label": "جزء من \"%{group_title}\"",
         "for_add_on": "لـ: %{group_title}",
         "from_shop_heading": "من %{shop_name}",
@@ -1607,7 +1637,7 @@
         "discount_title": "خصم",
         "discount_title_stacking": {
           "one": "خصم",
-          "other": "الخصومات"
+          "other": "خصومات"
         },
         "discount_order_stacking": {
           "one": "خصم الطلب",
@@ -1618,57 +1648,57 @@
         "discount_placeholder": "رمز الخصم",
         "gift_card_applied": "تم تطبيق بطاقة الهدايا",
         "enter_shipping_address": "أدخل عنوان الشحن",
-        "gift_card_title": "بطاقة هدايا",
-        "gift_card_label": "بطاقة هدايا",
-        "gift_card_placeholder": "بطاقة هدايا",
+        "gift_card_title": "بطاقة هدية",
+        "gift_card_label": "بطاقة هدية",
+        "gift_card_placeholder": "بطاقة هدية",
         "gift_card_and_discount_title": "رمز خصم أو بطاقة هدايا",
         "gift_card_and_discount_label": "رمز خصم أو بطاقة هدايا",
         "gift_card_and_discount_placeholder": "رمز خصم أو بطاقة هدايا",
-        "gift_cards_apply_to_local_shop": "بطاقات الهدايا تنطبق فقط على المنتجات من %{shop_name}",
+        "gift_cards_apply_to_local_shop": "تنطبق بطاقات الهدايا على المنتجات من %{shop_name} فقط",
         "free_shipping_discount_label": "شحن مجاني",
         "discount_has_been_removed": "تمت إزالة الخصم",
-        "gift_card_has_been_applied": "تم تطبيق بطاقة الهدايا",
+        "gift_card_has_been_applied": "تم تطبيق بطاقة الهدية",
         "gift_card_has_been_removed": "تمت إزالة بطاقة الهدايا",
-        "gift_card_subscriptions_notice": "ستنطبق بطاقات الهدايا على دفعتك الأولى فقط",
+        "gift_card_subscriptions_notice": "ستُطبَّق بطاقات الهدايا على دفعتك الأولى فقط",
         "discount_requires_customer_notice": "أدخل معلومات الشحن لتطبيق رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong>",
-        "eligible_customer_missing_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong> يتطلب رمز الخصم هذا عميلًا مؤهلًا",
+        "eligible_customer_missing_notice": "يتطلب رمز الخصم <strong style=\"text-transform:uppercase\">%{code}</strong> أن يكون العميل مؤهلاً.",
         "estimated_taxes_label": "الضرائب المقدّرة",
         "estimated_taxes_label_short": "مُقدَّر",
         "information_estimated_taxes_label": "الضرائب (تقديرية)",
-        "estimated_taxes_finalization_tooltip_content": "سيتم تأكيد الضريبة والإجمالي النهائيين عبر البريد الإلكتروني أو رسالة نصية بعد تقديم طلبك.",
-        "estimated_taxes_finalization_tooltip_content_short": "تم احتساب الضريبة نهائيًا بعد الدفع",
-        "free_total_label": "مجانًا",
-        "free_shipping_total_label": "مجانًا",
-        "duties_included_label": "الإجمالي شامل الضرائب والرسوم الجمركية. لا توجد رسوم إضافية عند التوصيل.",
-        "discount_savings_notice": "بعد خصم بقيمة %{discount_amount}",
+        "estimated_taxes_finalization_tooltip_content": "سيتم تأكيد الضريبة النهائية والإجمالي عبر البريد الإلكتروني أو الرسائل النصية بعد تقديم طلبك.",
+        "estimated_taxes_finalization_tooltip_content_short": "تُحتسب الضريبة نهائيًا بعد الدفع",
+        "free_total_label": "مجاني",
+        "free_shipping_total_label": "مجاني",
+        "duties_included_label": "الإجمالي يشمل الضرائب والرسوم الجمركية. لا توجد رسوم إضافية عند التسليم.",
+        "discount_savings_notice": "بعد خصومات بقيمة %{discount_amount}",
         "gift_card_savings_notice": "بعد %{gift_card_amount} من بطاقات الهدايا",
         "expand_order_summary_short": "عرض",
         "gift_card_ending": "بطاقة هدايا تنتهي بـ %{last_characters}",
         "estimated_tax_label": "الضريبة المقدّرة",
-        "higher_value_discount_applied": "تعذّر استخدام <strong style=\"text-transform:uppercase\">%{code}</strong> مع الخصومات الحالية.",
-        "due_on_fulfillment": "مستحق عند التنفيذ",
-        "duties_label": "الرسوم الجمركية",
+        "higher_value_discount_applied": "<strong style=\"text-transform:uppercase\">%{code}</strong> لم يكن من الممكن استخدامه مع الخصومات الحالية لديك.",
+        "due_on_fulfillment": "مستحق عند تنفيذ الطلب",
+        "duties_label": "الواجبات",
         "duties_and_taxes_label": "الرسوم والضرائب",
-        "error_duties_tooltip": "يتم شحن هذا الطلب من دولة أخرى، لذا قد تُفرض رسوم جمركية وضرائب عند التسليم.",
+        "error_duties_tooltip": "يتم شحن هذا الطلب من بلد آخر، لذا قد تُفرض رسوم جمركية وضرائب عند التسليم.",
         "full_price": "السعر الكامل: %{price}",
         "expand_component_information": {
-          "one": "عرض %{count} عنصر",
-          "other": "عرض %{count} من العناصر"
+          "one": "اعرض %{count} عنصر",
+          "other": "اعرض %{count} عنصرًا"
         },
         "number_items": {
           "one": "%{count} عنصر",
-          "other": "%{count} عنصر"
+          "other": "%{count} عناصر"
         },
         "more_items_modal": {
-          "search_item": "بحث",
+          "search_item": "ابحث",
           "clear_search": "مسح البحث",
-          "empty_results": "لم يتم العثور على نتائج لـ \"%{searchText}\". تحقّق من الإملاء أو استخدم كلمة أو عبارة مختلفة.",
+          "empty_results": "لم يتم العثور على نتائج لـ \"%{searchText}\". تحقّق من الإملاء أو جرّب كلمة أو عبارة أخرى.",
           "number_items_shown": "%{shownNumber} من أصل %{totalNumber} عنصرًا"
         },
         "order_name_label": "اطلب %{name}",
-        "order_discounts_apply_to_local_shop": "خصومات الطلبات تنطبق فقط على العناصر من %{shop_name}",
+        "order_discounts_apply_to_local_shop": "تُطبَّق خصومات الطلبات على المنتجات من %{shop_name} فقط.",
         "pickup_label": "الاستلام من المتجر",
-        "no_pickup_location": "لا توجد مواقع متاحة للاستلام.",
+        "no_pickup_location": "لا توجد مواقع استلام متاحة.",
         "pickup_unavailable_banner_title": {
           "one": "لا توجد متاجر متاحة لمنتجك",
           "other": "لا توجد متاجر متاحة تحتوي على منتجاتك"
@@ -1686,7 +1716,7 @@
         "price_after_discount_aria_text": "السعر بعد الخصم",
         "partial_total_label": "الإجمالي",
         "paid_label": "مدفوع",
-        "payment_due_label": "الدفعة مستحقة",
+        "payment_due_label": "موعد استحقاق الدفع",
         "price_label": "السعر",
         "price_per_item": {
           "accessibility_label": "%{price} لكل قطعة",
@@ -1699,29 +1729,29 @@
         "multiple_shipping_lines_label": "إجمالي الشحن",
         "percent_off_shipping": "خصم %{percent}% على الشحن",
         "payment_terms_totals": {
-          "due_today": "إجمالي المبلغ المستحق اليوم",
+          "due_today": "الإجمالي المستحق اليوم",
           "due_today_next": "مستحق اليوم",
           "due_later": "الإجمالي المستحق %{due_at}",
-          "due_on_fulfillment": "إجمالي المبلغ المستحق عند التنفيذ",
-          "due_on_fulfillment_next": "مستحق عند التنفيذ",
-          "due_on_receipt": "إجمالي المبلغ المستحق عند الاستلام",
+          "due_on_fulfillment": "الإجمالي المستحق عند التنفيذ",
+          "due_on_fulfillment_next": "مستحق عند تنفيذ الطلب",
+          "due_on_receipt": "الإجمالي المستحق عند الاستلام",
           "due_later_checkout_to_draft": "إجمالي المبلغ المستحق لاحقًا",
           "total_paid": "إجمالي المبلغ المدفوع"
         },
-        "maximum_discount_code_limit_reached": "لقد وصلت إلى الحد الأقصى لعدد رموز الخصم. أزل رمزًا موجودًا لاستخدام <strong style=\"text-transform:uppercase\">%{code}</strong>.",
+        "maximum_discount_code_limit_reached": "لقد وصلت إلى الحد الأقصى لعدد رموز الخصم. أزل رمزًا حاليًا لاستخدام <strong style=\"text-transform:uppercase\">%{code}</strong>.",
         "may_be_charged_on_delivery": "قد تُفرض رسوم عند التسليم",
         "lpm": {
           "wechat_pay": {
-            "checkout_disclosure": "أكد الإجمالي النهائي باليوان الصيني في تطبيق WeChat",
-            "checkout_disclosure_with_alternative_payment_currency": "سيعالج %{shop_name} هذه الدفعة بقيمة %{amount_due} %{processing_currency}، والتي يحوّلها WeChat إلى اليوان الصيني (CNY)",
-            "checkout_disclosure_charged_in_cny": "ستعالج %{shop_name} هذه الدفعة بمبلغ %{amount_due} %{processing_currency}",
-            "post_purchase_disclosure": "عرض الإجمالي باليوان الصيني في WeChat"
+            "checkout_disclosure": "أكّد إجمالي المبلغ النهائي باليوان الصيني في تطبيق WeChat",
+            "checkout_disclosure_with_alternative_payment_currency": "سيُعالج %{shop_name} هذه الدفعة بقيمة %{amount_due} %{processing_currency}، وسيحوّلها WeChat إلى اليوان الصيني (CNY).",
+            "checkout_disclosure_charged_in_cny": "سيعالج %{shop_name} هذه الدفعة بمبلغ %{amount_due} %{processing_currency}",
+            "post_purchase_disclosure": "اعرض الإجمالي باليوان الصيني في WeChat"
           },
           "alipay": {
-            "checkout_disclosure": "أكّد إجمالي اليوان الصيني النهائي في تطبيق Alipay",
-            "checkout_disclosure_with_alternative_payment_currency": "سيعالج %{shop_name} هذه الدفعة بقيمة %{amount_due} %{processing_currency}، والتي سيحوّلها Alipay إلى اليوان الصيني (CNY)",
-            "checkout_disclosure_charged_in_cny": "ستعالج %{shop_name} هذه الدفعة بمبلغ %{amount_due} %{processing_currency}",
-            "post_purchase_disclosure": "عرض الإجمالي باليوان الصيني في Alipay"
+            "checkout_disclosure": "أكّد إجمالي المبلغ النهائي باليوان الصيني في تطبيق Alipay",
+            "checkout_disclosure_with_alternative_payment_currency": "سيعالج %{shop_name} هذه الدفعة بمبلغ %{amount_due} %{processing_currency}، وسيحوّلها Alipay إلى اليوان الصيني (CNY)",
+            "checkout_disclosure_charged_in_cny": "سيعالج %{shop_name} هذه الدفعة بمبلغ %{amount_due} %{processing_currency}",
+            "post_purchase_disclosure": "اعرض الإجمالي باليوان الصيني في Alipay"
           }
         },
         "pay_merchant_label": "ادفع إلى %{merchant_name}",
@@ -1790,7 +1820,12 @@
           "other": "عرض جميع العناصر البالغ عددها %{count}"
         },
         "vat_label_html": "شاملًا %{amount} من الضرائب",
-        "updated_shipping_method": "تم تحديث طريقة الشحن: %{shipping_method}"
+        "updated_shipping_method": "تم تحديث طريقة الشحن: %{shipping_method}",
+        "add_discount_or_gift_card": "أضف رمز خصم أو بطاقة هدايا",
+        "final_sale": "تخفيضات نهائية",
+        "item_discounts_label": "خصومات على المنتجات",
+        "discount_code_client_error": "حدثت مشكلة أثناء تطبيق %{code}. حاول مرة أخرى.",
+        "duty_label": "واجب"
       },
       "payment": {
         "amazon_payments_label": "Amazon Pay",
@@ -3528,6 +3563,41 @@
         "ineligible": "هذا الطلب غير مؤهل للدفع باستخدام حساب HSA/FSA.",
         "processing_error": "حدثت مشكلة أثناء معالجة طلبك باستخدام HSA/FSA. حاول مرة أخرى أو أتمم عملية الشراء بدون HSA/FSA.",
         "unsupported_checkout": "لا يتوفر استخدام HSA/FSA لهذا الطلب."
+      },
+      "order_payment_collection": {
+        "custom_line_item_description": "المبلغ المستحق للطلب %{order_name}",
+        "changes_summary": {
+          "return_line_item_removed": "تمت إزالة %{count} من الإرجاع"
+        },
+        "additional_payment_requested": "يلزم سداد %{total_outstanding}",
+        "order_review_and_pay": "تم تحديث طلبك. راجعه وادفع لتأكيده.",
+        "pay_now": "ادفع الآن"
+      },
+      "open_graph_meta_tag": {
+        "title_with_products": {
+          "one": "اشترِ %{product_name} وعنصرًا آخر من أصل %{count} العناصر",
+          "other": "اشترِ %{product_name} و%{count} من المنتجات الأخرى"
+        }
+      },
+      "order_errors": {
+        "network_failure": "تعذّر إرسال طلبك بسبب خطأ في الشبكة. تحقّق من اتصالك وحاول مرة أخرى.",
+        "inventory_reservation_failure": "بعض العناصر لم تعد متوفرة."
+      },
+      "online_store_chat": {
+        "title": "هل لديك أسئلة؟ تحدث معنا"
+      },
+      "offsite_payment_failed": {
+        "title": "فشلت عملية الدفع خارج الموقع",
+        "payment_not_processed_title": "فشل الدفع",
+        "payment_not_processed_text": "حاول مسح رمز QR مرة أخرى. إذا لم ينجح ذلك، فأخبر موظفينا وجرّب طريقة دفع أخرى.",
+        "payment_link_expired_text": "حاول مسح رمز QR مرة أخرى."
+      },
+      "one": {
+        "errors": {
+          "merchandise": {
+            "subtotal_limit_reached": "تم الوصول إلى الحد الأقصى لقيمة عناصر السطر."
+          }
+        }
       }
     },
     "attributes": {
