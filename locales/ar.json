@@ -3737,7 +3737,10 @@
       "wallets": {
         "connect_shipping_methods": "{{method1}} و{{method2}}",
         "deceleration": {
-          "one_more_step": "خطوة أخرى..."
+          "one_more_step": "خطوة واحدة أخرى...",
+          "one_more_step_to_complete_order": "خطوة واحدة أخرى لإتمام طلبك",
+          "split_delivery_notice": "يحتوي طلبك على منتجات للشحن والاستلام. راجع تفاصيل التسليم، ثم أكمل طلبك.",
+          "pickup_only_notice": "راجع موقع الاستلام، ثم أتمم طلبك."
         },
         "call_to_action": "ادفع باستخدام {{walletName}}",
         "errors": {
@@ -3745,36 +3748,37 @@
           "detour": {
             "stock_problems": "بعض العناصر لم تعد متاحة. أغلق {{walletName}} وحاول مرة أخرى.",
             "price_change": "تغيّرت أسعار بعض العناصر. أغلق {{walletName}} لمراجعة طلبك وحاول مرة أخرى.",
-            "queue": "تم وضعك في قائمة انتظار لإتمام عملية الدفع. أغلق {{walletName}} للمتابعة.",
-            "currency_change": "لا يمكنك استخدام عنوان مختلف مع {{walletName}}. استخدم العنوان الأصلي، أو جرّب طريقة دفع أخرى."
+            "queue": "تم وضعك في قائمة انتظار لإتمام عملية الشراء. أغلق {{walletName}} للمتابعة.",
+            "currency_change": "لا يمكنك استخدام عنوان مختلف مع {{walletName}}. استخدم العنوان الأصلي أو جرّب طريقة دفع مختلفة.",
+            "currency_change_with_country": "لا يمكن استخدام {{walletName}} بسبب تغيير العملة. استخدم عنوانًا في {{countryName}} أو جرّب طريقة دفع أخرى."
           },
           "formatting": {
             "name_contains_emojis": "احذف الرموز التعبيرية من اسمك",
-            "postal_code_contains_emoji": "احذف الرموز التعبيرية من رمزك البريدي",
-            "first_name_too_long": "الاسم الأول يحتوي على عدد كبير جدًا من الأحرف",
-            "last_name_too_long": "اسم العائلة يحتوي على عدد كبير جدًا من الأحرف",
+            "postal_code_contains_emoji": "احذف الرموز التعبيرية من الرمز البريدي الخاص بك",
+            "first_name_too_long": "يحتوي الاسم الأول على عدد كبير جدًا من الأحرف",
+            "last_name_too_long": "يحتوي اسم العائلة على أحرف كثيرة جدًا",
             "address_too_long": "سطر العنوان طويل جدًا"
           },
           "unavailable": {
             "title": "{{walletName}} غير متاح",
-            "description": "{{walletName}} لم يكن متاحًا. استخدم طريقة دفع مختلفة أو حاول مرة أخرى لاحقًا.",
-            "instructions": "حدثت مشكلة في {{walletName}}. عُد إلى المتجر للمحاولة مرة أخرى أو أتمم عملية الدفع بطريقة مختلفة.",
-            "unavailable_for_country": "{{walletName}} غير متاح في {{countryName}}. اختر طريقة دفع مختلفة لإتمام عملية الشراء"
+            "description": "لم يكن {{walletName}} متاحًا. استخدم طريقة دفع أخرى أو حاول مرة أخرى لاحقًا.",
+            "instructions": "حدثت مشكلة في {{walletName}}. عُد إلى المتجر للمحاولة مجددًا أو أتمم عملية الشراء بطريقة أخرى.",
+            "unavailable_for_country": "{{walletName}} غير متاح في {{countryName}}. اختر طريقة دفع أخرى لإتمام عملية الشراء."
           },
           "unavailable_terminal": {
             "instructions": "{{walletName}} غير متاح حاليًا لطلبك. لمتابعة عملية الشراء، اختر طريقة دفع أخرى."
           },
           "subscription_review_required": "يتضمن طلبك اشتراكًا. يجب عليك مراجعة الشروط أدناه قبل إتمام طلبك.",
           "generic": "حدثت مشكلة في {{walletName}}. حاول مرة أخرى أو استخدم طريقة دفع مختلفة.",
-          "terminal": "حدثت مشكلة في {{walletName}}. استخدم طريقة دفع مختلفة.",
+          "terminal": "حدثت مشكلة في {{walletName}}. استخدم طريقة دفع أخرى.",
           "unsupported": {
-            "address": "لا يمكن للتاجر التوصيل إلى هذا العنوان",
-            "wallet_is_unavailable": "لا يمكن استخدام {{walletName}} مع هذا العنوان. حدّد عنوانًا مختلفًا أو أغلق {{walletName}} لإكمال عملية الشراء",
+            "address": "لا يستطيع التاجر التوصيل إلى هذا العنوان",
+            "wallet_is_unavailable": "لا يمكن استخدام {{walletName}} مع هذا العنوان. اختر عنوانًا مختلفًا أو أغلق {{walletName}} لإتمام عملية الشراء.",
             "postal_code": "هذا الموقع غير مدعوم"
           },
           "outdated": {
-            "shipping_method": "لقد تغيّرت خيارات الشحن لطلبك. راجع اختيارك.",
-            "payment_terms": "تغيّرت شروط الدفع. راجع طلبك"
+            "shipping_method": "تغيرت خيارات الشحن لطلبك. راجع اختيارك.",
+            "payment_terms": "لقد تغيرت شروط الدفع. راجع طلبك"
           },
           "invalid": {
             "shipping_address": "أدخل عنوان شحن صالحًا",
@@ -3782,56 +3786,59 @@
             "shipping_option": "اختر خيار شحن صالحًا",
             "email": "أدخل بريدًا إلكترونيًا صالحًا",
             "zone": "أدخل ولاية / مقاطعة صالحة",
-            "billing_zone": "أدخل الولاية / المقاطعة الصحيحة لعنوان الفوترة",
+            "billing_zone": "أدخل ولاية / مقاطعة صالحة لعنوان الفوترة",
             "emirate": "أدخل إمارة صالحة",
             "postal_code": "أدخل رمزًا بريديًا صالحًا",
             "phone": "أدخل رقم هاتف صالحًا",
             "billing_phone": "أدخل رقم هاتف صالحًا لعنوان الفوترة",
-            "reduction_code": "أدخل رمز خصم أو بطاقة هدايا صالحة",
+            "reduction_code": "أدخل رمز خصم أو بطاقة هدايا صالحًا",
             "billing_must_match_shipping": "يجب أن يطابق عنوان الشحن",
-            "billing_zip": "أدخل الرمز البريدي الصالح لعنوان الفوترة"
+            "billing_zip": "أدخل رمزًا بريديًا صالحًا لعنوان الفوترة"
           },
           "missing": {
             "first_name": "أدخل الاسم الأول",
-            "billing_first_name": "أدخل الاسم الأول في عنوان الفوترة",
+            "billing_first_name": "أدخل الاسم الأول لعنوان الفوترة",
             "last_name": "أدخل اسم العائلة",
             "address1": "أدخل عنوانًا",
             "billing_address1": "أدخل عنوان الفوترة",
-            "address2": "أدخل رقم الشقة أو الجناح، إلخ.",
-            "billing_address2": "أدخل الشقة أو الجناح أو ما شابه ذلك ضمن عنوان الفوترة.",
+            "address2": "أدخل شقة أو جناحًا أو ما شابه ذلك.",
+            "billing_address2": "أدخل الشقة أو الجناح أو غير ذلك في عنوان الفوترة",
             "city": "أدخل مدينة",
             "billing_city": "أدخل مدينة عنوان الفوترة",
             "province": "اختر ولاية / مقاطعة",
             "billing_province": "اختر الولاية / المقاطعة لعنوان الفوترة",
-            "country": "اختر دولة/منطقة",
+            "country": "اختر بلدًا/منطقة",
             "zip": "أدخل الرمز البريدي",
-            "billing_zip": "أدخل الرمز البريدي لعنوان الفوترة",
+            "billing_zip": "أدخل الرمز البريدي لعنوان الفواتير",
             "phone": "أدخل رقم هاتف",
             "contact_info": "أدخل معلومات الاتصال"
           },
-          "select_different_shipping_address_to_resolve_errors": "عنوان الشحن الذي أدخلته غير صالح. حدّد عنوانًا مختلفًا أو استخدم عنوانًا جديدًا.",
-          "processing_error_checkout_as_guest": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو {{checkout_as_guest_link}}."
+          "select_different_shipping_address_to_resolve_errors": "عنوان الشحن غير صالح. اختر عنوانًا مختلفًا أو استخدم عنوانًا جديدًا.",
+          "processing_error_checkout_as_guest": "حدثت مشكلة أثناء معالجة دفعتك. حاول مرة أخرى أو {{checkout_as_guest_link}}.",
+          "sdk_load_failure": "حدثت مشكلة أثناء تحميل {{walletName}}. {{refresh_link}} للمحاولة مرة أخرى، أو استخدم طريقة دفع أخرى.",
+          "refresh_link": "حدّث"
         },
         "redirect_hint": "سيُطلب منك تسجيل الدخول باستخدام {{walletName}}.",
         "logged_in": "متصل بـ {{email}}",
         "payment_in_progress_title": "جارٍ الدفع",
-        "payment_in_progress_body": "تجري معالجة دفعتك. سيكتمل طلبك قريبًا.",
-        "place_order": "إتمام الطلب",
-        "recovery_notice": "هناك مشكلة في تفاصيل طلبك. حدّث معلوماتك لإتمام الدفع.",
+        "payment_in_progress_body": "جارٍ معالجة دفعتك. سيكتمل طلبك قريبًا.",
+        "place_order": "أجرِ الطلب",
+        "recovery_notice": "توجد مشكلة في تفاصيل طلبك. حدّث معلوماتك لإتمام الدفع.",
         "return_to_store": "العودة إلى المتجر",
-        "return_to_checkout": "العودة إلى الدفع",
+        "return_to_checkout": "العودة إلى إتمام الشراء",
         "shipping_line_label": "الشحن",
-        "redirection_notice": "ستتم إعادة توجيهك إلى {{walletName}} لإكمال عملية الشراء",
+        "redirection_notice": "ستتم إعادة توجيهك إلى {{walletName}} لإتمام عملية الشراء.",
         "scrim": {
-          "continue_purchase_in_window": "تابع عملية الشراء في نافذة {{walletName}}",
+          "continue_purchase_in_window": "أكمل عملية الشراء في نافذة {{walletName}}",
           "and_return_to_checkout": "والعودة إلى إتمام الشراء",
           "cancel": "إلغاء"
-        }
+        },
+        "continue_with": "متابعة باستخدام {{walletName}}"
       },
       "units": {
-        "milligram": "ملغ",
+        "milligram": "ملغم",
         "kilogram": "كغ",
-        "milliliter": "مل",
+        "milliliter": "ملليلتر",
         "centiliter": "مئوية",
         "liter": "L",
         "cubic_meter": "م³",
@@ -3841,12 +3848,12 @@
         "ounce": "أونصة",
         "pound": "رطل",
         "fluid_ounce": "أونصة سائلة",
-        "pint": "البرتغالية",
-        "quart": "كيو تي",
-        "gallon": "جال",
+        "pint": "برتغالي",
+        "quart": "كوارتز",
+        "gallon": "غال",
         "inch": "في",
-        "foot": "قدم",
-        "yard": "ياردة",
+        "foot": "قدمان",
+        "yard": "yd",
         "square_foot": "قدم²",
         "item": "عنصر"
       },
@@ -4111,9 +4118,9 @@
       }
     },
     "checkpoint": {
-      "message": "حل اختبار CAPTCHA للمتابعة",
-      "error": "فشل التحقق من كابتشا",
-      "submit_button_text": "إرسال"
+      "message": "حل اختبار التحقق للمتابعة",
+      "error": "فشل التحقق من اختبار CAPTCHA",
+      "submit_button_text": "أرسل"
     },
     "notices": {
       "customer": {
