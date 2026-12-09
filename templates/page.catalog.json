@@ -123,24 +123,14 @@
             "label": "Baby Welcoming",
             "image_1": "shopify://shop_images/baby-welcoming_1.jpg",
             "image_2": "shopify://shop_images/baby-welcoming_2.jpg",
-            "image_3": "shopify://shop_images/baby-welcoming_3.jpg",
             "image_4": "shopify://shop_images/baby-welcoming_4.jpg",
             "image_5": "shopify://shop_images/baby-welcoming_5.jpg",
-            "image_6": "shopify://shop_images/baby-welcoming_6.jpg",
-            "image_7": "shopify://shop_images/baby-welcoming_7.jpg",
             "image_8": "shopify://shop_images/baby-welcoming_8.jpg",
             "image_9": "shopify://shop_images/baby-welcoming_9.jpg",
-            "image_10": "shopify://shop_images/baby-welcoming_10.jpg",
-            "image_11": "shopify://shop_images/baby-welcoming_11.jpg",
             "image_12": "shopify://shop_images/baby-welcoming_12.jpg",
-            "image_13": "shopify://shop_images/baby-welcoming_13.jpg",
-            "image_14": "shopify://shop_images/baby-welcoming_14.jpg",
             "image_15": "shopify://shop_images/baby-welcoming_15.jpg",
-            "image_16": "shopify://shop_images/baby-welcoming_16.jpg",
-            "image_17": "shopify://shop_images/baby-welcoming_17.jpg",
             "image_18": "shopify://shop_images/baby-welcoming_18.jpg",
-            "image_19": "shopify://shop_images/baby-welcoming_19.jpg",
-            "image_20": "shopify://shop_images/baby-welcoming_20.jpg"
+            "image_19": "shopify://shop_images/baby-welcoming_19.jpg"
           }
         },
         "gallery_category_xey84D": {
@@ -148,8 +138,7 @@
           "settings": {
             "label": "Back to School",
             "image_1": "shopify://shop_images/back-to-school_1.jpg",
-            "image_2": "shopify://shop_images/back-to-school_2.jpg",
-            "image_3": "shopify://shop_images/back-to-school_3.jpg"
+            "image_2": "shopify://shop_images/back-to-school_2.jpg"
           }
         },
         "gallery_category_kQ9TJC": {
@@ -250,8 +239,6 @@
             "image_14": "shopify://shop_images/boys-birthday_14.jpg",
             "image_15": "shopify://shop_images/boys-birthday_15.jpg",
             "image_16": "shopify://shop_images/boys-birthday_16.jpg",
-            "image_17": "shopify://shop_images/boys-birthday_17.jpg",
-            "image_18": "shopify://shop_images/boys-birthday_18.jpg",
             "image_19": "shopify://shop_images/boys-birthday_19.jpg",
             "image_20": "shopify://shop_images/boys-birthday_20.jpg"
           }
@@ -261,9 +248,7 @@
           "settings": {
             "label": "Bride-to-Be",
             "image_1": "shopify://shop_images/bride-to-be_1.jpg",
-            "image_2": "shopify://shop_images/bride-to-be_2.jpg",
-            "image_3": "shopify://shop_images/bride-to-be_3.jpg",
-            "image_4": "shopify://shop_images/bride-to-be_4.jpg"
+            "image_2": "shopify://shop_images/bride-to-be_2.jpg"
           }
         },
         "gallery_category_DVLBMq": {
@@ -297,23 +282,15 @@
           "settings": {
             "label": "Desert Camping",
             "image_1": "shopify://shop_images/desert-camping_1.jpg",
-            "image_2": "shopify://shop_images/desert-camping_2.jpg",
             "image_3": "shopify://shop_images/desert-camping_3.jpg",
-            "image_4": "shopify://shop_images/desert-camping_4.jpg",
             "image_5": "shopify://shop_images/desert-camping_5.jpg",
-            "image_6": "shopify://shop_images/desert-camping_6.jpg",
             "image_7": "shopify://shop_images/desert-camping_7.jpg",
-            "image_8": "shopify://shop_images/desert-camping_8.jpg",
             "image_9": "shopify://shop_images/desert-camping_9.jpg",
-            "image_10": "shopify://shop_images/desert-camping_10.jpg",
             "image_11": "shopify://shop_images/desert-camping_11.jpg",
             "image_12": "shopify://shop_images/desert-camping_12.jpg",
             "image_13": "shopify://shop_images/desert-camping_13.jpg",
             "image_14": "shopify://shop_images/desert-camping_14.jpg",
-            "image_15": "shopify://shop_images/desert-camping_15.jpg",
-            "image_16": "shopify://shop_images/desert-camping_16.jpg",
             "image_17": "shopify://shop_images/desert-camping_17.jpg",
-            "image_18": "shopify://shop_images/desert-camping_18.jpg",
             "image_19": "shopify://shop_images/desert-camping_19.jpg",
             "image_20": "shopify://shop_images/desert-camping_20.jpg"
           }
@@ -323,21 +300,15 @@
           "settings": {
             "label": "Eid",
             "image_1": "shopify://shop_images/eid_1.jpg",
-            "image_2": "shopify://shop_images/eid_2.jpg",
-            "image_3": "shopify://shop_images/eid_3.jpg",
             "image_4": "shopify://shop_images/eid_4.jpg",
             "image_5": "shopify://shop_images/eid_5.jpg",
-            "image_6": "shopify://shop_images/eid_6.jpg",
             "image_7": "shopify://shop_images/eid_7.jpg",
             "image_8": "shopify://shop_images/eid_8.jpg",
             "image_9": "shopify://shop_images/eid_9.jpg",
             "image_10": "shopify://shop_images/eid_10.jpg",
             "image_11": "shopify://shop_images/eid_11.jpg",
             "image_12": "shopify://shop_images/eid_12.jpg",
-            "image_13": "shopify://shop_images/eid_13.jpg",
             "image_14": "shopify://shop_images/eid_14.jpg",
-            "image_15": "shopify://shop_images/eid_15.jpg",
-            "image_16": "shopify://shop_images/eid_16.jpg",
             "image_17": "shopify://shop_images/eid_17.jpg",
             "image_18": "shopify://shop_images/eid_18.jpg",
             "image_19": "shopify://shop_images/eid_19.jpg",
@@ -351,22 +322,13 @@
             "image_1": "shopify://shop_images/eid-al-adha_1.jpg",
             "image_2": "shopify://shop_images/eid-al-adha_2.jpg",
             "image_3": "shopify://shop_images/eid-al-adha_3.jpg",
-            "image_4": "shopify://shop_images/eid-al-adha_4.jpg",
-            "image_5": "shopify://shop_images/eid-al-adha_5.jpg",
             "image_6": "shopify://shop_images/eid-al-adha_6.jpg",
-            "image_7": "shopify://shop_images/eid-al-adha_7.jpg",
-            "image_8": "shopify://shop_images/eid-al-adha_8.jpg",
             "image_9": "shopify://shop_images/eid-al-adha_9.jpg",
-            "image_10": "shopify://shop_images/eid-al-adha_10.jpg",
             "image_11": "shopify://shop_images/eid-al-adha_11.jpg",
             "image_12": "shopify://shop_images/eid-al-adha_12.jpg",
             "image_13": "shopify://shop_images/eid-al-adha_13.jpg",
-            "image_14": "shopify://shop_images/eid-al-adha_14.jpg",
             "image_15": "shopify://shop_images/eid-al-adha_15.jpg",
-            "image_16": "shopify://shop_images/eid-al-adha_16.jpg",
             "image_17": "shopify://shop_images/eid-al-adha_17.jpg",
-            "image_18": "shopify://shop_images/eid-al-adha_18.jpg",
-            "image_19": "shopify://shop_images/eid-al-adha_19.jpg",
             "image_20": "shopify://shop_images/eid-al-adha_20.jpg"
           }
         },
@@ -386,9 +348,6 @@
             "image_10": "shopify://shop_images/engagement_10.jpg",
             "image_11": "shopify://shop_images/engagement_11.jpg",
             "image_12": "shopify://shop_images/engagement_12.jpg",
-            "image_13": "shopify://shop_images/engagement_13.jpg",
-            "image_14": "shopify://shop_images/engagement_14.jpg",
-            "image_15": "shopify://shop_images/engagement_15.jpg",
             "image_16": "shopify://shop_images/engagement_16.jpg"
           }
         },
@@ -397,32 +356,21 @@
           "settings": {
             "label": "Engraving",
             "image_1": "shopify://shop_images/engraving_1.jpg",
-            "image_2": "shopify://shop_images/engraving_2.jpg",
-            "image_3": "shopify://shop_images/engraving_3.jpg",
-            "image_4": "shopify://shop_images/engraving_4.jpg",
             "image_5": "shopify://shop_images/engraving_5.jpg",
-            "image_6": "shopify://shop_images/engraving_6.jpg",
             "image_7": "shopify://shop_images/engraving_7.jpg",
-            "image_8": "shopify://shop_images/engraving_8.jpg",
-            "image_9": "shopify://shop_images/engraving_9.jpg",
             "image_10": "shopify://shop_images/engraving_10.jpg",
             "image_11": "shopify://shop_images/engraving_11.jpg",
             "image_12": "shopify://shop_images/engraving_12.jpg",
             "image_13": "shopify://shop_images/engraving_13.jpg",
             "image_14": "shopify://shop_images/engraving_14.jpg",
-            "image_15": "shopify://shop_images/engraving_15.jpg",
             "image_16": "shopify://shop_images/engraving_16.jpg",
-            "image_17": "shopify://shop_images/engraving_17.jpg",
-            "image_18": "shopify://shop_images/engraving_18.jpg",
-            "image_19": "shopify://shop_images/engraving_19.jpg",
-            "image_20": "shopify://shop_images/engraving_20.jpg"
+            "image_19": "shopify://shop_images/engraving_19.jpg"
           }
         },
         "gallery_category_JFJdPU": {
           "type": "gallery_category",
           "settings": {
             "label": "Games",
-            "image_1": "shopify://shop_images/games_1.jpg",
             "image_2": "shopify://shop_images/games_2.jpg",
             "image_3": "shopify://shop_images/games_3.jpg",
             "image_4": "shopify://shop_images/games_4.jpg",
@@ -445,11 +393,9 @@
             "image_6": "shopify://shop_images/gifts_6.jpg",
             "image_7": "shopify://shop_images/gifts_7.jpg",
             "image_8": "shopify://shop_images/gifts_8.jpg",
-            "image_9": "shopify://shop_images/gifts_9.jpg",
             "image_10": "shopify://shop_images/gifts_10.jpg",
             "image_11": "shopify://shop_images/gifts_11.jpg",
             "image_12": "shopify://shop_images/gifts_12.jpg",
-            "image_13": "shopify://shop_images/gifts_13.jpg",
             "image_14": "shopify://shop_images/gifts_14.jpg",
             "image_15": "shopify://shop_images/gifts_15.jpg",
             "image_16": "shopify://shop_images/gifts_16.jpg",
@@ -468,7 +414,6 @@
             "image_3": "shopify://shop_images/gifts-graduation_3.jpg",
             "image_4": "shopify://shop_images/gifts-graduation_4.jpg",
             "image_5": "shopify://shop_images/gifts-graduation_5.jpg",
-            "image_6": "shopify://shop_images/gifts-graduation_6.jpg",
             "image_7": "shopify://shop_images/gifts-graduation_7.jpg",
             "image_8": "shopify://shop_images/gifts-graduation_8.jpg",
             "image_9": "shopify://shop_images/gifts-graduation_9.jpg",
@@ -489,14 +434,10 @@
             "image_7": "shopify://shop_images/girls-birthday_7.jpg",
             "image_8": "shopify://shop_images/girls-birthday_8.jpg",
             "image_9": "shopify://shop_images/girls-birthday_9.jpg",
-            "image_10": "shopify://shop_images/girls-birthday_10.jpg",
             "image_11": "shopify://shop_images/girls-birthday_11.jpg",
-            "image_12": "shopify://shop_images/girls-birthday_12.jpg",
             "image_13": "shopify://shop_images/girls-birthday_13.jpg",
             "image_14": "shopify://shop_images/girls-birthday_14.jpg",
             "image_15": "shopify://shop_images/girls-birthday_15.jpg",
-            "image_16": "shopify://shop_images/girls-birthday_16.jpg",
-            "image_17": "shopify://shop_images/girls-birthday_17.jpg",
             "image_18": "shopify://shop_images/girls-birthday_18.jpg",
             "image_19": "shopify://shop_images/girls-birthday_19.jpg",
             "image_20": "shopify://shop_images/girls-birthday_20.jpg"
@@ -515,16 +456,9 @@
             "image_7": "shopify://shop_images/graduation_7.jpg",
             "image_8": "shopify://shop_images/graduation_8.jpg",
             "image_9": "shopify://shop_images/graduation_9.jpg",
-            "image_10": "shopify://shop_images/graduation_10.jpg",
             "image_11": "shopify://shop_images/graduation_11.jpg",
             "image_12": "shopify://shop_images/graduation_12.jpg",
-            "image_13": "shopify://shop_images/graduation_13.jpg",
-            "image_14": "shopify://shop_images/graduation_14.jpg",
             "image_15": "shopify://shop_images/graduation_15.jpg",
-            "image_16": "shopify://shop_images/graduation_16.jpg",
-            "image_17": "shopify://shop_images/graduation_17.jpg",
-            "image_18": "shopify://shop_images/graduation_18.jpg",
-            "image_19": "shopify://shop_images/graduation_19.jpg",
             "image_20": "shopify://shop_images/graduation_20.jpg"
           }
         },
@@ -533,33 +467,23 @@
           "settings": {
             "label": "Halloween",
             "image_1": "shopify://shop_images/halloween_1.jpg",
-            "image_2": "shopify://shop_images/halloween_2.jpg",
             "image_3": "shopify://shop_images/halloween_3.jpg",
             "image_4": "shopify://shop_images/halloween_4.jpg",
             "image_5": "shopify://shop_images/halloween_5.jpg",
             "image_6": "shopify://shop_images/halloween_6.jpg",
-            "image_7": "shopify://shop_images/halloween_7.jpg",
             "image_8": "shopify://shop_images/halloween_8.jpg",
-            "image_9": "shopify://shop_images/halloween_9.jpg",
             "image_10": "shopify://shop_images/halloween_10.jpg",
             "image_11": "shopify://shop_images/halloween_11.jpg",
-            "image_12": "shopify://shop_images/halloween_12.jpg",
-            "image_13": "shopify://shop_images/halloween_13.jpg",
             "image_14": "shopify://shop_images/halloween_14.jpg",
-            "image_15": "shopify://shop_images/halloween_15.jpg",
             "image_16": "shopify://shop_images/halloween_16.jpg",
             "image_17": "shopify://shop_images/halloween_17.jpg",
-            "image_18": "shopify://shop_images/halloween_18.jpg",
-            "image_19": "shopify://shop_images/halloween_19.jpg",
-            "image_20": "shopify://shop_images/halloween_20.jpg"
+            "image_18": "shopify://shop_images/halloween_18.jpg"
           }
         },
         "gallery_category_6MfqYe": {
           "type": "gallery_category",
           "settings": {
             "label": "New Year",
-            "image_1": "shopify://shop_images/new-year_1.jpg",
-            "image_2": "shopify://shop_images/new-year_2.jpg",
             "image_3": "shopify://shop_images/new-year_3.jpg",
             "image_4": "shopify://shop_images/new-year_4.jpg"
           }
@@ -570,16 +494,12 @@
             "label": "Party Bags",
             "image_1": "shopify://shop_images/party-bags_1.jpg",
             "image_2": "shopify://shop_images/party-bags_2.jpg",
-            "image_3": "shopify://shop_images/party-bags_3.jpg",
-            "image_4": "shopify://shop_images/party-bags_4.jpg",
             "image_5": "shopify://shop_images/party-bags_5.jpg",
-            "image_6": "shopify://shop_images/party-bags_6.jpg",
             "image_7": "shopify://shop_images/party-bags_7.jpg",
             "image_8": "shopify://shop_images/party-bags_8.jpg",
             "image_9": "shopify://shop_images/party-bags_9.jpg",
             "image_10": "shopify://shop_images/party-bags_10.jpg",
             "image_11": "shopify://shop_images/party-bags_11.jpg",
-            "image_12": "shopify://shop_images/party-bags_12.jpg",
             "image_13": "shopify://shop_images/party-bags_13.jpg",
             "image_14": "shopify://shop_images/party-bags_14.jpg",
             "image_15": "shopify://shop_images/party-bags_15.jpg",
@@ -605,10 +525,7 @@
             "label": "Ramadan",
             "image_1": "shopify://shop_images/ramadan_1.jpg",
             "image_2": "shopify://shop_images/ramadan_2.jpg",
-            "image_3": "shopify://shop_images/ramadan_3.jpg",
             "image_4": "shopify://shop_images/ramadan_4.jpg",
-            "image_5": "shopify://shop_images/ramadan_5.jpg",
-            "image_6": "shopify://shop_images/ramadan_6.jpg",
             "image_7": "shopify://shop_images/ramadan_7.jpg",
             "image_8": "shopify://shop_images/ramadan_8.jpg",
             "image_9": "shopify://shop_images/ramadan_9.jpg",
