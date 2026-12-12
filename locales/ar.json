@@ -9,7 +9,7 @@
  */
 {
   "accessibility": {
-    "account": "حساب",
+    "account": "الحساب",
     "active_filters": "عوامل التصفية النشطة:",
     "cart": "عربة التسوق",
     "cart_count": "إجمالي العناصر في سلة التسوق",
@@ -32,10 +32,10 @@
     "increase_quantity": "زيادة الكمية",
     "inventory_status": "حالة المخزون",
     "localization_region_and_language": "محدد المنطقة واللغة",
-    "menu": "قائمة меню",
+    "menu": "قائمة ",
     "header_navigation_label": "رئيسي",
     "nested_product": "{{ product_title }} لـ {{ parent_title }}",
-    "new_window": "يفتح في نافذة جديدة.",
+    "new_window": "افتح في نافذة جديدة.",
     "quantity": "الكمية",
     "pause_video": "أوقف الفيديو مؤقتًا",
     "play_model": "شغّل النموذج ثلاثي الأبعاد",
