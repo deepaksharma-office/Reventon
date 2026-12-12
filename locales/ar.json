@@ -4316,7 +4316,10 @@
       "mastercard": "ماستركارد",
       "americanexpress": "اميريكان اكسبرس",
       "dinersclub": "داينر كلوب",
-      "maestro": "مايسترو"
+      "maestro": "مايسترو",
+      "applepay": "ابل باي",
+      "googlepay": "جوجل باي",
+      "paypal": "بيبال"
     }
   }
 }
