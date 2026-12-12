@@ -4309,5 +4309,14 @@
     "managed_markets": {
       "buyer_consent": "بإتمام طلبك، فإنك توافق على الشراء من Global-e بصفتها التاجر المسجّل، وفقًا لـ %{termsAndConditionsLink} و%{privacyPolicyLink} الخاصتين بـ Global-e، ومشاركة معلوماتك مع %{shopName}."
     }
+  },
+  "customer_accounts": {
+    "payment_method_brands": {
+      "visa": "فيزا",
+      "mastercard": "ماستركارد",
+      "americanexpress": "اميريكان اكسبرس",
+      "dinersclub": "داينر كلوب",
+      "maestro": "مايسترو"
+    }
   }
 }
