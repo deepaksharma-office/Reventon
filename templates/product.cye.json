@@ -220,7 +220,17 @@
                 "iframe_title": "Easy Appointment Booking Calendar",
                 "initial_view": "month",
                 "location_filter": "",
-                "css_class_names": "servicify-event-calendar"
+                "css_class_names": "servicify-event-calendar",
+                "accent_color": "",
+                "use_mobile_height": false,
+                "mobile_height": 750,
+                "frame_radius": 0,
+                "show_frame_border": false,
+                "heading": "",
+                "heading_size": "medium",
+                "heading_alignment": "left",
+                "spacing_top": 0,
+                "spacing_bottom": 0
               }
             },
             "vo_product_options_block_rAmkb3": {
@@ -609,20 +619,6 @@
         "padding-block-end": 45
       }
     },
-    "hero_static_pgafxE": {
-      "type": "hero-static",
-      "name": "Hero Banner (Static)",
-      "settings": {
-        "media_type": "image",
-        "desktop_image": "shopify://shop_images/IMG_4904_1.png",
-        "customheight": true,
-        "height_desktop": 450,
-        "height_mobile": 650,
-        "show_overlay": false,
-        "overlay_color": "#000000",
-        "overlay_opacity": 30
-      }
-    },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
       "blocks": {
@@ -851,7 +847,6 @@
   },
   "order": [
     "main",
-    "hero_static_pgafxE",
     "product_recommendations_qggXJq"
   ]
 }
